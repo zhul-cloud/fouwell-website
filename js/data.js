@@ -5189,7 +5189,7 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
-    "cat": "spares",
+    "cat": "sensors",
     "faq": [
       {
         "a": "240–440 VAC at 50/60 Hz. Check the GE suffix; G and GA variants have different power ratings.",

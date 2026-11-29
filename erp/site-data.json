@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T10:43:51.221118573Z",
-  "release": "WP20261129003",
+  "generatedAt": "2026-11-29T10:46:31.575095814Z",
+  "release": "WP20261129004",
   "products": [
     {
       "cat": "controllers",
@@ -2417,6 +2417,7 @@
           "title": "One Less Relay To Wire"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Одноосевой сервопривод, 400/480В AC, 6,0 А, STO CAT.3/D, EtherNet/IP, оригинал США",
       "linkedin": "2097-V34PR6-LM.png",
       "sell_price": 1911.68,
@@ -2433,8 +2434,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -3036,7 +3036,8 @@
           "icon": "🔌",
           "title": "Gate drive to main board signal isolation"
         }
-      ]
+      ],
+      "release": "WP20261129004"
     },
     {
       "cat": "controllers",
@@ -3111,6 +3112,7 @@
           "title": "Three Ports Zero Add Ons"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Модуль ЦПУ ПЛК, 16 DI/12 DO, 24 В DC, встроенный Ethernet + 2×RS485 + CAN, CE/UKCA/UL",
       "linkedin": "AS228P-A.png",
       "sell_price": 356.59,
@@ -3122,8 +3124,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -3383,6 +3384,7 @@
           "title": "The Axis They Couldnt Find"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Модуль позиционирования, дифференциальный импульсный выход line-drive, 4 оси, UL/CE/KC, производство Корея",
       "linkedin": "XGF-PD4H.png",
       "sell_price": 920.84,
@@ -3394,8 +3396,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -4493,6 +4494,7 @@
           "title": "Not The Cards Fault"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Пассивный интерфейсный клеммный модуль, 32-точечная винтовая клемма ↔ ленточный кабель, монтаж на DIN-рейку, CE, производство Польша",
       "linkedin": "SKH-F48.png",
       "sell_price": 33,
@@ -4504,8 +4506,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -4668,7 +4669,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "sensors",
@@ -4954,7 +4956,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "sensors",
@@ -5213,7 +5216,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "hmi",
@@ -5284,6 +5288,7 @@
           "title": "Counted to Unit Ten"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "7-дюймовая интеллектуальная сенсорная панель HMI с Wi-Fi и встроенной поддержкой облачной SCADA",
       "applications": [
         {
@@ -5291,8 +5296,7 @@
           "icon": "📶",
           "title": "Remote-accessible small machine HMI"
         }
-      ],
-      "release": "WP20261129003"
+      ]
     },
     {
       "cat": "sensors",
@@ -5767,6 +5771,7 @@
           "title": "Nameplate to Nameplate"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Серводвигатель переменного тока серии MINAS, 1,5 кВт, трёхфазный 200 В, номинальная скорость 3000 об/мин, номинальный момент 4,77 Н·м",
       "applications": [
         {
@@ -5774,8 +5779,7 @@
           "icon": "🏭",
           "title": "Precision machine-axis positioning"
         }
-      ],
-      "release": "WP20261129003"
+      ]
     },
     {
       "cat": "spares",
@@ -6068,7 +6072,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "sensors",
@@ -6323,6 +6328,7 @@
           "title": "Wired Into the AS-i Bus"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "ifm AC3216 — модуль ввода-вывода AS-Interface SmartLine с 4 аналоговыми токовыми входами (4–20 мА), IP20, поддержка 2/3/4-проводного подключения датчиков",
       "sell_price": 707.41,
       "applications": [
@@ -6333,8 +6339,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -6540,6 +6545,7 @@
           "title": "All Six Counted"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "SIMATIC ET200SP BaseUnit, тип BU15-P16+A0+2D, питание 24 В DC/10 А, сертификаты FM/ATEX/IECEx для взрывоопасных зон, производство Германия",
       "sell_price": 44.99,
       "applications": [
@@ -6550,8 +6556,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -7247,6 +7252,7 @@
           "title": "Nine Boxes Counted"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Модуль дискретного ввода SIMATIC ET200SP, 16×24 В DC, сертификаты FM/ATEX/IECEx для взрывоопасных зон, производство Германия",
       "sell_price": 73.41,
       "applications": [
@@ -7257,8 +7263,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -7870,11 +7875,11 @@
           "title": "Boxes Stacked Specs Confirmed"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "7-дюймовая сенсорная панель оператора (HMI) серии DOP-100, разрешение 800×600, 65 535 цветов, встроенный Ethernet + 2 порта COM + 1 расширительный COM, несколько штук в наличии",
       "sell_price": 329.75,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -7916,11 +7921,11 @@
           "title": "Same Family Bigger Screen"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "10,1-дюймовая широкоэкранная сенсорная панель оператора (HMI) серии DOP-100, разрешение 1024×600 (WVGA), 16-битный цвет, Ethernet + 2 последовательных порта, 1 шт. в наличии",
       "sell_price": 356.16,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -7965,7 +7970,8 @@
       "spec_ru": "Модуль расширения релейных выходов серии DVP-ES2, 8 точек, питание 24В DC, выход 2,0 А 250В AC, сертификаты CE/UL/KC, несколько штук в наличии",
       "sell_price": 119.91,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "controllers",
@@ -8010,7 +8016,8 @@
       "spec_ru": "Компактный ПЛК серии DVP-EX2, 8 дискретных входов/6 релейных выходов, встроенные 4 аналоговых входа/2 аналоговых выхода, 32-битный процессор, сертификаты CE/UL/EAC, несколько штук в наличии",
       "sell_price": 287.43,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "hmi",
@@ -8200,7 +8207,8 @@
       "overview": "The Yaskawa CIMR-VB4A0004BBA is a V1000 variable-frequency drive for three-phase 380–480V supply. It is rated 1.5kW / 4.1A at normal duty and 0.75kW / 3.4A at heavy duty. Fouwell has new original stock. Include the motor nameplate and load duty when requesting a replacement quote.",
       "overview_ru": "Yaskawa CIMR-VB4A0004BBA — преобразователь частоты V1000 для трёхфазного питания 380–480 В. Номиналы: 1,5 кВт / 4,1 А при нормальной нагрузке и 0,75 кВт / 3,4 А при тяжёлой нагрузке. Новый оригинальный товар в наличии. Перед заказом сопоставьте ток двигателя, напряжение питания и режим нагрузки. Отправьте шильдик двигателя для расчёта предложения.",
       "meta_description": "CIMR-VB4A0004BBA: Normal duty: 1.5kW · 4.1A. Heavy duty: 0.75kW · 3.4A. Request a quote from Fouwell.",
-      "meta_description_ru": "CIMR-VB4A0004BBA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell."
+      "meta_description_ru": "CIMR-VB4A0004BBA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
+      "release": "WP20261129004"
     },
     {
       "cat": "drives",
@@ -8249,7 +8257,8 @@
       "price_source": "ebay_ref",
       "meta_description": "CIMR-AC4A0139AAA: Normal duty: 75kW · 139A. Heavy duty: 55kW · 112A. Request a quote from Fouwell.",
       "meta_description_ru": "CIMR-AC4A0139AAA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "drives",
@@ -8291,6 +8300,7 @@
           "title": "Complete Model Code"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Преобразователь частоты A1000, 400 В, 3 фазы; 90 кВт / 165 А при нормальной нагрузке или 75 кВт / 150 А при тяжёлой нагрузке; на упаковке указано Made in UK",
       "overview": "The Yaskawa CIMR-AC4A0165AAA is a 400V-class A1000 variable-frequency drive rated 90kW / 165A at normal duty and 75kW / 150A at heavy duty. Fouwell has new original stock. Keep the complete 0165 model code in the request and confirm the motor current and duty before ordering.",
       "sell_price": 10777.64,
@@ -8298,8 +8308,7 @@
       "price_source": "ebay_ref",
       "meta_description": "CIMR-AC4A0165AAA: Normal duty: 90kW · 165A. Heavy duty: 75kW · 150A. Request a quote from Fouwell.",
       "meta_description_ru": "CIMR-AC4A0165AAA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -8348,7 +8357,8 @@
       "price_source": "ebay_ref",
       "meta_description": "CJ1W-OD262: 64 PNP sourcing outputs. 12–24V DC · 2 × 40-pin MIL. Request a quote from Fouwell.",
       "meta_description_ru": "CJ1W-OD262: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "hmi",
@@ -8495,7 +8505,8 @@
       "price_source": "ebay_reference",
       "meta_description": "3RT1016-1BB42: 24V DC coil · A1+ / A2-. 1 NC auxiliary · terminals 21–22. Request a quote from Fouwell.",
       "meta_description_ru": "3RT1016-1BB42: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "spares",
@@ -8824,7 +8835,7 @@
       "sell_price_currency": "USD"
     },
     {
-      "cat": "spares",
+      "cat": "sensors",
       "faq": [
         {
           "a": "240–440 VAC at 50/60 Hz. Check the GE suffix; G and GA variants have different power ratings.",
@@ -8927,7 +8938,8 @@
       "reviews_verified": false,
       "meta_description_ru": "OMRON H3DK-GE, реле «звезда–треугольник», 240–440 В AC. Новый оригинал в наличии, 164,25 USD. Проверьте время и нагрузку контактов.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 164,25 USD за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в коммерческом предложении.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129004"
     },
     {
       "cat": "servo",
@@ -9035,7 +9047,8 @@
       "reviews_verified": false,
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 950 CNY за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129004"
     },
     {
       "cat": "controllers",
@@ -9133,6 +9146,7 @@
           }
         ]
       },
+      "release": "WP20261129003",
       "spec_ru": "S7-1200 CPU 1215C DC/DC/DC, 24 В DC, 14 DI, 10 транзисторных DO, 2 AI, 2 AO, 2 порта PROFINET",
       "overview": "Siemens 6ES7215-1AG40-0XB0 is a SIMATIC S7-1200 CPU 1215C in the DC/DC/DC variant, with 14 digital inputs, 10 transistor outputs and two PROFINET ports. The photographed packaging shows FS05 and FS08, both labelled FW V04.05.00. New original units are in stock at CNY 2000 each. Confirm the required hardware and project versions before ordering.",
       "sell_price": 2000,
@@ -9144,8 +9158,7 @@
       "meta_description_ru": "Siemens 6ES7215-1AG40-0XB0 CPU 1215C DC/DC/DC. Новый оригинал в наличии, 2000 CNY. Проверьте FS, прошивку и проект TIA Portal.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 2000 CNY за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true,
-      "release": "WP20261129003"
+      "order_terms_by_quote": true
     },
     {
       "cat": "drives",
@@ -9799,7 +9812,8 @@
       "meta_description_ru": "ABB AX150-30-11-86 / 1SFL991074R8611: AC-3 150 А, 75 кВт при 400 В, 1НО+1НЗ. Катушка 400–415 В 50 Гц / 415–440 В 60 Гц. 130 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 130 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129004"
     },
     {
       "cat": "spares",
@@ -9995,7 +10009,8 @@
       "meta_description_ru": "Siemens 3TK2834-1BB40: реле двуручного управления, 24 В DC, 2 НО+2 НЗ, винтовые клеммы. Снятая с производства модель, новый оригинал в наличии, 860 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 860 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129004"
     },
     {
       "cat": "controllers",
@@ -10460,6 +10475,7 @@
       ],
       "series": "PI8000ig",
       "status": "instock",
+      "release": "WP20261129003",
       "spec_ru": "Промышленная HMI WECON PI8150ig серии PI8000ig, резистивный сенсорный экран 1920 × 1080, 512 МБ RAM, 4 ГБ Flash, COM1 с режимами RS232/RS422/RS485, один порт Ethernet и USB Host/Client; электрические ограничения уточняйте по ревизии.",
       "overview": "The WECON PI8150ig is a PI8000ig-series industrial HMI with a resistive touch screen and 1920 × 1080 resolution. It provides COM1 serial communication modes, one Ethernet port, and USB Host/Client interfaces. Check the exact hardware revision for display-size wording, input-voltage range, and operating temperature before installation.",
       "sell_price": 1590,
@@ -10467,8 +10483,7 @@
       "price_source": "internal",
       "meta_description": "WECON PI8150ig industrial HMI specifications, 1920 × 1080 display, serial communication, Ethernet, USB interfaces and six product photos. Verify revision-specific power and temperature limits.",
       "meta_description_ru": "Характеристики промышленной HMI WECON PI8150ig: экран 1920 × 1080, последовательный интерфейс, Ethernet, USB и шесть фотографий. Уточните ограничения питания и температуры для своей ревизии.",
-      "sell_price_currency": "CNY",
-      "release": "WP20261129003"
+      "sell_price_currency": "CNY"
     },
     {
       "cat": "sensors",
@@ -11653,6 +11668,7 @@
           "title": "packaging-check"
         }
       ],
+      "release": "WP20261129003",
       "spec_ru": "Siemens SIMATIC ET 200SP — модуль дискретных выходов: 16 выходов PNP, 24 В DC, 0,5 А на канал, исполнение Standard, BaseUnit типа A0",
       "overview": "Siemens 6ES7132-6BH01-0BA0 is a SIMATIC ET 200SP digital output module with 16 PNP sourcing outputs rated at 24 V DC and 0.5 A per channel. The Standard module fits BaseUnit type A0. User confirms new original stock; confirm quantity and batch documents when requesting a quotation.",
       "sell_price": 104.33,
@@ -11669,8 +11685,7 @@
       "sell_price_currency": "USD",
       "authenticity_note_ru": "Пользователь подтверждает, что товар новый, оригинальный и имеется в наличии. Количество и документы партии следует подтвердить в предложении; фотографии упаковки сами по себе не доказывают подлинность.",
       "order_terms_by_quote": true,
-      "video_description_ru": "Беззвучный ролик с субтитрами и фотографиями упаковки; распакованное изделие и проверка работы не показаны.",
-      "release": "WP20261129003"
+      "video_description_ru": "Беззвучный ролик с субтитрами и фотографиями упаковки; распакованное изделие и проверка работы не показаны."
     },
     {
       "cat": "controllers",
