@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T11:02:43.165705314Z",
-  "release": "WP20261129010",
+  "generatedAt": "2026-11-29T11:04:50.922065082Z",
+  "release": "WP20261129011",
   "products": [
     {
       "cat": "controllers",
@@ -1707,6 +1707,7 @@
       ],
       "series": "E5AC",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Цифровой регулятор температуры, 96×96 мм, 4 вспомогательных выхода, 24В AC/DC",
       "linkedin": "E5AC-QR4D5M-000.png",
       "sell_price": 216.38,
@@ -1718,8 +1719,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -1759,6 +1759,7 @@
       ],
       "series": "V1000",
       "status": "legacy",
+      "release": "WP20261129010",
       "spec_ru": "Преобразователь частоты 18,5 кВт (ND)/15 кВт (HD), трёхфазный 380 В",
       "linkedin": "CIMR-VB4A0038FBA.png",
       "sell_price": 698.28,
@@ -1777,8 +1778,7 @@
           "type": "successor"
         }
       ],
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -1892,7 +1892,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129011"
     },
     {
       "cat": "drives",
@@ -2222,7 +2223,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129011"
     },
     {
       "cat": "servo",
@@ -3911,6 +3913,7 @@
       ],
       "series": "VEGAPULS 6X",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Радарный уровнемер 80 ГГц, для наружной установки IP66/IP67 Type 4X, 4–20 мА HART, оригинал Германия",
       "linkedin": "PS6X-222-2TC.png",
       "applications": [
@@ -3924,8 +3927,7 @@
           "icon": "🏭",
           "title": "HART-integrated process control"
         }
-      ],
-      "release": "WP20261129010"
+      ]
     },
     {
       "cat": "sensors",
@@ -3978,6 +3980,7 @@
       ],
       "series": "VEGAPULS 64",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Компактный радар 80 ГГц, корпус из нержавеющей стали, PTFE, −1…10 бар, диапазон 30 м, оригинал Германия",
       "linkedin": "PS64.RXHCAHXBM00M.png",
       "applications": [
@@ -3991,8 +3994,7 @@
           "icon": "🧪",
           "title": "High-pressure vessel level measurement"
         }
-      ],
-      "release": "WP20261129010"
+      ]
     },
     {
       "cat": "sensors",
@@ -4153,6 +4155,7 @@
           "title": "5mm Isnt Always5mm"
         }
       ],
+      "release": "WP20261129010",
       "spec_ru": "Индуктивный датчик приближения M12, PNP NO 3-проводной, Sn 5 мм, 10–30 В DC, CE/UL",
       "linkedin": "Ni5-G12K-AP6X.png",
       "sell_price": 25.46,
@@ -4164,8 +4167,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -4765,6 +4767,7 @@
           "title": "One Spec Doesnt Fit All"
         }
       ],
+      "release": "WP20261129010",
       "spec_ru": "Прецизионный проводящий пластиковый потенциометр, сопротивление/ход по индивидуальному заказу, есть на складе",
       "linkedin": "WDJ36-II.png",
       "sell_price": 87.97,
@@ -4776,8 +4779,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -5563,7 +5565,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129011"
     },
     {
       "cat": "sensors",
@@ -6429,6 +6432,7 @@
       ],
       "series": "E6C2-C",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Инкрементальный поворотный энкодер, корпус 50 мм, 2500 имп./об, выход NPN открытый коллектор, DC5–24В",
       "sell_price": 46.97,
       "applications": [
@@ -6439,8 +6443,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -6496,6 +6499,7 @@
       ],
       "series": "G5",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Серводвигатель переменного тока серии G5, 1,5 кВт, 200 В, 3000 об/мин, инкрементальный энкодер, вал со шпонкой",
       "sell_price": 187.85,
       "applications": [
@@ -6506,8 +6510,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -6640,6 +6643,7 @@
       ],
       "series": "CJ1",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Блок позиционирования серии CJ, 4-осевой импульсный выход (открытый коллектор), совместим с ПЛК серии CJ1/CJ2",
       "sell_price": 313.11,
       "applications": [
@@ -6650,8 +6654,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -6811,6 +6814,7 @@
       ],
       "series": "CP2E-N",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Программируемый контроллер серии CP2E-N, 36 дискретных входов, 24 транзисторных (NPN) выхода, два порта Ethernet",
       "sell_price": 201.93,
       "applications": [
@@ -6821,8 +6825,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -6986,7 +6989,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129011"
     },
     {
       "cat": "sensors",
@@ -7218,6 +7222,7 @@
       ],
       "series": "MD",
       "status": "instock",
+      "release": "WP20261129010",
       "spec_ru": "Соленоидный клапан, корпус из нержавеющей стали SCS13, порт PT 1/2, 24 В DC, нормально закрытый",
       "sell_price": 29.75,
       "applications": [
@@ -7228,8 +7233,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -9541,6 +9545,7 @@
           }
         ]
       },
+      "release": "WP20261129010",
       "spec_ru": "Реле безопасности, 24 В DC, два мгновенных НО и один НО с задержкой отключения 1–30 с, ширина 22,5 мм",
       "overview": "Pilz PNOZ XV1P 777602 is a 24 V DC safety relay with two instantaneous normally open contacts and one delayed normally open contact. Its release delay is adjustable from 1 to 30 seconds. The 22.5 mm unit uses plug-in screw terminals. New original stock is available at USD 280 per unit.",
       "sell_price": 280,
@@ -9552,8 +9557,7 @@
       "meta_description_ru": "Pilz PNOZ XV1P 777602, реле безопасности 24 В DC, два мгновенных НО и один НО с задержкой 1–30 с. Новый оригинал в наличии, 280 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 280 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129010"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -10600,6 +10604,7 @@
           "title": "pressure-gauge-check"
         }
       ],
+      "release": "WP20261129010",
       "spec_ru": "Стрелочный манометр STIKO под внутренним артикулом Fouwell S/N.024366; продавец подтверждает новое оригинальное изделие и наличие по цене 120 USD. Полный код заказа производителя, диапазон, присоединение, совместимость со средой и способ монтажа необходимо уточнить.",
       "overview": "STIKO pressure gauge listed under Fouwell internal ID S/N.024366. Seller confirms new original condition and in-stock availability at USD 120. The manufacturer order code, range and process connection are unconfirmed. Verify the full instrument code, required range, connection, process medium and mounting before ordering it as a replacement.",
       "sell_price": 120,
@@ -10607,8 +10612,7 @@
       "price_source": "internal",
       "meta_description": "STIKO pressure gauge, Fouwell internal ID S/N.024366. New original, in stock, USD 120. Confirm the manufacturer's order code, range and process connection before ordering.",
       "meta_description_ru": "Манометр STIKO, внутренний артикул Fouwell S/N.024366. Новое оригинальное изделие в наличии, 120 USD. Перед заказом уточните код производителя, диапазон и присоединение.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -10756,6 +10760,7 @@
           }
         ]
       },
+      "release": "WP20261129010",
       "spec_ru": "120 Вт, выход 24 В DC/5 А, вход 100–240 В AC; параметры подтверждены для базовой модели S8VK-C12024. Суффикс /ED2 требует проверки по маркировке.",
       "linkedin": "S8VK-C12024-ED2.png",
       "overview": "OMRON S8VK-C12024/ED2 is offered new and in stock as a DIN-rail switching power supply. OMRON public data confirms the base model S8VK-C12024 at 120 W, 24 VDC/5 A, with 100–240 VAC input. Verify the user-specified /ED2 suffix against the complete nameplate before replacement.",
@@ -10777,8 +10782,7 @@
       "order_terms_note_ru": "По подтверждению продавца, товар новый и оригинальный, в наличии. Цена предложения: 250 CNY. Уточните количество и условия заказа; перед заменой проверьте полную маркировку /ED2.",
       "sell_price_currency": "CNY",
       "authenticity_note_ru": "По подтверждению продавца, товар новый и оригинальный. Сверьте суффикс /ED2 по полной маркировке; сведения об официальном канале поставки не представлены.",
-      "order_terms_by_quote": true,
-      "release": "WP20261129010"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -10970,6 +10974,7 @@
           }
         ]
       },
+      "release": "WP20261129010",
       "spec_ru": "SMC SY5140-5L0Z: модель указана пользователем; каталог SMC содержит близкий номер SY5140-5LZ серии SY5000, 5-линейный клапан 5/2 с одним электромагнитом, внутренним пилотом и напряжением 24 В DC; вариант с дополнительным символом «0» не подтверждён.",
       "linkedin": "SY5140-5L0Z.png",
       "overview": "SMC SY5140-5L0Z is the user-specified model for a new, original, in-stock 5-port solenoid valve offered at US$40. SMC's public catalog lists related SY5140-5LZ in the SY5000 Series, rated 24 VDC. The catalog does not confirm the extra “0”; verify the full marking and connection details before replacement.",
@@ -10991,8 +10996,7 @@
       "order_terms_note_ru": "При запросе предложения уточните количество, сроки поставки, гарантию, оплату и упаковку.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По подтверждению пользователя, товар новый, оригинальный и имеется в наличии. Точный номер SY5140-5L0Z не подтверждён в открытом каталоге SMC; перед заменой проверьте полную маркировку.",
-      "order_terms_by_quote": true,
-      "release": "WP20261129010"
+      "order_terms_by_quote": true
     },
     {
       "cat": "sensors",
@@ -11154,7 +11158,8 @@
       "order_terms_note_ru": "Цена 80 USD указана пользователем. Количество, сроки поставки, гарантию и оплату уточните в предложении.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По подтверждению пользователя, товар новый, оригинальный и имеется в наличии. Документы партии, количество и условия уточняются при запросе предложения.",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129011"
     },
     {
       "cat": "sensors",
