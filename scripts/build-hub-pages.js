@@ -27,7 +27,8 @@
 const fs = require('fs');
 const path = require('path');
 const {
-  ROOT, loadGlobals, productUrl, categoryUrl, brandUrl, brandSlug, escHtml, assetUrl
+  ROOT, loadGlobals, productUrl, categoryUrl, brandUrl, brandSlug, escHtml, assetUrl,
+  brandOf: siteBrandOf
 } = require('./lib/site-data');
 
 const { PRODUCTS, BRANDS, CATEGORIES, STATUS_LABEL, PRODUCT_PHOTOS, PRODUCT_VIDEOS, NON_GENUINE_BRANDS } =
@@ -49,7 +50,7 @@ function sortByMedia(list) {
   return list.slice().sort((a, b) => productMediaScore(b) - productMediaScore(a));
 }
 
-function brandOf(name) { return BRANDS.find(b => b.name === name); }
+function brandOf(name) { return siteBrandOf(BRANDS, name); }
 
 /* ---- port of productCard() in js/main.js — static version (no lazy-load JS needed,
    images are still real <img> tags so this degrades identically without JS) ---- */

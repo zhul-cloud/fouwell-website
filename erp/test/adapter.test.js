@@ -30,7 +30,8 @@ test('invalid input is rejected with a reason', () => {
     [(d) => { d.schemaVersion = 2; }, /schemaVersion/],
     [(d) => { d.products[0].cat = 'plc'; }, /not a site category/],
     [(d) => { d.products[0].status = 'soldout'; }, /status/],
-    [(d) => { d.products[0].slug = 'siemens-6es7214'; }, /does not match/],
+    [(d) => { d.products[0].slug = 'Siemens 6ES7214'; }, /lowercase/],
+    [(d) => { d.products.push({ ...d.products[0], model: 'X-1', slug: d.products[0].slug }); }, /duplicate slug/],
     [(d) => { d.products[0].photos[0].src = 'assets/x.jpg'; }, /must start with/],
     [(d) => { d.products[0].sell_price = '318.5'; }, /sell_price/],
     [(d) => { d.products.push({ ...d.products[0] }); }, /duplicate model/]
@@ -82,6 +83,29 @@ test('an ERP product with object-storage media is published with its URLs and re
   assert.deepStrictEqual(plain(site.PRODUCT_DEEP_RU[p.model]), p.deep_ru);
   const entry = plain(site.PRODUCTS).find((x) => x.model === p.model);
   for (const k of ['slug', 'release', 'photos', 'videos', 'spec_ru', 'deep_ru']) assert.ok(!(k in entry), `${k} stays out of PRODUCTS`);
+});
+
+test('a locked slug keeps the page at its URL when the brand changes', () => {
+  const dir = siteCopy();
+  const file = path.join(dir, 'erp', 'site-data.json');
+  assert.strictEqual(run(dir, ['node', 'erp/export-existing.js', '--out', file]).status, 0);
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const p = data.products[0];
+  const locked = p.slug;
+  p.brand = p.brand + ' Electric';   // e.g. ERP uses the brand's full name
+  fs.writeFileSync(file, JSON.stringify(data));
+  const r = run(dir, ['bash', 'erp/build.sh', file], { CACHE_VERSION: 'test3' });
+  assert.strictEqual(r.status, 0, r.stderr);
+
+  for (const prefix of ['', 'ru']) {
+    const html = fs.readFileSync(path.join(dir, prefix, 'products', locked, 'index.html'), 'utf8');
+    assert.ok(html.includes(`https://fouwell.com/${prefix ? 'ru/' : ''}products/${locked}/`), 'canonical stays');
+    assert.ok(html.includes(p.brand), 'page shows the new brand');
+  }
+  const site = loadSite(dir);
+  const entries = plain(site.PRODUCTS);
+  assert.strictEqual(entries.find((x) => x.model === p.model).slug, locked, 'differing slug kept on PRODUCTS');
+  assert.ok(entries.filter((x) => x.model !== p.model).every((x) => !('slug' in x)), 'matching slugs stay out');
 });
 
 test('a product missing from site-data is an error and no file changes', () => {

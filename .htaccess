@@ -7,6 +7,10 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\.fouwell\.com$ [NC]
 RewriteRule ^(.*)$ https://fouwell.com/$1 [R=301,L]
 
+# 1b. Brand pages merged by ERP (2026-11-29): the one "General" product is now under the
+#     brand "Generic", so its old brand page moves there.
+RewriteRule ^(ru/)?brands/general/?$ /$1brands/generic/ [R=301,L]
+
 # 2a. Prerendered product pages (scripts/build-product-pages.js) AND prerendered category/
 #     brand hub pages (scripts/build-hub-pages.js: products/<cat>/, brands/<brand>/) win
 #     first: if a physical directory with index.html exists, serve it directly — real

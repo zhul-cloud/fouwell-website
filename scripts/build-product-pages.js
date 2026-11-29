@@ -20,7 +20,8 @@
 const fs = require('fs');
 const path = require('path');
 const {
-  ROOT, loadGlobals, productSlug, productUrl, categoryUrl, brandUrl, STATUS_AVAIL, escHtml, assetUrl
+  ROOT, loadGlobals, productSlug, productUrl, categoryUrl, brandUrl, STATUS_AVAIL, escHtml, assetUrl,
+  brandOf: siteBrandOf
 } = require('./lib/site-data');
 
 const {
@@ -115,7 +116,7 @@ function buildCompatibilityCtaHtml(p) {
 /* ---- port of injectProductSchema() in js/main.js — keep in sync ---- */
 function buildSchemas(p) {
   const url = 'https://fouwell.com' + productUrl(p);
-  const brand = BRANDS.find(b => b.name === p.brand);
+  const brand = siteBrandOf(BRANDS, p.brand);
   const imgAbs = p.photo ? assetUrl('https://fouwell.com/assets/products/', p.photo)
     : p.linkedin ? assetUrl('https://fouwell.com/assets/linkedin/', p.linkedin)
     : 'https://fouwell.com/assets/logo.png';
