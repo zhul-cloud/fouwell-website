@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T10:28:56.377628235Z",
-  "release": "WP20261129001",
+  "generatedAt": "2026-11-29T10:43:51.221118573Z",
+  "release": "WP20261129003",
   "products": [
     {
       "cat": "controllers",
@@ -316,6 +316,7 @@
           }
         ]
       },
+      "release": "WP20261129001",
       "spec_ru": "CPU 1212C DC/DC/DC, 8DI/6DO/2AI, 24В DC, CE/CCC",
       "linkedin": "6ES7212-1AE40-0XB0.png",
       "datasheet": "/datasheets/6ES7212-1AE40-0XB0.pdf",
@@ -365,8 +366,7 @@
           "type": "functional"
         }
       ],
-      "sell_price_currency": "USD",
-      "release": "WP20261129001"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -2433,7 +2433,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "drives",
@@ -3121,7 +3122,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "servo",
@@ -3392,7 +3394,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "drives",
@@ -4501,7 +4504,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "spares",
@@ -5287,7 +5291,8 @@
           "icon": "📶",
           "title": "Remote-accessible small machine HMI"
         }
-      ]
+      ],
+      "release": "WP20261129003"
     },
     {
       "cat": "sensors",
@@ -5769,7 +5774,8 @@
           "icon": "🏭",
           "title": "Precision machine-axis positioning"
         }
-      ]
+      ],
+      "release": "WP20261129003"
     },
     {
       "cat": "spares",
@@ -6327,7 +6333,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "sensors",
@@ -6543,7 +6550,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "controllers",
@@ -7249,7 +7257,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "controllers",
@@ -7864,7 +7873,8 @@
       "spec_ru": "7-дюймовая сенсорная панель оператора (HMI) серии DOP-100, разрешение 800×600, 65 535 цветов, встроенный Ethernet + 2 порта COM + 1 расширительный COM, несколько штук в наличии",
       "sell_price": 329.75,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "hmi",
@@ -7909,7 +7919,8 @@
       "spec_ru": "10,1-дюймовая широкоэкранная сенсорная панель оператора (HMI) серии DOP-100, разрешение 1024×600 (WVGA), 16-битный цвет, Ethernet + 2 последовательных порта, 1 шт. в наличии",
       "sell_price": 356.16,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "controllers",
@@ -8287,7 +8298,8 @@
       "price_source": "ebay_ref",
       "meta_description": "CIMR-AC4A0165AAA: Normal duty: 90kW · 165A. Heavy duty: 75kW · 150A. Request a quote from Fouwell.",
       "meta_description_ru": "CIMR-AC4A0165AAA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129003"
     },
     {
       "cat": "controllers",
@@ -9132,7 +9144,8 @@
       "meta_description_ru": "Siemens 6ES7215-1AG40-0XB0 CPU 1215C DC/DC/DC. Новый оригинал в наличии, 2000 CNY. Проверьте FS, прошивку и проект TIA Portal.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 2000 CNY за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129003"
     },
     {
       "cat": "drives",
@@ -10454,7 +10467,8 @@
       "price_source": "internal",
       "meta_description": "WECON PI8150ig industrial HMI specifications, 1920 × 1080 display, serial communication, Ethernet, USB interfaces and six product photos. Verify revision-specific power and temperature limits.",
       "meta_description_ru": "Характеристики промышленной HMI WECON PI8150ig: экран 1920 × 1080, последовательный интерфейс, Ethernet, USB и шесть фотографий. Уточните ограничения питания и температуры для своей ревизии.",
-      "sell_price_currency": "CNY"
+      "sell_price_currency": "CNY",
+      "release": "WP20261129003"
     },
     {
       "cat": "sensors",
@@ -11655,7 +11669,8 @@
       "sell_price_currency": "USD",
       "authenticity_note_ru": "Пользователь подтверждает, что товар новый, оригинальный и имеется в наличии. Количество и документы партии следует подтвердить в предложении; фотографии упаковки сами по себе не доказывают подлинность.",
       "order_terms_by_quote": true,
-      "video_description_ru": "Беззвучный ролик с субтитрами и фотографиями упаковки; распакованное изделие и проверка работы не показаны."
+      "video_description_ru": "Беззвучный ролик с субтитрами и фотографиями упаковки; распакованное изделие и проверка работы не показаны.",
+      "release": "WP20261129003"
     },
     {
       "cat": "controllers",
