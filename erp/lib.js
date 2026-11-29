@@ -5,12 +5,14 @@
  * erp/site-data.json, and apply-site-data.js rewrites only the regions listed in REGIONS. */
 const fs = require('fs');
 const path = require('path');
-const { ROOT, loadGlobals, productSlug } = require('../scripts/lib/site-data');
+const { ROOT, loadGlobals, computedSlug } = require('../scripts/lib/site-data');
 
 const SCHEMA_VERSION = 1;
 /* Product keys that live outside the data.js PRODUCTS entry. Everything else on a
    site-data product is copied into PRODUCTS verbatim (unknown site-only fields included). */
 const EXTRA_KEYS = ['slug', 'release', 'photos', 'videos', 'spec_ru', 'deep_ru'];
+/* A slug ERP sends: lowercase a-z, 0-9 and single hyphens. */
+const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
 /* Every region apply-site-data.js may rewrite: file, declaration, closing line. */
 const REGIONS = {
@@ -80,8 +82,9 @@ function validate(data, vocab) {
     if (models.has(p.model)) errs.push(`${at}: duplicate model`);
     models.add(p.model);
     if (nonEmpty(p.brand) && nonEmpty(p.model)) {
-      const s = productSlug(p);
-      if (p.slug !== undefined && p.slug !== s) errs.push(`${at}: slug "${p.slug}" does not match the site's slug "${s}" for brand/series/model`);
+      // ERP's slug is the locked URL and wins over the computed one (see README「Slug」)
+      if (p.slug !== undefined && !(typeof p.slug === 'string' && SLUG_RE.test(p.slug))) errs.push(`${at}: slug "${p.slug}" must be lowercase a-z, 0-9 and single hyphens`);
+      const s = typeof p.slug === 'string' && p.slug ? p.slug : computedSlug(p);
       if (slugs.has(s)) errs.push(`${at}: duplicate slug "${s}"`);
       slugs.add(s);
     }
@@ -114,4 +117,4 @@ function readJson(file) {
   catch (e) { throw new Error(`cannot read ${file}: ${e.message}`); }
 }
 
-module.exports = { ROOT, SCHEMA_VERSION, EXTRA_KEYS, REGIONS, loadSite, plain, siteVocab, validate, readJson, isAssetPath };
+module.exports = { ROOT, SCHEMA_VERSION, EXTRA_KEYS, SLUG_RE, REGIONS, loadSite, plain, siteVocab, validate, readJson, isAssetPath };

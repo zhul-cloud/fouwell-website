@@ -15,6 +15,9 @@ function _slugPiece(s) {
     .replace(/^-|-$/g, '');           // trim leading/trailing hyphens
 }
 function productSlug(p) {
+  // ERP locks each product's slug when it takes the site over: a stored slug wins, so a
+  // later brand / series / model change never moves a page (same as scripts/lib/site-data.js).
+  if (typeof p.slug === 'string' && p.slug) return p.slug;
   return [_slugPiece(p.brand), _slugPiece(p.series), _slugPiece(p.model)]
     .filter(Boolean)
     .join('-');
@@ -25,7 +28,11 @@ function productUrl(p) { return '/products/' + productSlug(p) + '/'; }
    crawlable pages added 2026-09-12 (see scripts/build-hub-pages.js) replacing the old
    ?cat= query-filter-only / JS-chip-only approach with a real internal-link hierarchy. */
 function categoryUrl(catKey) { return '/products/' + catKey + '/'; }
-function brandUrl(brandName) { return '/brands/' + _slugPiece(brandName) + '/'; }
+/* ERP brand name → the site's brand name (BRAND_ALIASES in js/data.js; same as scripts/lib/site-data.js) */
+function siteBrand(name) {
+  return (typeof BRAND_ALIASES !== 'undefined' && Object.prototype.hasOwnProperty.call(BRAND_ALIASES, name)) ? BRAND_ALIASES[name] : name;
+}
+function brandUrl(brandName) { return '/brands/' + _slugPiece(siteBrand(brandName)) + '/'; }
 
 /* Build a slug → product lookup map. Called once after data.js has loaded. */
 function buildProductSlugIndex() {
@@ -112,7 +119,7 @@ function countryTextFor(country) {
 }
 function productUrlFor(p) { return isRu() ? '/ru/products/' + productSlug(p) + '/' : productUrl(p); }
 function categoryUrlFor(catKey) { return isRu() ? '/ru/products/' + catKey + '/' : categoryUrl(catKey); }
-function brandUrlFor(brandName) { return isRu() ? '/ru/brands/' + _slugPiece(brandName) + '/' : brandUrl(brandName); }
+function brandUrlFor(brandName) { return isRu() ? '/ru/brands/' + _slugPiece(siteBrand(brandName)) + '/' : brandUrl(brandName); }
 function contactUrlFor() { return isRu() ? '/ru/contact/' : '/contact/'; }
 function deepRuFor(p) { return (typeof PRODUCT_DEEP_RU !== 'undefined') ? PRODUCT_DEEP_RU[p.model] : null; }
 function faqForCurrentLang(p) {
@@ -170,7 +177,7 @@ function injectProductSchema(p) {
 
   const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const url = 'https://fouwell.com' + productUrlFor(p);
-  const brand = (typeof BRANDS !== 'undefined') ? BRANDS.find(b => b.name === p.brand) : null;
+  const brand = brandOf(p.brand);
   const imgAbs = (() => {
     if (p.photo) return assetUrl('https://fouwell.com/assets/products/', p.photo);
     if (p.linkedin) return assetUrl('https://fouwell.com/assets/linkedin/', p.linkedin);
@@ -567,7 +574,7 @@ function productGallery(p) {
 }
 
 function brandOf(name) {
-  return (typeof BRANDS !== 'undefined') ? BRANDS.find(b => b.name === name) : null;
+  return (typeof BRANDS !== 'undefined') ? BRANDS.find(b => b.name === siteBrand(name)) : null;
 }
 
 /* Render the full product detail page (product.html?model=xxx or /products/<slug>/). */

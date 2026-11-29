@@ -2231,6 +2231,21 @@ const PRODUCTS = [
 
 ];
 
+/* ---- Brand names ERP uses → the site's brand name. ERP keeps each brand's full name
+   (e.g. "Mitsubishi Electric"); the site's brand pages, logos and URLs were built on the
+   short name. A brand listed here keeps its /brands/<slug>/ URL and its BRANDS entry,
+   while product pages show the ERP name. Site-maintained, not written by ERP. */
+const BRAND_ALIASES = {
+  "Mitsubishi Electric": "Mitsubishi",
+  "Schneider Electric": "Schneider",
+  "Bürkert": "Burkert",
+  "ASA": "ASA-Schalttechnik",
+  "The Imaging Source": "ImagingSource",
+  "Weintek": "Weinview",
+  "Engler": "ENGLER",
+  "MEAN WELL": "Mean Well"
+};
+
 /* ---- Brand wall — 35+ brands we supply
    `logo` points to a real PNG/SVG in assets/brands/; if missing, render text-only fallback.
    `color` is the brand's primary color, used to render the text logo with brand identity. */

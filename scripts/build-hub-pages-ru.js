@@ -20,7 +20,8 @@
 const fs = require('fs');
 const path = require('path');
 const {
-  ROOT, loadGlobals, productUrl, productSlug, categoryUrl, brandUrl, brandSlug, escHtml, assetUrl
+  ROOT, loadGlobals, productUrl, productSlug, categoryUrl, brandUrl, brandSlug, escHtml, assetUrl,
+  brandOf: siteBrandOf
 } = require('./lib/site-data');
 
 const {
@@ -32,7 +33,7 @@ function productHasRealPhoto(p) { return (PRODUCT_PHOTOS[p.model] || []).some((x
 function productHasVideo(p) { return !!(PRODUCT_VIDEOS[p.model] && PRODUCT_VIDEOS[p.model].length); }
 function productMediaScore(p) { return (productHasRealPhoto(p) ? 2 : 0) + (productHasVideo(p) ? 1 : 0); }
 function sortByMedia(list) { return list.slice().sort((a, b) => productMediaScore(b) - productMediaScore(a)); }
-function brandOf(name) { return BRANDS.find(b => b.name === name); }
+function brandOf(name) { return siteBrandOf(BRANDS, name); }
 function specRu(p) { return PRODUCT_SPEC_RU[p.model] || p.spec; }
 function ruCategoryUrl(catKey) { return '/ru/products/' + catKey + '/'; }
 function ruBrandUrl(brandName) { return '/ru/brands/' + brandSlug(brandName) + '/'; }

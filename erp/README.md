@@ -74,7 +74,17 @@ slug         = [slugPiece(brand), slugPiece(series), slugPiece(model)] without e
 pages        = /products/<slug>/  and  /ru/products/<slug>/
 ```
 
-Same as `productSlug()` in `scripts/lib/site-data.js` and `js/main.js`.
+Same as `computedSlug()` / `productSlug()` in `scripts/lib/site-data.js` and `js/main.js`.
+
+ERP locks each product's slug when it takes the site over (import), so a later change of
+brand, series or model (for example a brand renamed to its full name) never moves a page.
+A `slug` in site-data therefore wins over the computed one: it must be lowercase a-z, 0-9
+and single hyphens, and unique. `apply-site-data.js` keeps it on the `PRODUCTS` entry only
+when it differs from the computed slug; `productSlug()` uses it when present.
+
+Brand pages (`/brands/<slug>/`) and brand logos are keyed by the site's brand name. When
+ERP calls a brand by another name (its full name, e.g. "Mitsubishi Electric"), add it to
+`BRAND_ALIASES` in `js/data.js` so the brand keeps its page URL and `BRANDS` entry.
 
 ## build.sh
 

@@ -14,6 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const { ROOT, EXTRA_KEYS, REGIONS, loadSite, plain, siteVocab, validate, readJson } = require('./lib');
+const { computedSlug } = require('../scripts/lib/site-data');
 
 function applySiteData(data, root = ROOT) {
   const site = loadSite(root);
@@ -26,6 +27,9 @@ function applySiteData(data, root = ROOT) {
   const products = data.products.map((p) => {
     const entry = {};
     for (const [k, v] of Object.entries(p)) if (!EXTRA_KEYS.includes(k)) entry[k] = v;
+    // Keep the slug only where it differs from brand + series + model, so pages stay at
+    // their locked URL; matching slugs are left out and data.js stays unchanged
+    if (typeof p.slug === 'string' && p.slug && p.slug !== computedSlug(entry)) entry.slug = p.slug;
     return entry;
   });
   const maps = {

@@ -34,8 +34,14 @@ function slugPiece(s) {
     .replace(/-+/g, '-')
     .replace(/^-|-$/g, '');
 }
-function productSlug(p) {
+/* Slug computed from brand + series + model. */
+function computedSlug(p) {
   return [slugPiece(p.brand), slugPiece(p.series), slugPiece(p.model)].filter(Boolean).join('-');
+}
+/* A product's URL slug. ERP locks each product's slug when it takes the site over, so a
+   later change of brand / series / model never moves a page: a stored `slug` wins. */
+function productSlug(p) {
+  return typeof p.slug === 'string' && p.slug ? p.slug : computedSlug(p);
 }
 function productUrl(p) { return '/products/' + productSlug(p) + '/'; }
 
@@ -45,7 +51,15 @@ function productUrl(p) { return '/products/' + productSlug(p) + '/'; }
 function categorySlug(catKey) { return catKey; }
 function categoryUrl(catKey) { return '/products/' + categorySlug(catKey) + '/'; }
 
-function brandSlug(name) { return slugPiece(name); }
+/* ERP brand name → the site's brand name (BRAND_ALIASES in js/data.js), so a brand ERP
+   calls by its full name keeps its brand page URL and BRANDS entry. Same as js/main.js. */
+let brandAliases = null;
+function siteBrand(name) {
+  if (!brandAliases) brandAliases = loadGlobals('js/data.js').BRAND_ALIASES || {};
+  return Object.prototype.hasOwnProperty.call(brandAliases, name) ? brandAliases[name] : name;
+}
+function brandOf(brands, name) { const n = siteBrand(name); return brands.find(b => b.name === n); }
+function brandSlug(name) { return slugPiece(siteBrand(name)); }
 function brandUrl(name) { return '/brands/' + brandSlug(name) + '/'; }
 
 const STATUS_AVAIL = {
@@ -66,7 +80,7 @@ function escHtml(s) {
 }
 
 module.exports = {
-  ROOT, loadGlobals, slugPiece, productSlug, productUrl,
-  categorySlug, categoryUrl, brandSlug, brandUrl,
+  ROOT, loadGlobals, slugPiece, computedSlug, productSlug, productUrl,
+  categorySlug, categoryUrl, siteBrand, brandOf, brandSlug, brandUrl,
   STATUS_AVAIL, escHtml, assetUrl
 };
