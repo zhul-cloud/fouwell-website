@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T10:57:39.113386666Z",
-  "release": "WP20261129008",
+  "generatedAt": "2026-11-29T11:00:19.599619818Z",
+  "release": "WP20261129009",
   "products": [
     {
       "cat": "controllers",
@@ -1145,6 +1145,7 @@
           }
         ]
       },
+      "release": "WP20261129008",
       "spec_ru": "TFT сенсорный экран 10,4\", 640×480, RS-232/422/485 + Ethernet, IP65, оригинал Япония",
       "linkedin": "NS10-TV01B-V2.png",
       "sell_price": 892.45,
@@ -1176,8 +1177,7 @@
           "note": "NA-series is OMRON's current-generation HMI and isn't a drop-in replacement (different mounting, different software — Sysmac Studio/NA-Designer instead of CX-Designer). Treat it as a planned upgrade, not a direct swap."
         }
       ],
-      "sell_price_currency": "USD",
-      "release": "WP20261129008"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -1235,7 +1235,8 @@
           "type": "direct"
         }
       ],
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "drives",
@@ -2622,6 +2623,7 @@
           "title": "Midnight Shutdown"
         }
       ],
+      "release": "WP20261129008",
       "spec_ru": "Плата защиты входного моста, 3 компонента Vishay, RoHS, оригинал Финляндия",
       "applications": [
         {
@@ -2629,8 +2631,7 @@
           "icon": "🔧",
           "title": "Drive input-bridge repair"
         }
-      ],
-      "release": "WP20261129008"
+      ]
     },
     {
       "cat": "spares",
@@ -2693,6 +2694,7 @@
           "title": "Powers Up Goes Dark"
         }
       ],
+      "release": "WP20261129008",
       "spec_ru": "Плата питания для приводов, оригинал Финляндия",
       "applications": [
         {
@@ -2700,8 +2702,7 @@
           "icon": "🔧",
           "title": "Drive power-supply board repair"
         }
-      ],
-      "release": "WP20261129008"
+      ]
     },
     {
       "cat": "spares",
@@ -2871,6 +2872,7 @@
           }
         ]
       },
+      "release": "WP20261129008",
       "spec_ru": "Плата драйвера затвора IGBT с модулем Fuji 6MBI225U-120, для ACS800/ACS880",
       "linkedin": "68561906A.png",
       "applications": [
@@ -2899,8 +2901,7 @@
           "from": "Full ACS800/ACS880 power stage replacement",
           "note": "If the IGBT module itself (not just the gate driver) has failed, you'll need the module and board together — send us your drive's full type code and we'll confirm what's needed."
         }
-      ],
-      "release": "WP20261129008"
+      ]
     },
     {
       "cat": "spares",
@@ -2963,6 +2964,7 @@
           "title": "The Cable Nobody Stocks"
         }
       ],
+      "release": "WP20261129008",
       "spec_ru": "Кабель панели управления приводом, 3 м",
       "linkedin": "3ABD64644521.png",
       "applications": [
@@ -2971,8 +2973,7 @@
           "icon": "🔧",
           "title": "Drive control panel connection repair"
         }
-      ],
-      "release": "WP20261129008"
+      ]
     },
     {
       "cat": "spares",
@@ -3309,7 +3310,8 @@
           "icon": "🏭",
           "title": "Small machine speed control"
         }
-      ]
+      ],
+      "release": "WP20261129009"
     },
     {
       "cat": "controllers",
@@ -3604,7 +3606,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "sensors",
@@ -4066,7 +4069,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "sensors",
@@ -4243,6 +4247,7 @@
           "title": "Setpoint Is Safety"
         }
       ],
+      "release": "WP20261129008",
       "spec_ru": "Реле давления, 240–4800 PSI, смачиваемые части из нержавеющей стали, NEMA 4, 10 А, оригинал США",
       "linkedin": "B2T-A48SS-P5.png",
       "sell_price": 866,
@@ -4254,8 +4259,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129008"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -4421,6 +4425,7 @@
           "title": "AWith ABar Not Just A"
         }
       ],
+      "release": "WP20261129008",
       "spec_ru": "Инкрементальный поворотный энкодер, 500 имп./об, вал 8 мм, DC5–30В, дифференциальный выход ABZ",
       "linkedin": "CSP50-8-500BZ-5-30TG5.png",
       "sell_price": 76.76,
@@ -4432,8 +4437,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129008"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -4853,7 +4857,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "servo",
@@ -5061,7 +5066,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "spares",
@@ -5473,7 +5479,8 @@
           "icon": "🏭",
           "title": "Pneumatic actuator control"
         }
-      ]
+      ],
+      "release": "WP20261129009"
     },
     {
       "cat": "controllers",
@@ -5965,6 +5972,7 @@
           "title": "From the Box to the Interface"
         }
       ],
+      "release": "WP20261129008",
       "spec_ru": "Siemens 6SL3120-2TE21-0AA4 — сдвоенный модуль двигателя SINAMICS S120 с двумя независимыми выходами 9 А при 3AC 400 В, питание от общей шины DC600В, 4 интерфейса DRIVE-CLiQ",
       "sell_price": 628.06,
       "applications": [
@@ -5975,8 +5983,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129008"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -7085,7 +7092,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "spares",
@@ -7147,7 +7155,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "spares",
@@ -7531,7 +7540,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "servo",
@@ -8147,7 +8157,8 @@
       "overview": "The Kinco SZ7PE(10m) is a handheld HMI with a 7-inch, 1024 × 600 display. Its label identifies the 10m cable version; actual length has not been measured. Fouwell has new original stock. Review cable termination, communication requirements and emergency-stop integration before ordering the terminal for your machine.",
       "overview_ru": "Kinco SZ7PE(10m) — ручная панель оператора с экраном 7 дюймов, 1024 × 600. Маркировка указывает исполнение с кабелем 10 м; фактическая длина не измерялась. На фотографиях видны органы управления и концы кабеля. Новый оригинальный товар в наличии. Перед заказом проверьте подключение, требования к связи и схему аварийного останова.",
       "meta_description": "SZ7PE(10m): 10m version on the unit label. 7-inch · 1024 × 600 display. Request a quote from Fouwell.",
-      "meta_description_ru": "SZ7PE(10m): новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell."
+      "meta_description_ru": "SZ7PE(10m): новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
+      "release": "WP20261129009"
     },
     {
       "cat": "controllers",
@@ -8592,7 +8603,8 @@
       "price_source": "web_ref:median_of_2",
       "meta_description": "Eaton XTCE250L22C 250A contactor with 250–500V AC control supply and 2NO/2NC auxiliary contacts. View actual photographs and request a quote.",
       "meta_description_ru": "Контактор Eaton XTCE250L22C, 250 А, питание управления 250–500 В AC, контакты 2НО/2НЗ. Фотографии изделия и запрос предложения.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129009"
     },
     {
       "cat": "controllers",
@@ -8684,11 +8696,11 @@
           "title": "TA25DU Mounting Kit"
         }
       ],
+      "release": "WP20261129008",
       "spec_ru": "Комплект одиночного монтажа ABB DB25/25A для теплового реле TA25DU; реле приобретается отдельно.",
       "sell_price": 30,
       "price_source": "user_provided",
-      "sell_price_currency": "USD",
-      "release": "WP20261129008"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -8730,6 +8742,7 @@
           "title": "The Current Range"
         }
       ],
+      "release": "WP20261129008",
       "overview": "ABB 1SAZ211201R2040 identifies the TA25DU-8.5M thermal overload relay. The ABB catalog lists a 6.0–8.5 A setting range and Class 10A. Check motor full-load current and the exact contactor model against ABB selection data before ordering. Availability and commercial terms are confirmed per enquiry.",
       "sell_price": 28,
       "overview_ru": "ABB 1SAZ211201R2040 — заказной номер теплового реле перегрузки TA25DU-8.5M. В каталоге ABB указаны диапазон настройки 6,0–8,5 A и класс срабатывания 10A. Перед заказом сверьте номинальный ток двигателя и точную модель контактора с данными ABB. Наличие и условия продажи уточняются по запросу.",
@@ -8738,8 +8751,7 @@
       "authenticity_note": "Confirm the offered unit's source, condition and available documentation for the exact batch before ordering.",
       "meta_description_ru": "ABB 1SAZ211201R2040 TA25DU-8.5M, тепловое реле перегрузки 6,0–8,5 A, класс 10A. Сверьте ток двигателя и контактор. Наличие уточняется.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и доступные документы именно для предлагаемой партии.",
-      "release": "WP20261129008"
+      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и доступные документы именно для предлагаемой партии."
     },
     {
       "cat": "spares",
@@ -8815,6 +8827,7 @@
       ],
       "series": "TA25DU",
       "status": "quote",
+      "release": "WP20261129008",
       "spec_ru": "Тепловое реле перегрузки ABB TA25DU-19M, диапазон настройки 13,0–19,0 A, класс срабатывания 10A.",
       "overview": "ABB 1SAZ211201R2047 identifies the TA25DU-19M thermal overload relay. ABB lists a 13.0–19.0 A setting range and Class 10A. Verify motor full-load current and the exact contactor model before selection. Availability and commercial terms are confirmed per enquiry.",
       "sell_price": 29.87,
@@ -8824,8 +8837,7 @@
       "authenticity_note": "Confirm the offered batch source, condition and available documentation before ordering.",
       "meta_description_ru": "ABB 1SAZ211201R2047 TA25DU-19M, тепловое реле перегрузки 13.0–19.0 A, класс 10A. Проверьте ток двигателя и модель контактора. Наличие уточняется.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и документы именно для предлагаемой партии.",
-      "release": "WP20261129008"
+      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и документы именно для предлагаемой партии."
     },
     {
       "cat": "servo",
@@ -9627,6 +9639,7 @@
           }
         ]
       },
+      "release": "WP20261129008",
       "spec_ru": "Контактор AX32-30-10-80, 3 полюса + 1 НО вспомогательный контакт, AC-3 32 А / 15 кВт при 380–400 В, катушка 220–230 В 50 Гц / 230–240 В 60 Гц",
       "overview": "ABB 1SBL281074R8010 is the AX32-30-10-80 three-pole contactor with one built-in normally open auxiliary contact. Its AC coil is rated 220–230 V at 50 Hz or 230–240 V at 60 Hz. Motor duty is 32 A, 15 kW at 380–400 V AC. New original stock is USD 65 per unit.",
       "sell_price": 65,
@@ -9638,8 +9651,7 @@
       "meta_description_ru": "ABB AX32-30-10-80 / 1SBL281074R8010, AC-3 32 А, 15 кВт при 400 В. Катушка 220–230 В 50 Гц / 230–240 В 60 Гц. Новый оригинал, 65 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 65 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129008"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -9737,6 +9749,7 @@
           }
         ]
       },
+      "release": "WP20261129008",
       "spec_ru": "Контактор AX25-30-10-80, 3 полюса + 1 НО вспомогательный контакт, AC-3 25 А / 11 кВт при 380–400 В, катушка 220–230 В 50 Гц / 230–240 В 60 Гц",
       "overview": "ABB 1SBL931074R8010 is the AX25-30-10-80 three-pole AC contactor with one built-in normally open auxiliary contact. Its motor-duty rating is 25 A, 11 kW at 380–400 V AC. The R80 coil uses 220–230 V at 50 Hz or 230–240 V at 60 Hz. New original stock is USD 85 per unit.",
       "sell_price": 85,
@@ -9748,8 +9761,7 @@
       "meta_description_ru": "ABB AX25-30-10-80 / 1SBL931074R8010, AC-3 25 А, 11 кВт при 400 В. Катушка R80 220–230 В 50 Гц / 230–240 В 60 Гц. Новый оригинал, 85 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 85 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129008"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -9935,6 +9947,7 @@
           }
         ]
       },
+      "release": "WP20261129008",
       "spec_ru": "Автоматический выключатель SH202-C16 серии SH200, 2 полюса, 16 А, характеристика C, маркировка 400 В AC / 6 кА",
       "overview": "ABB 2CDS212001R0164 is the SH202-C16 miniature circuit breaker from the SH200 family. This two-pole, C-curve device has a rated current of 16 A and front markings of 400 V AC and 6 kA. The photographed side label is marked Made in China. Fouwell confirms new original stock at USD 80 per unit.",
       "sell_price": 80,
@@ -9946,8 +9959,7 @@
       "meta_description_ru": "ABB 2CDS212001R0164 SH202-C16: автоматический выключатель, 2 полюса, 16 А, характеристика C. Новый оригинальный товар в наличии, 80 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 80 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129008"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -10487,7 +10499,8 @@
       "meta_description_ru": "Kinco MD204L: монохромный дисплей 4,3 дюйма, 192 × 64 и 20 клавиш. Перед заказом уточните ревизию и питание.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По данным продавца, товар новый и оригинальный; документы партии уточняются при запросе предложения.",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129009"
     },
     {
       "cat": "hmi",
@@ -11275,7 +11288,8 @@
       "authenticity_note": "Seller-confirmed as new original stock; ask us to confirm the unit label and order details.",
       "meta_description_ru": "Интегрированный сервомотор Leadshine iSV2-CAN8075V48G: 750 Вт, 48 В DC, CANopen, энкодер 17 бит и тормоз. Новый оригинал, USD 248.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "По данным продавца, товар новый и оригинальный; маркировку устройства и условия заказа подтвердите при запросе."
+      "authenticity_note_ru": "По данным продавца, товар новый и оригинальный; маркировку устройства и условия заказа подтвердите при запросе.",
+      "release": "WP20261129009"
     },
     {
       "cat": "sensors",
@@ -11494,7 +11508,8 @@
       "authenticity_note": "Seller-confirmed as new original stock. Confirm the unit label and order terms with the quotation.",
       "meta_description_ru": "Электрод HORIBA 6108-50B: диапазон pH 0–14, кабель 5 м. Проверьте совместимость с держателем и условия процесса.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Продавец подтверждает, что товар новый и оригинальный. Сверьте маркировку изделия и условия поставки в коммерческом предложении."
+      "authenticity_note_ru": "Продавец подтверждает, что товар новый и оригинальный. Сверьте маркировку изделия и условия поставки в коммерческом предложении.",
+      "release": "WP20261129009"
     },
     {
       "cat": "spares",
@@ -11877,8 +11892,8 @@
           "title": "Packaging Walkthrough"
         }
       ],
-      "spec_ru": "Модуль дискретного ввода серии NX: 4 входа PNP, номинальное напряжение 12–24 В постоянного тока, 12-контактная безвинтовая клеммная колодка.",
-      "release": "WP20261129008"
+      "release": "WP20261129008",
+      "spec_ru": "Модуль дискретного ввода серии NX: 4 входа PNP, номинальное напряжение 12–24 В постоянного тока, 12-контактная безвинтовая клеммная колодка."
     },
     {
       "cat": "drives",
