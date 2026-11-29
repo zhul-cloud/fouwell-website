@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T11:00:19.599619818Z",
-  "release": "WP20261129009",
+  "generatedAt": "2026-11-29T11:02:43.165705314Z",
+  "release": "WP20261129010",
   "products": [
     {
       "cat": "controllers",
@@ -1217,6 +1217,7 @@
       ],
       "series": "MX2",
       "status": "discont",
+      "release": "WP20261129009",
       "spec_ru": "Компактный преобразователь частоты 0,2 кВт, однофазный 200 В",
       "linkedin": "3G3MX2-AB002-V1.png",
       "sell_price": 671,
@@ -1235,8 +1236,7 @@
           "type": "direct"
         }
       ],
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -1718,7 +1718,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "drives",
@@ -1776,7 +1777,8 @@
           "type": "successor"
         }
       ],
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "drives",
@@ -3302,6 +3304,7 @@
           "title": "Conveyor Stopped Mid Shift"
         }
       ],
+      "release": "WP20261129009",
       "spec_ru": "Преобразователь частоты 0,4 кВт/0,5 л.с., трёхфазный 380–480 В, CE/UL, встроенный ЭМС-фильтр",
       "linkedin": "LSLV0004G100-4E0NN.png",
       "applications": [
@@ -3310,8 +3313,7 @@
           "icon": "🏭",
           "title": "Small machine speed control"
         }
-      ],
-      "release": "WP20261129009"
+      ]
     },
     {
       "cat": "controllers",
@@ -3595,6 +3597,7 @@
       ],
       "series": "CP6702",
       "status": "instock",
+      "release": "WP20261129009",
       "spec_ru": "Панельный ПК с сенсорным экраном 15\", Celeron 1,4 ГГц, 2 ГБ ОЗУ, 20 ГБ CFast, DC24В",
       "linkedin": "CP6702-1028-0040.png",
       "sell_price": 9932.25,
@@ -3606,8 +3609,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -3922,7 +3924,8 @@
           "icon": "🏭",
           "title": "HART-integrated process control"
         }
-      ]
+      ],
+      "release": "WP20261129010"
     },
     {
       "cat": "sensors",
@@ -3988,7 +3991,8 @@
           "icon": "🧪",
           "title": "High-pressure vessel level measurement"
         }
-      ]
+      ],
+      "release": "WP20261129010"
     },
     {
       "cat": "sensors",
@@ -4059,6 +4063,7 @@
           "title": "Two Outputs One Sensor"
         }
       ],
+      "release": "WP20261129009",
       "spec_ru": "Датчик приближения, аналоговый выход 0–10 В + дискретный выход, teach-in настройка, 15–30 В DC",
       "sell_price": 709.04,
       "applications": [
@@ -4069,8 +4074,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -4160,7 +4164,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "sensors",
@@ -4771,7 +4776,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "drives",
@@ -4846,6 +4852,7 @@
           "title": "Not Rare Parts"
         }
       ],
+      "release": "WP20261129009",
       "spec_ru": "Однофазный мотор-редуктор переменного тока, 120 Вт, 220 В 60 Гц, 1350 об/мин, передаточное число 20:1",
       "linkedin": "5GN-20-K.png",
       "sell_price": 257.21,
@@ -4857,8 +4864,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -5056,6 +5062,7 @@
           "title": "Nameplate Verified"
         }
       ],
+      "release": "WP20261129009",
       "spec_ru": "AirTAC X-PK506 — механическое реле давления с автовозвратом, регулируемый диапазон 1–6 кгс/см² и дифференциал 1–4 кгс/см²",
       "sell_price": 29.45,
       "applications": [
@@ -5066,8 +5073,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -5472,6 +5478,7 @@
           "title": "The Low-Power Pilot Head"
         }
       ],
+      "release": "WP20261129009",
       "spec_ru": "3/4-ходовой соленоидный и ручной/пневматический клапан, катушка 24 В DC 8,5 Вт, 25–150 PSI",
       "applications": [
         {
@@ -5479,8 +5486,7 @@
           "icon": "🏭",
           "title": "Pneumatic actuator control"
         }
-      ],
-      "release": "WP20261129009"
+      ]
     },
     {
       "cat": "controllers",
@@ -6433,7 +6439,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "servo",
@@ -6499,7 +6506,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "controllers",
@@ -6642,7 +6650,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "hmi",
@@ -6812,7 +6821,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "controllers",
@@ -7082,6 +7092,7 @@
       ],
       "series": "AG-39",
       "status": "instock",
+      "release": "WP20261129009",
       "spec_ru": "Магнитный выключатель, 2-проводной электронный, нормально разомкнутый, монтаж в Т-паз",
       "sell_price": 5.48,
       "applications": [
@@ -7092,8 +7103,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -7145,6 +7155,7 @@
       ],
       "series": "SZR-LY",
       "status": "instock",
+      "release": "WP20261129009",
       "spec_ru": "Промежуточное реле, 4PDT (4NO/4NC), 10 А, катушка 220 В AC, светодиодный индикатор",
       "sell_price": 18.79,
       "applications": [
@@ -7155,8 +7166,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -7218,7 +7228,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "controllers",
@@ -7525,6 +7536,7 @@
       ],
       "series": "BTL7",
       "status": "instock",
+      "release": "WP20261129009",
       "spec_ru": "Магнитострикционный датчик перемещения Micropulse, штоковое исполнение, выход 4-20 мА, диапазон 400 мм, разъём M12, 8 контактов",
       "sell_price": 969.99,
       "applications": [
@@ -7540,8 +7552,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -8153,12 +8164,12 @@
           "title": "Cable Connection"
         }
       ],
+      "release": "WP20261129009",
       "spec_ru": "Ручная панель оператора HMI, 7 дюймов, резистивный сенсорный экран 1024×600, исполнение с кабелем 10 м согласно маркировке устройства",
       "overview": "The Kinco SZ7PE(10m) is a handheld HMI with a 7-inch, 1024 × 600 display. Its label identifies the 10m cable version; actual length has not been measured. Fouwell has new original stock. Review cable termination, communication requirements and emergency-stop integration before ordering the terminal for your machine.",
       "overview_ru": "Kinco SZ7PE(10m) — ручная панель оператора с экраном 7 дюймов, 1024 × 600. Маркировка указывает исполнение с кабелем 10 м; фактическая длина не измерялась. На фотографиях видны органы управления и концы кабеля. Новый оригинальный товар в наличии. Перед заказом проверьте подключение, требования к связи и схему аварийного останова.",
       "meta_description": "SZ7PE(10m): 10m version on the unit label. 7-inch · 1024 × 600 display. Request a quote from Fouwell.",
-      "meta_description_ru": "SZ7PE(10m): новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "release": "WP20261129009"
+      "meta_description_ru": "SZ7PE(10m): новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell."
     },
     {
       "cat": "controllers",
@@ -8596,6 +8607,7 @@
           "title": "Control Supply"
         }
       ],
+      "release": "WP20261129009",
       "spec_ru": "Трёхполюсный нереверсивный контактор XT IEC, 250 А; питание управления 250–500 В AC, 40–60 Гц; контакты 2НО+2НЗ; 132 кВт при 400 В AC-3; изготовлен в Румынии",
       "overview": "The Eaton XTCE250L22C is a three-pole, non-reversing IEC contactor rated 250A with two normally open and two normally closed auxiliary contacts. The photographed carton identifies DILM250/22(RAC500), a 250–500V AC control supply and 132kW at 400V AC-3. New original stock is available. Check the control circuit before requesting a quote.",
       "sell_price": 3187.74,
@@ -8603,8 +8615,7 @@
       "price_source": "web_ref:median_of_2",
       "meta_description": "Eaton XTCE250L22C 250A contactor with 250–500V AC control supply and 2NO/2NC auxiliary contacts. View actual photographs and request a quote.",
       "meta_description_ru": "Контактор Eaton XTCE250L22C, 250 А, питание управления 250–500 В AC, контакты 2НО/2НЗ. Фотографии изделия и запрос предложения.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -9541,7 +9552,8 @@
       "meta_description_ru": "Pilz PNOZ XV1P 777602, реле безопасности 24 В DC, два мгновенных НО и один НО с задержкой 1–30 с. Новый оригинал в наличии, 280 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 280 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129010"
     },
     {
       "cat": "spares",
@@ -10488,6 +10500,7 @@
           }
         ]
       },
+      "release": "WP20261129009",
       "spec_ru": "Kinco MD204L: текстовый дисплей 4,3 дюйма, монохромный экран 192 × 64 и 20 настраиваемых клавиш; проверьте ревизию и напряжение питания перед заказом.",
       "overview": "Kinco MD204L is a programmable text display with a 4.3-inch monochrome 192 × 64 screen and 20 configurable keys. Kinco documents differ on input voltage by version, so verify the unit revision and label before connecting power. Fouwell lists new original stock at USD 53 per unit; quantity is confirmed by quotation.",
       "sell_price": 53,
@@ -10499,8 +10512,7 @@
       "meta_description_ru": "Kinco MD204L: монохромный дисплей 4,3 дюйма, 192 × 64 и 20 клавиш. Перед заказом уточните ревизию и питание.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По данным продавца, товар новый и оригинальный; документы партии уточняются при запросе предложения.",
-      "order_terms_by_quote": true,
-      "release": "WP20261129009"
+      "order_terms_by_quote": true
     },
     {
       "cat": "hmi",
@@ -10595,7 +10607,8 @@
       "price_source": "internal",
       "meta_description": "STIKO pressure gauge, Fouwell internal ID S/N.024366. New original, in stock, USD 120. Confirm the manufacturer's order code, range and process connection before ordering.",
       "meta_description_ru": "Манометр STIKO, внутренний артикул Fouwell S/N.024366. Новое оригинальное изделие в наличии, 120 USD. Перед заказом уточните код производителя, диапазон и присоединение.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129010"
     },
     {
       "cat": "spares",
@@ -10764,7 +10777,8 @@
       "order_terms_note_ru": "По подтверждению продавца, товар новый и оригинальный, в наличии. Цена предложения: 250 CNY. Уточните количество и условия заказа; перед заменой проверьте полную маркировку /ED2.",
       "sell_price_currency": "CNY",
       "authenticity_note_ru": "По подтверждению продавца, товар новый и оригинальный. Сверьте суффикс /ED2 по полной маркировке; сведения об официальном канале поставки не представлены.",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129010"
     },
     {
       "cat": "spares",
@@ -10977,7 +10991,8 @@
       "order_terms_note_ru": "При запросе предложения уточните количество, сроки поставки, гарантию, оплату и упаковку.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По подтверждению пользователя, товар новый, оригинальный и имеется в наличии. Точный номер SY5140-5L0Z не подтверждён в открытом каталоге SMC; перед заменой проверьте полную маркировку.",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129010"
     },
     {
       "cat": "sensors",
@@ -11279,6 +11294,7 @@
           }
         ]
       },
+      "release": "WP20261129009",
       "spec_ru": "750 Вт, номинально 48 В DC, основное питание 24–60 В DC, CANopen, инкрементальный магнитный энкодер 17 бит, тормоз, IP20",
       "overview": "The Leadshine iSV2-CAN8075V48G is an integrated servo motor rated at 750 W and 48 VDC. It combines a motor, drive and 17-bit incremental magnetic encoder, with CANopen and a brake. Verify the full suffix, supply, controller configuration and mechanical fit before ordering. User-confirmed offer: new original stock at USD 248.",
       "sell_price": 248,
@@ -11288,8 +11304,7 @@
       "authenticity_note": "Seller-confirmed as new original stock; ask us to confirm the unit label and order details.",
       "meta_description_ru": "Интегрированный сервомотор Leadshine iSV2-CAN8075V48G: 750 Вт, 48 В DC, CANopen, энкодер 17 бит и тормоз. Новый оригинал, USD 248.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "По данным продавца, товар новый и оригинальный; маркировку устройства и условия заказа подтвердите при запросе.",
-      "release": "WP20261129009"
+      "authenticity_note_ru": "По данным продавца, товар новый и оригинальный; маркировку устройства и условия заказа подтвердите при запросе."
     },
     {
       "cat": "sensors",
@@ -11480,6 +11495,7 @@
           }
         ]
       },
+      "release": "WP20261129009",
       "spec_ru": "Комбинированный электрод pH HORIBA купольного типа, диапазон pH 0–14, стандартный кабель 5 м, номер изделия 3200265000",
       "overview": "HORIBA 6108-50B is a dome-type combination pH electrode with a pH 0–14 range and standard 5 m cable.",
       "sell_price": 452,
@@ -11508,8 +11524,7 @@
       "authenticity_note": "Seller-confirmed as new original stock. Confirm the unit label and order terms with the quotation.",
       "meta_description_ru": "Электрод HORIBA 6108-50B: диапазон pH 0–14, кабель 5 м. Проверьте совместимость с держателем и условия процесса.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Продавец подтверждает, что товар новый и оригинальный. Сверьте маркировку изделия и условия поставки в коммерческом предложении.",
-      "release": "WP20261129009"
+      "authenticity_note_ru": "Продавец подтверждает, что товар новый и оригинальный. Сверьте маркировку изделия и условия поставки в коммерческом предложении."
     },
     {
       "cat": "spares",
