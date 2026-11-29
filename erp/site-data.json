@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T10:46:31.575095814Z",
-  "release": "WP20261129004",
+  "generatedAt": "2026-11-29T10:49:31.464828853Z",
+  "release": "WP20261129005",
   "products": [
     {
       "cat": "controllers",
@@ -1654,7 +1654,8 @@
           "note": "Different generation, different connectors/cabling — send your exact original part number and we'll confirm true compatibility rather than going by series name alone."
         }
       ],
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "sensors",
@@ -2142,7 +2143,8 @@
           "note": "Same A1000 family but a different kW rating or voltage class — send your nameplate details and we'll confirm the exact cross-reference."
         }
       ],
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "servo",
@@ -2520,7 +2522,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "spares",
@@ -3028,6 +3031,7 @@
           "title": "Two Boards Later"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Сдвоенный пластиковый оптоволоконный кабель, 5 м, между платой драйвера затвора и главной платой управления",
       "linkedin": "61059113.png",
       "applications": [
@@ -3036,8 +3040,7 @@
           "icon": "🔌",
           "title": "Gate drive to main board signal isolation"
         }
-      ],
-      "release": "WP20261129004"
+      ]
     },
     {
       "cat": "controllers",
@@ -3210,7 +3213,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "drives",
@@ -4596,7 +4600,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "spares",
@@ -4659,6 +4664,7 @@
           "title": "Change Interval No Waiting"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Сменный гидравлический фильтрующий элемент, оригинал завода Германия",
       "sell_price": 234.8,
       "applications": [
@@ -4669,8 +4675,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -4946,6 +4951,7 @@
           "title": "Not Just Any Contactor"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "ABB UA75-30-00RA — контактор для коммутации конденсаторов, рассчитан на 400 В/60 квар для коррекции коэффициента мощности",
       "sell_price": 281.12,
       "applications": [
@@ -4956,8 +4962,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -5206,6 +5211,7 @@
           "title": "Unboxed and Verified"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Саморегулирующийся регулятор температуры воды, DN15, PN16, диапазон регулирования 50–90 °C, без внешнего питания",
       "sell_price": 415.9,
       "applications": [
@@ -5216,8 +5222,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -6052,6 +6057,7 @@
           "title": "Is 40A Enough"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Siemens 6EP3437-8SB00-0AY0 — импульсный блок питания серии SITOP PSU8200, вход 3AC 400–500 В, выход DC24В/40А, регулировка 24–28 В",
       "sell_price": 314.69,
       "applications": [
@@ -6072,8 +6078,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -6834,7 +6839,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "controllers",
@@ -6888,7 +6894,8 @@
         }
       ],
       "price_source": "web_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "sensors",
@@ -7431,7 +7438,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "sensors",
@@ -7563,7 +7571,8 @@
       "condition_note": "The only sourcing lead we have found for this part number is refurbished stock, not new production.",
       "condition_note_ru": "Единственный найденный источник этой детали — восстановленные единицы, не новое производство.",
       "sell_price_currency": "USD",
-      "no_known_replacement": true
+      "no_known_replacement": true,
+      "release": "WP20261129005"
     },
     {
       "cat": "controllers",
@@ -7698,7 +7707,8 @@
       "spec_ru": "7-дюймовая сенсорная панель оператора (HMI), разрешение 800×480, порты USB/Ethernet/два последовательных порта, питание DC24В, новая, в заводской упаковке, 2 шт. в наличии",
       "sell_price": 250.15,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129005"
     },
     {
       "cat": "drives",
@@ -7967,11 +7977,11 @@
           "title": "Stacked Boxes One Verified Module"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Модуль расширения релейных выходов серии DVP-ES2, 8 точек, питание 24В DC, выход 2,0 А 250В AC, сертификаты CE/UL/KC, несколько штук в наличии",
       "sell_price": 119.91,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -8013,11 +8023,11 @@
           "title": "One CPUNo Extra Module"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Компактный ПЛК серии DVP-EX2, 8 дискретных входов/6 релейных выходов, встроенные 4 аналоговых входа/2 аналоговых выхода, 32-битный процессор, сертификаты CE/UL/EAC, несколько штук в наличии",
       "sell_price": 287.43,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -8203,12 +8213,12 @@
           "title": "Duty Rating"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Преобразователь частоты V1000, трёхфазное питание 380–480 В, 1,5 кВт / 4,1 А при нормальной нагрузке или 0,75 кВт / 3,4 А при тяжёлой нагрузке, IP20; произведён в Китае",
       "overview": "The Yaskawa CIMR-VB4A0004BBA is a V1000 variable-frequency drive for three-phase 380–480V supply. It is rated 1.5kW / 4.1A at normal duty and 0.75kW / 3.4A at heavy duty. Fouwell has new original stock. Include the motor nameplate and load duty when requesting a replacement quote.",
       "overview_ru": "Yaskawa CIMR-VB4A0004BBA — преобразователь частоты V1000 для трёхфазного питания 380–480 В. Номиналы: 1,5 кВт / 4,1 А при нормальной нагрузке и 0,75 кВт / 3,4 А при тяжёлой нагрузке. Новый оригинальный товар в наличии. Перед заказом сопоставьте ток двигателя, напряжение питания и режим нагрузки. Отправьте шильдик двигателя для расчёта предложения.",
       "meta_description": "CIMR-VB4A0004BBA: Normal duty: 1.5kW · 4.1A. Heavy duty: 0.75kW · 3.4A. Request a quote from Fouwell.",
-      "meta_description_ru": "CIMR-VB4A0004BBA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "release": "WP20261129004"
+      "meta_description_ru": "CIMR-VB4A0004BBA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell."
     },
     {
       "cat": "drives",
@@ -8250,6 +8260,7 @@
           "title": "Heavy Duty Current"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Преобразователь частоты A1000, 400 В, 3 фазы; 75 кВт / 139 А при нормальной нагрузке или 55 кВт / 112 А при тяжёлой нагрузке; на упаковке указано Made in UK",
       "overview": "The Yaskawa CIMR-AC4A0139AAA is a 400V-class A1000 variable-frequency drive. Its normal-duty rating is 75kW / 139A; its heavy-duty rating is 55kW / 112A. Fouwell has new original stock with actual photographs. Compare the motor current against the required duty, then send both nameplates for a quotation.",
       "sell_price": 7049,
@@ -8257,8 +8268,7 @@
       "price_source": "ebay_ref",
       "meta_description": "CIMR-AC4A0139AAA: Normal duty: 75kW · 139A. Heavy duty: 55kW · 112A. Request a quote from Fouwell.",
       "meta_description_ru": "CIMR-AC4A0139AAA: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -8350,6 +8360,7 @@
           "title": "PNP Outputs and Connectors"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Модуль с 64 транзисторными выходами PNP (источник), 12–24 В пост. тока; 0,3 А/точку, 1,6 А/общую цепь и 6,4 А/модуль; два интерфейса MIL40; произведено в Китае",
       "overview": "The OMRON CJ1W-OD262 is a digital output module with 64 PNP sourcing outputs for 12–24V DC loads and two 40-pin MIL interfaces. Mating connectors are not standard accessories. Fouwell has new original stock. Specify output wiring, load current and required connectors in the quotation request.",
       "sell_price": 212.64,
@@ -8357,8 +8368,7 @@
       "price_source": "ebay_ref",
       "meta_description": "CJ1W-OD262: 64 PNP sourcing outputs. 12–24V DC · 2 × 40-pin MIL. Request a quote from Fouwell.",
       "meta_description_ru": "CJ1W-OD262: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -8498,6 +8508,7 @@
           "title": "Coil And Contact"
         }
       ],
+      "release": "WP20261129004",
       "spec_ru": "Трёхполюсный контактор SIRIUS, AC-3: 9 А / 4 кВт при 400 В; катушка 24 В DC, 1 НЗ вспомогательный контакт, типоразмер S00, винтовые клеммы; сделано в Германии",
       "overview": "The Siemens 3RT1016-1BB42 is a three-pole SIRIUS contactor with a 24V DC coil and one normally closed auxiliary contact. Its AC-3 rating at 400V is 9A / 4kW. Fouwell has new original stock. Check the control voltage and auxiliary wiring alongside the motor load before ordering.",
       "sell_price": 42.46,
@@ -8505,8 +8516,7 @@
       "price_source": "ebay_reference",
       "meta_description": "3RT1016-1BB42: 24V DC coil · A1+ / A2-. 1 NC auxiliary · terminals 21–22. Request a quote from Fouwell.",
       "meta_description_ru": "3RT1016-1BB42: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -8928,6 +8938,7 @@
           }
         ]
       },
+      "release": "WP20261129004",
       "spec_ru": "Реле времени «звезда–треугольник», 240–440 В AC, t1: 1–12 или 10–120 с; t2: 0,05/0,1/0,25/0,5 с, DIN-рейка",
       "overview": "OMRON H3DK-GE is a 240–440 VAC, 50/60 Hz DIN rail star-delta timer. Star time uses 1–12 or 10–120 s ranges; transfer delay has four fixed selections. The photographed unit is marked Made in China. New original units are in stock at USD 164.25 each. Confirm control voltage, contact load and timing before ordering.",
       "sell_price": 164.25,
@@ -8938,8 +8949,7 @@
       "reviews_verified": false,
       "meta_description_ru": "OMRON H3DK-GE, реле «звезда–треугольник», 240–440 В AC. Новый оригинал в наличии, 164,25 USD. Проверьте время и нагрузку контактов.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 164,25 USD за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в коммерческом предложении.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -9037,6 +9047,7 @@
           }
         ]
       },
+      "release": "WP20261129004",
       "spec_ru": "Серводвигатель MINAS E, 400 Вт, 1,3 Н·м, 3000 об/мин, инкрементальный энкодер 2500 имп./об., без тормоза",
       "overview": "Panasonic MUMA042P1S is a discontinued MINAS E servo motor rated at 400 W, 1.3 N·m and 3000 r/min. It uses a 2500 P/r incremental encoder and has no holding brake. New original units are in stock at CNY 950 each. Compare the complete motor and driver codes before ordering.",
       "sell_price": 950,
@@ -9047,8 +9058,7 @@
       "reviews_verified": false,
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 950 CNY за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true,
-      "release": "WP20261129004"
+      "order_terms_by_quote": true
     },
     {
       "cat": "controllers",
@@ -9267,7 +9277,8 @@
       "meta_description_ru": "Siemens 6SL3210-5BB17-5BV1 V20, 0,75 кВт, однофазный вход 200–240 В, фильтр C1. Новый оригинал в наличии, 1200 CNY. Проверьте двигатель.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 1200 CNY за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129005"
     },
     {
       "cat": "sensors",
@@ -9801,6 +9812,7 @@
           }
         ]
       },
+      "release": "WP20261129004",
       "spec_ru": "Контактор AX150-30-11-86, 3 полюса, AC-3 150 А / 75 кВт при 380–400 В, вспомогательные 1 НО + 1 НЗ, катушка 400–415 В 50 Гц / 415–440 В 60 Гц",
       "overview": "ABB 1SFL991074R8611 is the AX150-30-11-86 three-pole contactor, rated AC-3 150 A and 75 kW at 380–400 V AC. It has one N/O and one N/C auxiliary contact. Coil code 86 uses 400–415 V at 50 Hz or 415–440 V at 60 Hz. New original stock is USD 130 per unit.",
       "sell_price": 130,
@@ -9812,8 +9824,7 @@
       "meta_description_ru": "ABB AX150-30-11-86 / 1SFL991074R8611: AC-3 150 А, 75 кВт при 400 В, 1НО+1НЗ. Катушка 400–415 В 50 Гц / 415–440 В 60 Гц. 130 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 130 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129004"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -9998,6 +10009,7 @@
           }
         ]
       },
+      "release": "WP20261129004",
       "spec_ru": "Реле безопасности SIRIUS 3TK28 для двуручного управления, 24 В DC, 2 НО + 2 НЗ, 45 мм, винтовые клеммы; модель снята с производства, товар в наличии",
       "overview": "Siemens 3TK2834-1BB40 is a SIRIUS 3TK28 safety relay for two-hand control. The photographed unit is marked 24 V DC, with two N/O and two N/C contacts and screw terminals. Siemens lists the model as phased out. Fouwell confirms new original stock at USD 860 per unit. The batch is marked Made in Germany.",
       "sell_price": 860,
@@ -10009,8 +10021,7 @@
       "meta_description_ru": "Siemens 3TK2834-1BB40: реле двуручного управления, 24 В DC, 2 НО+2 НЗ, винтовые клеммы. Снятая с производства модель, новый оригинал в наличии, 860 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 860 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129004"
+      "order_terms_by_quote": true
     },
     {
       "cat": "controllers",
@@ -10119,7 +10130,8 @@
       "meta_description_ru": "OMRON CP2E-N60DR-D: сетевой ПЛК, 36 входов, 24 релейных выхода, 24 В DC, два Ethernet. Новый оригинальный товар в наличии, 1 600 CNY.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 1 600 CNY за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129005"
     },
     {
       "cat": "spares",
@@ -11603,7 +11615,8 @@
       "meta_description_ru": "Siemens SITOP PSU4200 6EP3336-3SB00-0AX0, источник питания 24 В DC, 20 А, 480 Вт. Поставщик указывает наличие; количество и условия поставки подтвердите при запросе.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По данным поставщика, товар новый и оригинальный. Подтвердите документы партии и страну происхождения предлагаемого изделия; фотографии упаковки сами по себе не подтверждают подлинность.",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129005"
     },
     {
       "cat": "controllers",
@@ -12074,7 +12087,8 @@
           "title": "Packaging Walkthrough"
         }
       ],
-      "spec_ru": "Адаптер PROFIBUS для совместимых приводов ABB, работающих в сети как ведомые устройства."
+      "spec_ru": "Адаптер PROFIBUS для совместимых приводов ABB, работающих в сети как ведомые устройства.",
+      "release": "WP20261129005"
     },
     {
       "cat": "sensors",
@@ -12158,7 +12172,8 @@
           "title": "Drive Walkthrough"
         }
       ],
-      "spec_ru": "Преобразователь частоты PowerFlex 700, 14 А, 10 л. с."
+      "spec_ru": "Преобразователь частоты PowerFlex 700, 14 А, 10 л. с.",
+      "release": "WP20261129005"
     },
     {
       "cat": "spares",
