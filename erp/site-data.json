@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T10:51:52.539412410Z",
-  "release": "WP20261129006",
+  "generatedAt": "2026-11-29T10:54:45.396295271Z",
+  "release": "WP20261129007",
   "products": [
     {
       "cat": "controllers",
@@ -461,7 +461,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "drives",
@@ -1389,7 +1390,8 @@
           "icon": "🏭",
           "title": "Machine tool and pick-and-place axes"
         }
-      ]
+      ],
+      "release": "WP20261129007"
     },
     {
       "cat": "servo",
@@ -2311,6 +2313,7 @@
           "title": "The Line Still Runs Sigma II"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Серводвигатель 400 Вт, 200 В, 2,6 А, 1,27 Н·м, 3000 об/мин, оригинал Япония, устаревшая серия",
       "linkedin": "SGMAH-04ADA-TF13.png",
       "sell_price": 1005.27,
@@ -2332,8 +2335,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -3441,6 +3443,7 @@
       ],
       "series": "GD200A",
       "status": "instock",
+      "release": "WP20261129006",
       "spec_ru": "Преобразователь частоты 18,5 кВт (G, тяжёлый режим) / 22 кВт (P, переменный момент), трёхфазный 380–440 В",
       "linkedin": "GD200A-018G_022P-4.png",
       "sell_price": 1110.59,
@@ -3452,8 +3455,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -3518,6 +3520,7 @@
       ],
       "series": "GP4000",
       "status": "instock",
+      "release": "WP20261129006",
       "spec_ru": "Сенсорная панель TFT 7,5\", 640×480, RS-232/485 + Ethernet, IP65, DC24В",
       "linkedin": "PFXGP4301TADW.png",
       "sell_price": 292.71,
@@ -3529,8 +3532,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -3813,6 +3815,7 @@
           }
         ]
       },
+      "release": "WP20261129006",
       "spec_ru": "Радарный уровнемер 80 ГГц, рупорная антенна PP, диапазон 120 м, 4–20 мА HART, IP66/68, оригинал Германия",
       "linkedin": "PS6X.2SWYDBXATKMKHAXXXXXXX.png",
       "applications": [
@@ -3841,8 +3844,7 @@
           "from": "Earlier VEGAPULS 6X hardware/firmware revisions",
           "note": "Same 80GHz platform — send your exact order code (the long string on the nameplate) and we'll confirm parameter/output compatibility before shipment."
         }
-      ],
-      "release": "WP20261129006"
+      ]
     },
     {
       "cat": "sensors",
@@ -4322,6 +4324,7 @@
           "title": "Crane Stopped Mid Lift"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Многооборотный абсолютный энкодер, 4096×4096 (24 бит), Profibus DP, производство Польша",
       "linkedin": "OCD-DPC1B-1212-C100-H3P.png",
       "sell_price": 635.63,
@@ -4333,8 +4336,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -5373,6 +5375,7 @@
           "title": "Nameplate Verified"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Интеллектуальный цифровой счётчик/измеритель длины для подсчёта и измерения длины на производственной линии",
       "applications": [
         {
@@ -5385,8 +5388,7 @@
           "icon": "📏",
           "title": "In-line length measurement"
         }
-      ],
-      "release": "WP20261129006"
+      ]
     },
     {
       "cat": "spares",
@@ -5626,7 +5628,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "sensors",
@@ -5707,7 +5710,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "servo",
@@ -6166,7 +6170,8 @@
           "icon": "🔍",
           "title": "Compact proximity detection"
         }
-      ]
+      ],
+      "release": "WP20261129007"
     },
     {
       "cat": "servo",
@@ -6264,7 +6269,8 @@
         }
       ],
       "price_source": "web_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "sensors",
@@ -7279,7 +7285,7 @@
       "sell_price_currency": "USD"
     },
     {
-      "cat": "controllers",
+      "cat": "spares",
       "faq": [
         {
           "a": "Direct digital motor status/diagnostics (current, trip cause, etc.) back to the PLC over the network, instead of only a hard-wired trip contact — useful for predictive maintenance and faster fault diagnosis.",
@@ -7360,7 +7366,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "controllers",
@@ -7620,11 +7627,11 @@
           "title": "Two Units Checked"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Плата расширения (BD) с 2 каналами входа термопары для ПЛК серии LX3V, новая, в заводской упаковке, 2 шт. в наличии",
       "sell_price": 234.26,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -7666,11 +7673,11 @@
           "title": "Two Units Wired And Checked"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "ПЛК-контроллер серии LX3V на 32 точки ввода/вывода: 16 дискретных входов, 16 релейных выходов, два последовательных порта, питание AC85-264В, новый, в заводской упаковке, 2 шт. в наличии",
       "sell_price": 591.61,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -7761,7 +7768,8 @@
       "spec_ru": "Преобразователь частоты серии 8200 vector, 0,55 кВт, однофазный вход 1×240 В, производство Франция, 2 шт. в наличии",
       "sell_price": 375.24,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "sensors",
@@ -7806,7 +7814,8 @@
       "spec_ru": "Бесконтактный инфракрасный термометр, диапазон 0-500°C, питание 24В DC, бренд не подтверждён, производство Китай, 2 шт. в наличии",
       "sell_price": 131.47,
       "price_source": "web_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "sensors",
@@ -8425,7 +8434,8 @@
       "price_source": "user_confirmed",
       "meta_description": "6AV6644-0AA01-2AX0: MP377 12 Touch · 12.1-inch. 800 × 600 · 24V DC. Request a quote from Fouwell.",
       "meta_description_ru": "6AV6644-0AA01-2AX0: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "drives",
@@ -8474,7 +8484,8 @@
       "price_source": "user_confirmed",
       "meta_description": "VFD015M21A: 1.5kW · 200–240V AC input. Three-phase 0–240V output · 7A. Request a quote from Fouwell.",
       "meta_description_ru": "VFD015M21A: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "spares",
@@ -8622,7 +8633,8 @@
       "spec_ru": "Карта памяти RAM Siemens SIMATIC S7-400, 1 Мбайт, исполнение long design.",
       "sell_price": 94.37,
       "price_source": "user_confirmed",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129007"
     },
     {
       "cat": "spares",
@@ -8763,6 +8775,7 @@
           "title": "ABB TA25DU-14M Range Check"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Тепловое реле перегрузки ABB TA25DU-14M, диапазон настройки 10,0–14,0 A, класс срабатывания 10A.",
       "overview": "ABB 1SAZ211201R2045 identifies the TA25DU-14M thermal overload relay. ABB lists a 10.0–14.0 A setting range and Class 10A. Verify motor full-load current and the exact contactor model before selection. Availability and commercial terms are confirmed per enquiry.",
       "sell_price": 21.17,
@@ -8772,8 +8785,7 @@
       "authenticity_note": "Confirm the offered batch source, condition and available documentation before ordering.",
       "meta_description_ru": "ABB 1SAZ211201R2045 TA25DU-14M, тепловое реле перегрузки 10.0–14.0 A, класс 10A. Проверьте ток двигателя и модель контактора. Наличие уточняется.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и документы именно для предлагаемой партии.",
-      "release": "WP20261129006"
+      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и документы именно для предлагаемой партии."
     },
     {
       "cat": "spares",
@@ -9385,6 +9397,7 @@
           }
         ]
       },
+      "release": "WP20261129006",
       "spec_ru": "Поплавковый выключатель уровня, серия SSM, артикул G109391, резьбовой корпус крепления и угловой разъём",
       "overview": "ENGLER SSM.1.B1.300.61.S4 is a float level switch identified by article number G109391 on the photographed label. The photos show the rod, float, threaded mounting body and right-angle plug connector. New original units are in stock at USD 326 each. Confirm the exact drawing, contact rating and medium conditions before ordering.",
       "sell_price": 326,
@@ -9396,8 +9409,7 @@
       "meta_description_ru": "ENGLER SSM.1.B1.300.61.S4, поплавковый выключатель G109391. Новый оригинал в наличии, 326 USD. Согласуйте чертёж и рабочую среду.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 326 USD за единицу. Количество, документы проверки, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129006"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -10173,7 +10185,7 @@
       ],
       "slug": "mean-well-edr-75-edr-75-12",
       "spec": "The MEAN WELL EDR-75-12 is a single-output DIN-rail switching power supply rated for 100–240 VAC input and 12 V DC / 6.3 A output, with 75.6 W rated power",
-      "brand": "Mean Well",
+      "brand": "MEAN WELL",
       "model": "EDR-75-12",
       "photo": "EDR-75-12/photos/EDR-75-12_02.jpg",
       "specs": [
@@ -10358,7 +10370,8 @@
       "reviews_verified": false,
       "order_terms_note_ru": "Новый оригинальный товар в наличии. 15 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129007"
     },
     {
       "cat": "hmi",
@@ -10979,6 +10992,7 @@
           "title": "Full Model & I/O Check"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Одноконтурный регулятор температуры Azbil SDC15 для панельного монтажа, вход RTD, импульсный выход для управления SSR, питание AC 100–240 Vac, три релейных выхода событий.",
       "overview": "Azbil C15MTV0RA0100 is a panel-mount SDC15 single-loop temperature controller with RTD input, voltage-pulse output for SSR drive, AC 100–240 Vac supply and three event-relay outputs. Check the sensor range, wiring and option code before replacement.",
       "sell_price": 55,
@@ -10986,8 +11000,7 @@
       "price_source": "internal",
       "meta_description": "Azbil C15MTV0RA0100 SDC15 controller with RTD input, SSR voltage-pulse output, AC 100–240 Vac and three event relays. Check wiring before replacement.",
       "meta_description_ru": "Регулятор Azbil C15MTV0RA0100 SDC15 с входом RTD, импульсным выходом SSR, питанием AC 100–240 Vac и тремя релейными выходами событий. Перед заменой проверьте подключение.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -11042,7 +11055,8 @@
       "order_terms_note_ru": "Новый оригинальный товар в наличии; 356 USD. Уточните количество, гарантию, сроки, оплату и доставку в предложении.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По подтверждению пользователя, товар новый, оригинальный и имеется в наличии; количество и условия уточняются при запросе предложения.",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129007"
     },
     {
       "cat": "sensors",
@@ -11140,6 +11154,7 @@
           "title": "Full Model & I/O Check"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Регулятор температуры OMRON E5EC; точную конфигурацию суффикса -814 необходимо подтвердить перед заказом.",
       "overview": "OMRON E5EC-PR2ADM-814 temperature controller offered as new original stock at USD 180. The exact -814 configuration was not found in the public OMRON catalog reviewed; verify the complete code, supply, I/O and wiring against the unit documentation before ordering. Quantity and order terms are confirmed by quotation.",
       "sell_price": 180,
@@ -11149,8 +11164,7 @@
       "authenticity_note": "New original condition and in-stock status are user-confirmed. Confirm batch documents, quantity and order terms when requesting a quotation.",
       "meta_description_ru": "Регулятор температуры OMRON E5EC-PR2ADM-814, новый оригинальный товар в наличии за 180 USD. Перед заказом проверьте точную конфигурацию.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "По данным пользователя, товар новый, оригинальный и имеется в наличии. Документы партии, количество и условия уточняются при запросе предложения.",
-      "release": "WP20261129006"
+      "authenticity_note_ru": "По данным пользователя, товар новый, оригинальный и имеется в наличии. Документы партии, количество и условия уточняются при запросе предложения."
     },
     {
       "cat": "servo",
@@ -11573,7 +11587,8 @@
       "authenticity_note": "Condition and authenticity are supplier-stated for this offer; batch documentation is not independently verified on this page.",
       "meta_description_ru": "Siemens SITOP PSU2200 6EP3333-3SA00-0AY0, стабилизированный источник питания 24 В DC, 5 А (120 Вт). Поставщик указывает наличие; цену и условия поставки подтвердите при запросе.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Состояние и подлинность заявлены поставщиком для данного предложения; документы конкретной партии на этой странице независимо не проверены."
+      "authenticity_note_ru": "Состояние и подлинность заявлены поставщиком для данного предложения; документы конкретной партии на этой странице независимо не проверены.",
+      "release": "WP20261129007"
     },
     {
       "cat": "spares",
@@ -11752,6 +11767,7 @@
           "title": "CP1542-5_Package_Label"
         }
       ],
+      "release": "WP20261129006",
       "spec_ru": "Коммуникационный процессор Siemens CP 1542-5 для подключения SIMATIC S7-1500 к PROFIBUS DP; интерфейс RS-485 Sub-D, режим DPV1 master или DP device",
       "overview": "Siemens CP 1542-5 connects SIMATIC S7-1500 to PROFIBUS DP, with DPV1 master or device operation. Confirm the CPU and project configuration before ordering. User-confirmed new original stock at USD 300; quantity unspecified.",
       "sell_price": 300,
@@ -11763,8 +11779,7 @@
       "video_description": "This short photo montage shows the product package and label for Siemens CP 1542-5, order number 6GK7542-5FX00-0XE0. It is not a powered or bench-test demonstration. Verify your CPU, PROFIBUS role and project configuration before ordering.",
       "meta_description_ru": "Siemens 6GK7542-5FX00-0XE0 CP 1542-5 для PROFIBUS DP в S7-1500. Проверьте CPU и роль DPV1. Новая оригинальная партия за USD 300 подтверждена пользователем; количество уточняется.",
       "sell_price_currency": "USD",
-      "video_description_ru": "Короткий фотомонтаж показывает упаковку и маркировку Siemens CP 1542-5, заказной номер 6GK7542-5FX00-0XE0. Это не демонстрация работы под напряжением и не стендовое испытание. Перед заказом проверьте CPU, роль PROFIBUS и конфигурацию проекта.",
-      "release": "WP20261129006"
+      "video_description_ru": "Короткий фотомонтаж показывает упаковку и маркировку Siemens CP 1542-5, заказной номер 6GK7542-5FX00-0XE0. Это не демонстрация работы под напряжением и не стендовое испытание. Перед заказом проверьте CPU, роль PROFIBUS и конфигурацию проекта."
     },
     {
       "cat": "servo",
@@ -11932,8 +11947,8 @@
           "title": "Filter Regulator Walkthrough"
         }
       ],
-      "spec_ru": "Фильтр-регулятор Olympian Plus, G1, диапазон регулировки 0,4–8 бар, фильтроэлемент 40 мкм, автоматический слив и манометр.",
-      "release": "WP20261129006"
+      "release": "WP20261129006",
+      "spec_ru": "Фильтр-регулятор Olympian Plus, G1, диапазон регулировки 0,4–8 бар, фильтроэлемент 40 мкм, автоматический слив и манометр."
     },
     {
       "cat": "spares",
@@ -12144,8 +12159,8 @@
           "title": "Flow Switch Walkthrough"
         }
       ],
-      "spec_ru": "Реле протока серии VHS с резьбовым тройником. Артикул указан на этикетке упаковки.",
-      "release": "WP20261129006"
+      "release": "WP20261129006",
+      "spec_ru": "Реле протока серии VHS с резьбовым тройником. Артикул указан на этикетке упаковки."
     },
     {
       "cat": "drives",

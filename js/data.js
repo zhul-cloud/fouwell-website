@@ -4616,7 +4616,7 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
-    "cat": "controllers",
+    "cat": "spares",
     "faq": [
       {
         "a": "Direct digital motor status/diagnostics (current, trip cause, etc.) back to the PLC over the network, instead of only a hard-wired trip contact — useful for predictive maintenance and faster fault diagnosis.",
@@ -5777,7 +5777,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "The MEAN WELL EDR-75-12 is a single-output DIN-rail switching power supply rated for 100–240 VAC input and 12 V DC / 6.3 A output, with 75.6 W rated power",
-    "brand": "Mean Well",
+    "brand": "MEAN WELL",
     "model": "EDR-75-12",
     "photo": "EDR-75-12/photos/EDR-75-12_02.jpg",
     "specs": [
