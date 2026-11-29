@@ -5401,7 +5401,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "Float level switch, SSM series, article G109391, threaded mounting body and right-angle plug connector",
-    "brand": "ENGLER",
+    "brand": "Engler",
     "model": "SSM.1.B1.300.61.S4",
     "photo": "SSM.1.B1.300.61.S4/photos/SSM.1.B1.300.61.S4_01.jpg",
     "origin": "Germany",
