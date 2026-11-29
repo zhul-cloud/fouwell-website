@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T11:15:25.718059402Z",
-  "release": "WP20261129012",
+  "generatedAt": "2026-11-29T23:00:12.146563698Z",
+  "release": "WP20261130001",
   "products": [
     {
       "cat": "controllers",
@@ -541,6 +541,7 @@
           "title": "Single Phase In Three Phase Out"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Преобразователь частоты 1,5 кВт, однофазный вход 200–240 В, трёхфазный выход, 7,5 А",
       "linkedin": "ATV12HU15M2.png",
       "sell_price": 215.66,
@@ -557,8 +558,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -633,6 +633,7 @@
           "title": "The Breaker That Doesnt See The Heat"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Реле защиты двигателя по PTC-термистору, двойное напряжение 115/230 В, 2 релейных выхода, производство Франция",
       "linkedin": "LT3-SA00M.png",
       "sell_price": 267.66,
@@ -644,8 +645,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -697,6 +697,7 @@
       ],
       "series": "FR-D700",
       "status": "instock",
+      "release": "WP20261129012",
       "spec_ru": "Преобразователь частоты 2,2 кВт, трёхфазный 400 В, 5,0 А, сертификат CE",
       "linkedin": "FR-D740-050-EC.png",
       "sell_price": 739.98,
@@ -713,8 +714,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -762,6 +762,7 @@
       ],
       "series": "FR-A700",
       "status": "discont",
+      "release": "WP20261129012",
       "spec_ru": "Преобразователь частоты 7,5 кВт, трёхфазный 400 В, векторное управление",
       "linkedin": "FR-A740-7.5K.png",
       "sell_price": 789.17,
@@ -780,8 +781,7 @@
           "type": "successor"
         }
       ],
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -914,6 +914,7 @@
           "title": "Axis Was Dead"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Сервоусилитель 600 Вт, питание 200–230 В, оригинал Япония",
       "linkedin": "MR-J3-60B.png",
       "sell_price": 251.58,
@@ -925,8 +926,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -5155,6 +5155,7 @@
           "title": "A Seal That Takes 185 Degrees"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Burkert Type 2000 (ID-No 00007225) — пневматически управляемый угловой седельный клапан 2/2, DN25/PN25, уплотнение PTFE, резьбовое соединение G1",
       "sell_price": 219.22,
       "applications": [
@@ -5165,8 +5166,7 @@
         }
       ],
       "price_source": "web_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -5898,6 +5898,7 @@
           "title": "Four Voltages, One Part Number"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Schneider LC1D32M7 — контактор серии TeSys D, номинальный ток 32 А, катушка 220 В, вспомогательные контакты 1NO+1NC",
       "sell_price": 90.93,
       "applications": [
@@ -5908,8 +5909,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -6709,6 +6709,7 @@
       ],
       "series": "GOT2000",
       "status": "instock",
+      "release": "WP20261129012",
       "spec_ru": "Широкоформатная сенсорная TFT-панель серии GOT2000, 7\", WVGA (800×480), DC24В, порт Ethernet",
       "sell_price": 145.6,
       "applications": [
@@ -6719,8 +6720,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -6768,6 +6768,7 @@
       ],
       "series": "MELSEC-AnS",
       "status": "discont",
+      "release": "WP20261129012",
       "spec_ru": "Модуль ЦПУ серии MELSEC-AnS, масштаб управления 1024 точки, объём программы 14k шагов. Снято с производства — складской остаток от Fouwell",
       "sell_price": 64.35,
       "applications": [
@@ -6778,8 +6779,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -7047,6 +7047,7 @@
       ],
       "series": "SM 10",
       "status": "instock",
+      "release": "WP20261129012",
       "spec_ru": "Концевой выключатель, 250 В AC 10 А, IP65, номер заказа 8032 0629",
       "sell_price": 81.41,
       "applications": [
@@ -7057,8 +7058,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -7900,11 +7900,11 @@
           "title": "One Camera One Verified Serial"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "GigE монохромная промышленная камера, сенсор Sony Pregius IMX264, 2448×2048 (5 МП), до 24 кадров/с, PoE, разработано в Германии, 1 шт. в наличии",
       "sell_price": 914,
       "price_source": "web_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -8130,6 +8130,7 @@
           "title": "Project First"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Сенсорная панель HMI, питание 10,5–28 В DC по шильдику, маркировка COM1 RS232 / COM2 RS485, разъёмы USB-A и RJ45 на фотографиях",
       "overview": "The Weinview TK8071iP is a touchscreen HMI. The photographed unit carries a 10.5–28V DC supply label and COM1 RS232 / COM2 RS485 markings. Fouwell has new original stock with actual unit photographs. For a replacement quote, provide the existing panel label, project backup details and communication wiring requirements.",
       "sell_price": 156.92,
@@ -8137,8 +8138,7 @@
       "price_source": "ebay_ref",
       "meta_description": "TK8071iP: 10.5–28V DC supply label. COM1 RS232 · COM2 RS485. Request a quote from Fouwell.",
       "meta_description_ru": "TK8071iP: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "hmi",
@@ -8227,6 +8227,7 @@
           "title": "Analog Inputs"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Модуль расширения аналогового ввода-вывода, 2 входа и 1 выход, разрешение 8 бит; модель снята с производства, новые оригинальные изделия в наличии",
       "overview": "The Mitsubishi FX0N-3A is an analog expansion module with two inputs, one output and 8-bit resolution. Both inputs must use the same signal characteristic. Fouwell has new original stock with actual photographs. Send the PLC CPU model and input/output signal requirements so the quotation can identify the required configuration.",
       "sell_price": 146.99,
@@ -8234,8 +8235,7 @@
       "price_source": "ebay_ref",
       "meta_description": "FX0N-3A: 2 analog inputs · 1 output. Both inputs: same characteristic. Request a quote from Fouwell.",
       "meta_description_ru": "FX0N-3A: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -8907,6 +8907,7 @@
           "title": "Match The Full Model"
         }
       ],
+      "release": "WP20261129012",
       "spec_ru": "Сервоусилитель 1 кВт, универсальный интерфейс, трёхфазное питание 200–230 В, выход 170 В / 6,0 А",
       "overview": "The Mitsubishi MR-J2S-100A is a 1 kW MELSERVO-J2S servo amplifier with a general-purpose interface. The main supply is three-phase 200–230 VAC, 50/60 Hz. New original units are in stock at USD 6,934 each. Compare your amplifier, motor, wiring and parameters before ordering; migration requires a separate engineering review.",
       "sell_price": 6934,
@@ -8914,8 +8915,7 @@
       "price_source": "internal",
       "meta_description": "Mitsubishi MR-J2S-100A 1 kW servo amplifier. New original, in stock, USD 6,934. Compare motor, wiring and full model before ordering.",
       "meta_description_ru": "Mitsubishi MR-J2S-100A, сервоусилитель 1 кВт. Новый оригинальный товар в наличии, 6 934 USD. Проверьте двигатель, подключение и полную модель.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -11884,8 +11884,8 @@
           "title": "Nameplate Walkthrough"
         }
       ],
-      "spec_ru": "Двухосевой сервопривод ЧПУ серии MDS-D2. Перед заказом уточните сочетание двигателей и состояние блока.",
-      "release": "WP20261129012"
+      "release": "WP20261129012",
+      "spec_ru": "Двухосевой сервопривод ЧПУ серии MDS-D2. Перед заказом уточните сочетание двигателей и состояние блока."
     },
     {
       "cat": "controllers",
@@ -11970,8 +11970,8 @@
           "title": "Crate And Drive Walkthrough"
         }
       ],
-      "spec_ru": "Преобразователь частоты Altivar 71, 30 кВт (40 л. с.), класс 480 В, с фильтром ЭМС и графическим терминалом.",
-      "release": "WP20261129012"
+      "release": "WP20261129012",
+      "spec_ru": "Преобразователь частоты Altivar 71, 30 кВт (40 л. с.), класс 480 В, с фильтром ЭМС и графическим терминалом."
     },
     {
       "cat": "spares",
@@ -12056,8 +12056,8 @@
           "title": "Power Supply Walkthrough"
         }
       ],
-      "spec_ru": "Блок питания ЧПУ серии MDS-D, класс 200 В, 30 кВт в течение 30 минут и 26 кВт в непрерывном режиме.",
-      "release": "WP20261129012"
+      "release": "WP20261129012",
+      "spec_ru": "Блок питания ЧПУ серии MDS-D, класс 200 В, 30 кВт в течение 30 минут и 26 кВт в непрерывном режиме."
     },
     {
       "cat": "controllers",
@@ -12099,8 +12099,8 @@
           "title": "PLCWalkthrough"
         }
       ],
-      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5S с питанием переменного тока, 16 дискретных входов постоянного тока и 14 транзисторных выходов типа sink.",
-      "release": "WP20261129012"
+      "release": "WP20261129012",
+      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5S с питанием переменного тока, 16 дискретных входов постоянного тока и 14 транзисторных выходов типа sink."
     },
     {
       "cat": "controllers",
@@ -12142,8 +12142,8 @@
           "title": "PLCWalkthrough"
         }
       ],
-      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5U с питанием переменного тока, 16 дискретных входов постоянного тока и 16 релейных выходов.",
-      "release": "WP20261129012"
+      "release": "WP20261129012",
+      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5U с питанием переменного тока, 16 дискретных входов постоянного тока и 16 релейных выходов."
     },
     {
       "cat": "spares",
@@ -12273,6 +12273,114 @@
       ],
       "release": "WP20261129005",
       "spec_ru": "Преобразователь частоты PowerFlex 700, 14 А, 10 л. с."
+    },
+    {
+      "cat": "servo",
+      "faq": [
+        {
+          "a": "It is the servo motor reference supplied for this sourcing request. Its exact manufacturer configuration remains to be verified.",
+          "q": "What is Siemens 1FK7101-2AK71-1QG0?"
+        },
+        {
+          "a": "It allows the complete reference and electrical ratings to be checked against the actual motor rather than a potentially incomplete parts-list entry.",
+          "q": "Why is the original nameplate needed?"
+        },
+        {
+          "a": "No. Obtain exact-model documentation before using power, speed, torque or current values for selection.",
+          "q": "Does this page confirm the rated performance?"
+        },
+        {
+          "a": "Not automatically. The drive, feedback, mechanical interfaces and brake requirements need a configuration-specific review.",
+          "q": "Is a different 1FK7101 motor interchangeable?"
+        },
+        {
+          "a": "Confirm identity, suitability, condition, included accessories, availability and the quoted commercial terms.",
+          "q": "What must be confirmed before ordering?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete reference, nameplate images, drive details, quantity and destination.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "siemens-1fk7101-2ak71-1qg0",
+      "spec": "任务包将 Siemens 1FK7101-2AK71-1QG0 标为伺服电机。准确型号官网入口未能访问，已查官方目录及手册未取得该完整配置的依据，因此暂不填写功率、转速、转矩、电流、编码器、制动器或重量。不得将相近的 1FK7101-2AC71 或 1FK7101-2AF71 参数移用于本型号；应先提供铭牌及原始订货凭证核对。",
+      "brand": "Siemens",
+      "model": "1FK7101-2AK71-1QG0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9499.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9499.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9498.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9495.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9494.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9493.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9489.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9526.mp4",
+          "title": "Siemens 1FK7101-2AK71-1QG0"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9525.mp4",
+          "title": "Siemens 1FK7101-2AK71-1QG0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Сервомотор Siemens с предоставленным обозначением 1FK7101-2AK71-1QG0. Точное исполнение ещё необходимо подтвердить.",
+            "q": "Какое изделие указано в запросе?"
+          },
+          {
+            "a": "Чёткий снимок всего шильдика; дополнительно полезны фотографии разъёмов, вала и фланца.",
+            "q": "Какие фотографии нужны для проверки номера?"
+          },
+          {
+            "a": "Нет. Для подбора нужны данные с шильдика и документация на полный заказной номер.",
+            "q": "Подтверждены ли мощность и скорость?"
+          },
+          {
+            "a": "Только после проверки электрических параметров, обратной связи, механических интерфейсов и тормоза ответственным специалистом.",
+            "q": "Можно ли использовать другой двигатель 1FK7101?"
+          },
+          {
+            "a": "Состояние, комплектность, наличие, цену, срок поставки, гарантийные условия и доставку конкретного предлагаемого изделия.",
+            "q": "Какие условия закупки следует согласовать?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полный номер, фотографии шильдика, данные привода, количество и место доставки.",
+            "q": "Как отправить запрос на предложение?"
+          }
+        ]
+      },
+      "overview": "Siemens 1FK7101-2AK71-1QG0 is the servo motor reference supplied for this sourcing request. This page helps buyers prepare identification and selection information before ordering. Exact order-number validity, electrical ratings and mechanical configuration require confirmation against the original nameplate and manufacturer documentation; no compatible replacement or specific machine application is established here.",
+      "sell_price": 1266,
+      "overview_ru": "Эта страница предназначена для запроса сервомотора Siemens по обозначению 1FK7101-2AK71-1QG0, указанному покупателем. Перед заказом необходимо сверить полный номер с шильдиком и документацией изготовителя. Точное исполнение, электрические характеристики и присоединительные размеры пока не подтверждены. Материал помогает подготовить данные для проверки, но не подтверждает совместимость или наличие товара.",
+      "price_source": "erp:manual",
+      "meta_description": "Request Siemens 1FK7101-2AK71-1QG0 servo motor identification and sourcing. Submit a nameplate photo, drive details and quantity for configuration review.",
+      "meta_description_ru": "Запрос сервомотора Siemens 1FK7101-2AK71-1QG0: проверка шильдика, исполнения и совместимости. Отправьте фото, данные привода и количество.",
+      "sell_price_currency": "USD",
+      "release": "WP20261130001"
     },
     {
       "cat": "spares",

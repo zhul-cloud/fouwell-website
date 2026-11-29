@@ -6550,6 +6550,48 @@ const PRODUCTS = [
     "status": "quote"
   },
   {
+    "cat": "servo",
+    "faq": [
+      {
+        "a": "It is the servo motor reference supplied for this sourcing request. Its exact manufacturer configuration remains to be verified.",
+        "q": "What is Siemens 1FK7101-2AK71-1QG0?"
+      },
+      {
+        "a": "It allows the complete reference and electrical ratings to be checked against the actual motor rather than a potentially incomplete parts-list entry.",
+        "q": "Why is the original nameplate needed?"
+      },
+      {
+        "a": "No. Obtain exact-model documentation before using power, speed, torque or current values for selection.",
+        "q": "Does this page confirm the rated performance?"
+      },
+      {
+        "a": "Not automatically. The drive, feedback, mechanical interfaces and brake requirements need a configuration-specific review.",
+        "q": "Is a different 1FK7101 motor interchangeable?"
+      },
+      {
+        "a": "Confirm identity, suitability, condition, included accessories, availability and the quoted commercial terms.",
+        "q": "What must be confirmed before ordering?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete reference, nameplate images, drive details, quantity and destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "任务包将 Siemens 1FK7101-2AK71-1QG0 标为伺服电机。准确型号官网入口未能访问，已查官方目录及手册未取得该完整配置的依据，因此暂不填写功率、转速、转矩、电流、编码器、制动器或重量。不得将相近的 1FK7101-2AC71 或 1FK7101-2AF71 参数移用于本型号；应先提供铭牌及原始订货凭证核对。",
+    "brand": "Siemens",
+    "model": "1FK7101-2AK71-1QG0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9499.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 1FK7101-2AK71-1QG0 is the servo motor reference supplied for this sourcing request. This page helps buyers prepare identification and selection information before ordering. Exact order-number validity, electrical ratings and mechanical configuration require confirmation against the original nameplate and manufacturer documentation; no compatible replacement or specific machine application is established here.",
+    "sell_price": 1266,
+    "overview_ru": "Эта страница предназначена для запроса сервомотора Siemens по обозначению 1FK7101-2AK71-1QG0, указанному покупателем. Перед заказом необходимо сверить полный номер с шильдиком и документацией изготовителя. Точное исполнение, электрические характеристики и присоединительные размеры пока не подтверждены. Материал помогает подготовить данные для проверки, но не подтверждает совместимость или наличие товара.",
+    "price_source": "erp:manual",
+    "meta_description": "Request Siemens 1FK7101-2AK71-1QG0 servo motor identification and sourcing. Submit a nameplate photo, drive details and quantity for configuration review.",
+    "meta_description_ru": "Запрос сервомотора Siemens 1FK7101-2AK71-1QG0: проверка шильдика, исполнения и совместимости. Отправьте фото, данные привода и количество.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
