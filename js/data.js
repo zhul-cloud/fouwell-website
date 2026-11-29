@@ -259,7 +259,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "1.5kW inverter, single-phase 200–240V input, 3-phase output, 7.5A",
-    "brand": "Schneider",
+    "brand": "Schneider Electric",
     "model": "ATV12HU15M2",
     "photo": "ATV12HU15M2.jpg",
     "specs": [
@@ -301,7 +301,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "ebay_ref",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "schneider-altivar-12-atv12hu15m2"
   },
   {
     "cat": "spares",
@@ -316,7 +317,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "PTC thermistor motor protection relay, 115/230V dual voltage, 2 relay outputs, Made in France",
-    "brand": "Schneider",
+    "brand": "Schneider Electric",
     "model": "LT3-SA00M",
     "photo": "LT3-SA00M.jpg",
     "specs": [
@@ -353,7 +354,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "ebay_ref",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "schneider-lt3sa-telemecanique-lt3-sa00m"
   },
   {
     "cat": "drives",
@@ -372,7 +374,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "2.2kW inverter, 3-phase 400V, 5.0A, CE certified",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "FR-D740-050-EC",
     "specs": [
       [
@@ -413,7 +415,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "ebay_ref",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "mitsubishi-fr-d700-fr-d740-050-ec"
   },
   {
     "cat": "drives",
@@ -428,7 +431,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "7.5kW inverter, 3-phase 400V, vector control",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "FR-A740-7.5K",
     "specs": [
       [
@@ -471,7 +474,8 @@ const PRODUCTS = [
         "type": "successor"
       }
     ],
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "mitsubishi-fr-a700-fr-a740-7-5k"
   },
   {
     "cat": "drives",
@@ -542,7 +546,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "600W servo amplifier, 200–230V input, Japan original",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "MR-J3-60B",
     "photo": "MR-J3-60B.jpg",
     "specs": [
@@ -579,7 +583,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "ebay_ref",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "mitsubishi-melservo-j3-mr-j3-60b"
   },
   {
     "cat": "hmi",
@@ -3096,7 +3101,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "The Burkert Type 2000 (ID-No 00007225) is a pneumatically actuated 2/2-way angle seat valve, DN25/PN25, with PTFE seal and G1 threaded connection",
-    "brand": "Burkert",
+    "brand": "Bürkert",
     "model": "ID-No-00007225",
     "photo": "ID-No-00007225.jpg",
     "specs": [
@@ -3132,7 +3137,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "web_ref",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "burkert-type-2000-id-no-00007225"
   },
   {
     "cat": "spares",
@@ -3524,7 +3530,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "The Schneider LC1D32M7 is a TeSys D series AC contactor rated 32A continuous current, 220V coil, with 1NO+1NC auxiliary contacts",
-    "brand": "Schneider",
+    "brand": "Schneider Electric",
     "model": "LC1D32M7",
     "photo": "LC1D32M7.jpg",
     "specs": [
@@ -3560,7 +3566,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "ebay_ref",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "schneider-tesys-d-lc1d32m7"
   },
   {
     "cat": "drives",
@@ -4090,7 +4097,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "GOT2000 series 7\" wide TFT touch panel, WVGA (800x480), DC24V, Ethernet port",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "GS2107-WTBD-N",
     "specs": [
       [
@@ -4125,7 +4132,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "procurement_quote_min",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "mitsubishi-got2000-gs2107-wtbd-n"
   },
   {
     "cat": "controllers",
@@ -4140,7 +4148,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "MELSEC-AnS series CPU module, 1024-point control scale, 14k-step program capacity. Discontinued — legacy stock sourced by Fouwell",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "A2USCPU-S1",
     "specs": [
       [
@@ -4175,7 +4183,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "procurement_quote_min",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "mitsubishi-melsec-ans-a2uscpu-s1"
   },
   {
     "cat": "controllers",
@@ -4374,7 +4383,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "Limit switch, 250VAC 10A, IP65, order no. 8032 0629",
-    "brand": "ASA-Schalttechnik",
+    "brand": "ASA",
     "model": "SM 10 T17S",
     "specs": [
       [
@@ -4409,7 +4418,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "procurement_quote_min",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "asa-schalttechnik-sm-10-sm-10-t17s"
   },
   {
     "cat": "sensors",
@@ -4889,13 +4899,14 @@ const PRODUCTS = [
   {
     "cat": "sensors",
     "spec": "GigE monochrome industrial camera, Sony Pregius IMX264, 2448x2048 (5MP), up to 24fps, PoE, Designed in Germany",
-    "brand": "ImagingSource",
+    "brand": "The Imaging Source",
     "model": "DMK-33GX264",
     "series": "DMK 33G",
     "status": "instock",
     "sell_price": 914,
     "price_source": "web_ref",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "imagingsource-dmk-33g-dmk-33gx264"
   },
   {
     "cat": "hmi",
@@ -4944,7 +4955,7 @@ const PRODUCTS = [
   {
     "cat": "hmi",
     "spec": "Touchscreen HMI, 10.5–28 VDC nameplate input, COM1 RS232 / COM2 RS485 markings, USB-A and RJ45 connectors photographed",
-    "brand": "Weinview",
+    "brand": "Weintek",
     "model": "TK8071iP",
     "series": "TK",
     "status": "instock",
@@ -4954,7 +4965,8 @@ const PRODUCTS = [
     "price_source": "ebay_ref",
     "meta_description": "TK8071iP: 10.5–28V DC supply label. COM1 RS232 · COM2 RS485. Request a quote from Fouwell.",
     "meta_description_ru": "TK8071iP: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "weinview-tk-tk8071ip"
   },
   {
     "cat": "hmi",
@@ -4971,7 +4983,7 @@ const PRODUCTS = [
   {
     "cat": "controllers",
     "spec": "Analog I/O expansion block, 2 inputs and 1 output, 8-bit resolution; manufacturer-discontinued model, new original stock",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "FX0N-3A",
     "series": "FX0N",
     "status": "instock",
@@ -4981,7 +4993,8 @@ const PRODUCTS = [
     "price_source": "ebay_ref",
     "meta_description": "FX0N-3A: 2 analog inputs · 1 output. Both inputs: same characteristic. Request a quote from Fouwell.",
     "meta_description_ru": "FX0N-3A: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "mitsubishi-fx0n-fx0n-3a"
   },
   {
     "cat": "drives",
@@ -5176,7 +5189,7 @@ const PRODUCTS = [
   {
     "cat": "servo",
     "spec": "1 kW servo amplifier, general-purpose interface, 3-phase 200–230 VAC input, 170 V / 6.0 A output",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "MR-J2S-100A",
     "series": "MELSERVO-J2S",
     "status": "instock",
@@ -5186,7 +5199,8 @@ const PRODUCTS = [
     "price_source": "internal",
     "meta_description": "Mitsubishi MR-J2S-100A 1 kW servo amplifier. New original, in stock, USD 6,934. Compare motor, wiring and full model before ordering.",
     "meta_description_ru": "Mitsubishi MR-J2S-100A, сервоусилитель 1 кВт. Новый оригинальный товар в наличии, 6 934 USD. Проверьте двигатель, подключение и полную модель.",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "mitsubishi-melservo-j2s-mr-j2s-100a"
   },
   {
     "cat": "sensors",
@@ -6453,10 +6467,11 @@ const PRODUCTS = [
   {
     "cat": "servo",
     "spec": "MDS-D2 series 2-axis CNC servo drive unit; confirm motor combination and unit condition before ordering",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "MDS-D2-V2-8080",
     "series": "MDS-D2",
-    "status": "quote"
+    "status": "quote",
+    "slug": "mitsubishi-mds-d2-mds-d2-v2-8080"
   },
   {
     "cat": "controllers",
@@ -6469,10 +6484,11 @@ const PRODUCTS = [
   {
     "cat": "drives",
     "spec": "Altivar 71 variable speed drive, 30 kW (40 hp), 480 V class, EMC filter and graphic terminal",
-    "brand": "Schneider",
+    "brand": "Schneider Electric",
     "model": "ATV71HD30N4",
     "series": "Altivar 71",
-    "status": "quote"
+    "status": "quote",
+    "slug": "schneider-altivar-71-atv71hd30n4"
   },
   {
     "cat": "spares",
@@ -6485,26 +6501,29 @@ const PRODUCTS = [
   {
     "cat": "spares",
     "spec": "MDS-D CNC power supply unit, 200 V class, 30 kW for 30 minutes and 26 kW continuous",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "MDS-D-CV-300",
     "series": "MDS-D",
-    "status": "quote"
+    "status": "quote",
+    "slug": "mitsubishi-mds-d-mds-d-cv-300"
   },
   {
     "cat": "controllers",
     "spec": "MELSEC iQ-F FX5S PLC CPU, AC supply, 16 DC inputs and 14 sinking transistor outputs",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "FX5S-30MT/ES",
     "series": "MELSEC iQ-F FX5S",
-    "status": "quote"
+    "status": "quote",
+    "slug": "mitsubishi-melsec-iq-f-fx5s-fx5s-30mt-es"
   },
   {
     "cat": "controllers",
     "spec": "MELSEC iQ-F FX5U PLC CPU, AC supply, 16 DC inputs and 16 relay outputs",
-    "brand": "Mitsubishi",
+    "brand": "Mitsubishi Electric",
     "model": "FX5U-32MR/ES",
     "series": "MELSEC iQ-F FX5U",
-    "status": "quote"
+    "status": "quote",
+    "slug": "mitsubishi-melsec-iq-f-fx5u-fx5u-32mr-es"
   },
   {
     "cat": "spares",

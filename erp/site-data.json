@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T11:04:50.922065082Z",
-  "release": "WP20261129011",
+  "generatedAt": "2026-11-29T11:15:25.718059402Z",
+  "release": "WP20261129012",
   "products": [
     {
       "cat": "controllers",
@@ -482,7 +482,7 @@
       ],
       "slug": "schneider-altivar-12-atv12hu15m2",
       "spec": "1.5kW inverter, single-phase 200–240V input, 3-phase output, 7.5A",
-      "brand": "Schneider",
+      "brand": "Schneider Electric",
       "model": "ATV12HU15M2",
       "photo": "ATV12HU15M2.jpg",
       "specs": [
@@ -557,7 +557,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "spares",
@@ -573,7 +574,7 @@
       ],
       "slug": "schneider-lt3sa-telemecanique-lt3-sa00m",
       "spec": "PTC thermistor motor protection relay, 115/230V dual voltage, 2 relay outputs, Made in France",
-      "brand": "Schneider",
+      "brand": "Schneider Electric",
       "model": "LT3-SA00M",
       "photo": "LT3-SA00M.jpg",
       "specs": [
@@ -643,7 +644,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "drives",
@@ -663,7 +665,7 @@
       ],
       "slug": "mitsubishi-fr-d700-fr-d740-050-ec",
       "spec": "2.2kW inverter, 3-phase 400V, 5.0A, CE certified",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "FR-D740-050-EC",
       "specs": [
         [
@@ -711,7 +713,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "drives",
@@ -727,7 +730,7 @@
       ],
       "slug": "mitsubishi-fr-a700-fr-a740-7-5k",
       "spec": "7.5kW inverter, 3-phase 400V, vector control",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "FR-A740-7.5K",
       "specs": [
         [
@@ -777,7 +780,8 @@
           "type": "successor"
         }
       ],
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "drives",
@@ -851,7 +855,7 @@
       ],
       "slug": "mitsubishi-melservo-j3-mr-j3-60b",
       "spec": "600W servo amplifier, 200–230V input, Japan original",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "MR-J3-60B",
       "photo": "MR-J3-60B.jpg",
       "specs": [
@@ -921,7 +925,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "hmi",
@@ -1876,6 +1881,7 @@
       ],
       "series": "GA700",
       "status": "instock",
+      "release": "WP20261129011",
       "spec_ru": "Преобразователь частоты 18,5 кВт HD / 22 кВт ND, трёхфазный 400 В, встроенный ЭМС-фильтр",
       "linkedin": "CIPR-GA70D4038ABMA-AAAABA.png",
       "sell_price": 1950,
@@ -1892,8 +1898,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129011"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -2207,6 +2212,7 @@
       ],
       "series": "Sigma-7",
       "status": "instock",
+      "release": "WP20261129011",
       "spec_ru": "Серводвигатель 750 Вт, 200 В, 24-битный абсолютный энкодер, с тормозом, IP67",
       "linkedin": "SGM7J-08A6A6C.png",
       "sell_price": 368.79,
@@ -2223,8 +2229,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129011"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -5091,7 +5096,7 @@
       ],
       "slug": "burkert-type-2000-id-no-00007225",
       "spec": "The Burkert Type 2000 (ID-No 00007225) is a pneumatically actuated 2/2-way angle seat valve, DN25/PN25, with PTFE seal and G1 threaded connection",
-      "brand": "Burkert",
+      "brand": "Bürkert",
       "model": "ID-No-00007225",
       "photo": "ID-No-00007225.jpg",
       "specs": [
@@ -5160,7 +5165,8 @@
         }
       ],
       "price_source": "web_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "spares",
@@ -5555,6 +5561,7 @@
           "title": "Let's Be Clear What This Is"
         }
       ],
+      "release": "WP20261129011",
       "spec_ru": "FX3U-30MR — плата управления ПЛК производства PWERUN, совместимая с набором команд FX3U (не оригинальная продукция Mitsubishi)",
       "sell_price": 42.09,
       "applications": [
@@ -5565,8 +5572,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129011"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -5833,7 +5839,7 @@
       ],
       "slug": "schneider-tesys-d-lc1d32m7",
       "spec": "The Schneider LC1D32M7 is a TeSys D series AC contactor rated 32A continuous current, 220V coil, with 1NO+1NC auxiliary contacts",
-      "brand": "Schneider",
+      "brand": "Schneider Electric",
       "model": "LC1D32M7",
       "photo": "LC1D32M7.jpg",
       "specs": [
@@ -5902,7 +5908,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "drives",
@@ -6670,7 +6677,7 @@
       ],
       "slug": "mitsubishi-got2000-gs2107-wtbd-n",
       "spec": "GOT2000 series 7\" wide TFT touch panel, WVGA (800x480), DC24V, Ethernet port",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "GS2107-WTBD-N",
       "specs": [
         [
@@ -6712,7 +6719,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "controllers",
@@ -6728,7 +6736,7 @@
       ],
       "slug": "mitsubishi-melsec-ans-a2uscpu-s1",
       "spec": "MELSEC-AnS series CPU module, 1024-point control scale, 14k-step program capacity. Discontinued — legacy stock sourced by Fouwell",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "A2USCPU-S1",
       "specs": [
         [
@@ -6770,7 +6778,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "controllers",
@@ -6979,6 +6988,7 @@
       ],
       "series": "SIF2",
       "status": "instock",
+      "release": "WP20261129011",
       "spec_ru": "Индуктивный датчик приближения, дистанция срабатывания 2 мм, квадратный корпус PBT. Примечание по происхождению: статус оригинальности уточняется (см. FAQ)",
       "sell_price": 125.24,
       "applications": [
@@ -6989,8 +6999,7 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD",
-      "release": "WP20261129011"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -7006,7 +7015,7 @@
       ],
       "slug": "asa-schalttechnik-sm-10-sm-10-t17s",
       "spec": "Limit switch, 250VAC 10A, IP65, order no. 8032 0629",
-      "brand": "ASA-Schalttechnik",
+      "brand": "ASA",
       "model": "SM 10 T17S",
       "specs": [
         [
@@ -7048,7 +7057,8 @@
         }
       ],
       "price_source": "procurement_quote_min",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "sensors",
@@ -7854,7 +7864,7 @@
       "cat": "sensors",
       "slug": "imagingsource-dmk-33g-dmk-33gx264",
       "spec": "GigE monochrome industrial camera, Sony Pregius IMX264, 2448x2048 (5MP), up to 24fps, PoE, Designed in Germany",
-      "brand": "ImagingSource",
+      "brand": "The Imaging Source",
       "model": "DMK-33GX264",
       "photos": [
         {
@@ -7893,7 +7903,8 @@
       "spec_ru": "GigE монохромная промышленная камера, сенсор Sony Pregius IMX264, 2448×2048 (5 МП), до 24 кадров/с, PoE, разработано в Германии, 1 шт. в наличии",
       "sell_price": 914,
       "price_source": "web_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "hmi",
@@ -8083,7 +8094,7 @@
       "cat": "hmi",
       "slug": "weinview-tk-tk8071ip",
       "spec": "Touchscreen HMI, 10.5–28 VDC nameplate input, COM1 RS232 / COM2 RS485 markings, USB-A and RJ45 connectors photographed",
-      "brand": "Weinview",
+      "brand": "Weintek",
       "model": "TK8071iP",
       "photos": [
         {
@@ -8126,7 +8137,8 @@
       "price_source": "ebay_ref",
       "meta_description": "TK8071iP: 10.5–28V DC supply label. COM1 RS232 · COM2 RS485. Request a quote from Fouwell.",
       "meta_description_ru": "TK8071iP: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "hmi",
@@ -8179,7 +8191,7 @@
       "cat": "controllers",
       "slug": "mitsubishi-fx0n-fx0n-3a",
       "spec": "Analog I/O expansion block, 2 inputs and 1 output, 8-bit resolution; manufacturer-discontinued model, new original stock",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "FX0N-3A",
       "photos": [
         {
@@ -8222,7 +8234,8 @@
       "price_source": "ebay_ref",
       "meta_description": "FX0N-3A: 2 analog inputs · 1 output. Both inputs: same characteristic. Request a quote from Fouwell.",
       "meta_description_ru": "FX0N-3A: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "drives",
@@ -8858,7 +8871,7 @@
       "cat": "servo",
       "slug": "mitsubishi-melservo-j2s-mr-j2s-100a",
       "spec": "1 kW servo amplifier, general-purpose interface, 3-phase 200–230 VAC input, 170 V / 6.0 A output",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "MR-J2S-100A",
       "photos": [
         {
@@ -8901,7 +8914,8 @@
       "price_source": "internal",
       "meta_description": "Mitsubishi MR-J2S-100A 1 kW servo amplifier. New original, in stock, USD 6,934. Compare motor, wiring and full model before ordering.",
       "meta_description_ru": "Mitsubishi MR-J2S-100A, сервоусилитель 1 кВт. Новый оригинальный товар в наличии, 6 934 USD. Проверьте двигатель, подключение и полную модель.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129012"
     },
     {
       "cat": "sensors",
@@ -11145,6 +11159,7 @@
           "title": "Full Model & I/O Check"
         }
       ],
+      "release": "WP20261129011",
       "spec_ru": "Цифровой регулятор температуры OMRON E5EC-800, линейный токовый выход управления, релейный выход, RS-485, два входа событий, питание 100–240 В AC",
       "overview": "OMRON E5EC-CR2ADM-804 is an E5EC-800 digital temperature controller with linear-current and relay outputs, RS-485, two event inputs and 100–240 VAC supply. Verify sensor settings and wiring before replacement. User confirms new original stock at USD 80; confirm quantity and order terms by quotation. The batch packaging carries a Made in China mark; it is not an origin certificate.",
       "sell_price": 80,
@@ -11158,8 +11173,7 @@
       "order_terms_note_ru": "Цена 80 USD указана пользователем. Количество, сроки поставки, гарантию и оплату уточните в предложении.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По подтверждению пользователя, товар новый, оригинальный и имеется в наличии. Документы партии, количество и условия уточняются при запросе предложения.",
-      "order_terms_by_quote": true,
-      "release": "WP20261129011"
+      "order_terms_by_quote": true
     },
     {
       "cat": "sensors",
@@ -11834,7 +11848,7 @@
       "cat": "servo",
       "slug": "mitsubishi-mds-d2-mds-d2-v2-8080",
       "spec": "MDS-D2 series 2-axis CNC servo drive unit; confirm motor combination and unit condition before ordering",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "MDS-D2-V2-8080",
       "photos": [
         {
@@ -11870,7 +11884,8 @@
           "title": "Nameplate Walkthrough"
         }
       ],
-      "spec_ru": "Двухосевой сервопривод ЧПУ серии MDS-D2. Перед заказом уточните сочетание двигателей и состояние блока."
+      "spec_ru": "Двухосевой сервопривод ЧПУ серии MDS-D2. Перед заказом уточните сочетание двигателей и состояние блока.",
+      "release": "WP20261129012"
     },
     {
       "cat": "controllers",
@@ -11919,7 +11934,7 @@
       "cat": "drives",
       "slug": "schneider-altivar-71-atv71hd30n4",
       "spec": "Altivar 71 variable speed drive, 30 kW (40 hp), 480 V class, EMC filter and graphic terminal",
-      "brand": "Schneider",
+      "brand": "Schneider Electric",
       "model": "ATV71HD30N4",
       "photos": [
         {
@@ -11955,7 +11970,8 @@
           "title": "Crate And Drive Walkthrough"
         }
       ],
-      "spec_ru": "Преобразователь частоты Altivar 71, 30 кВт (40 л. с.), класс 480 В, с фильтром ЭМС и графическим терминалом."
+      "spec_ru": "Преобразователь частоты Altivar 71, 30 кВт (40 л. с.), класс 480 В, с фильтром ЭМС и графическим терминалом.",
+      "release": "WP20261129012"
     },
     {
       "cat": "spares",
@@ -12004,7 +12020,7 @@
       "cat": "spares",
       "slug": "mitsubishi-mds-d-mds-d-cv-300",
       "spec": "MDS-D CNC power supply unit, 200 V class, 30 kW for 30 minutes and 26 kW continuous",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "MDS-D-CV-300",
       "photos": [
         {
@@ -12040,13 +12056,14 @@
           "title": "Power Supply Walkthrough"
         }
       ],
-      "spec_ru": "Блок питания ЧПУ серии MDS-D, класс 200 В, 30 кВт в течение 30 минут и 26 кВт в непрерывном режиме."
+      "spec_ru": "Блок питания ЧПУ серии MDS-D, класс 200 В, 30 кВт в течение 30 минут и 26 кВт в непрерывном режиме.",
+      "release": "WP20261129012"
     },
     {
       "cat": "controllers",
       "slug": "mitsubishi-melsec-iq-f-fx5s-fx5s-30mt-es",
       "spec": "MELSEC iQ-F FX5S PLC CPU, AC supply, 16 DC inputs and 14 sinking transistor outputs",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "FX5S-30MT/ES",
       "photos": [
         {
@@ -12082,13 +12099,14 @@
           "title": "PLCWalkthrough"
         }
       ],
-      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5S с питанием переменного тока, 16 дискретных входов постоянного тока и 14 транзисторных выходов типа sink."
+      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5S с питанием переменного тока, 16 дискретных входов постоянного тока и 14 транзисторных выходов типа sink.",
+      "release": "WP20261129012"
     },
     {
       "cat": "controllers",
       "slug": "mitsubishi-melsec-iq-f-fx5u-fx5u-32mr-es",
       "spec": "MELSEC iQ-F FX5U PLC CPU, AC supply, 16 DC inputs and 16 relay outputs",
-      "brand": "Mitsubishi",
+      "brand": "Mitsubishi Electric",
       "model": "FX5U-32MR/ES",
       "photos": [
         {
@@ -12124,7 +12142,8 @@
           "title": "PLCWalkthrough"
         }
       ],
-      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5U с питанием переменного тока, 16 дискретных входов постоянного тока и 16 релейных выходов."
+      "spec_ru": "Модуль ЦП ПЛК MELSEC iQ-F FX5U с питанием переменного тока, 16 дискретных входов постоянного тока и 16 релейных выходов.",
+      "release": "WP20261129012"
     },
     {
       "cat": "spares",
