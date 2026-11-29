@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-29T10:54:45.396295271Z",
-  "release": "WP20261129007",
+  "generatedAt": "2026-11-29T10:57:39.113386666Z",
+  "release": "WP20261129008",
   "products": [
     {
       "cat": "controllers",
@@ -445,6 +445,7 @@
           "title": "Silicon Not Contacts"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Твердотельный пускатель двигателя с защитой от перегрузки, 0,4–2,0 А, 230/400/500 В, производство Германия",
       "linkedin": "3RM1002-1AA04.png",
       "sell_price": 240.84,
@@ -461,8 +462,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -1176,7 +1176,8 @@
           "note": "NA-series is OMRON's current-generation HMI and isn't a drop-in replacement (different mounting, different software — Sysmac Studio/NA-Designer instead of CX-Designer). Treat it as a planned upgrade, not a direct swap."
         }
       ],
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129008"
     },
     {
       "cat": "drives",
@@ -1377,6 +1378,7 @@
           "title": "Not Every Servo Can Take AWashdown"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Серводвигатель 750 Вт, 2,4 Н·м, 3000 об/мин, 3ф AC120В, IP67, CE/UL",
       "linkedin": "R88M-KE75030H.png",
       "applications": [
@@ -1390,8 +1392,7 @@
           "icon": "🏭",
           "title": "Machine tool and pick-and-place axes"
         }
-      ],
-      "release": "WP20261129007"
+      ]
     },
     {
       "cat": "servo",
@@ -2628,7 +2629,8 @@
           "icon": "🔧",
           "title": "Drive input-bridge repair"
         }
-      ]
+      ],
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -2698,7 +2700,8 @@
           "icon": "🔧",
           "title": "Drive power-supply board repair"
         }
-      ]
+      ],
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -2896,7 +2899,8 @@
           "from": "Full ACS800/ACS880 power stage replacement",
           "note": "If the IGBT module itself (not just the gate driver) has failed, you'll need the module and board together — send us your drive's full type code and we'll confirm what's needed."
         }
-      ]
+      ],
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -2967,7 +2971,8 @@
           "icon": "🔧",
           "title": "Drive control panel connection repair"
         }
-      ]
+      ],
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -4249,7 +4254,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129008"
     },
     {
       "cat": "sensors",
@@ -4426,7 +4432,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -5618,6 +5625,7 @@
           "title": "Nameplate Verified"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "OMRON E2E-X18MB1D30 — индуктивный датчик приближения, 10–30 В DC, кабель 2 м, макс. ток нагрузки 100 мА",
       "sell_price": 127.8,
       "applications": [
@@ -5628,8 +5636,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -5700,6 +5707,7 @@
           "title": "Nameplate Verified"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "OMRON E2E-X1R5F2 — индуктивный датчик приближения, 12–24 В DC, кабель 2 м",
       "sell_price": 187.99,
       "applications": [
@@ -5710,8 +5718,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -5968,7 +5975,8 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -6163,6 +6171,7 @@
           "title": "Nameplate Verified"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Telemecanique XS512BLPAL5 — индуктивный датчик приближения, дистанция срабатывания 2 мм, выход PNP NO 3-проводной, 12–48 В DC",
       "applications": [
         {
@@ -6170,8 +6179,7 @@
           "icon": "🔍",
           "title": "Compact proximity detection"
         }
-      ],
-      "release": "WP20261129007"
+      ]
     },
     {
       "cat": "servo",
@@ -6254,6 +6262,7 @@
           "title": "From Sealed Box to Nameplate"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Yaskawa SGMGV-13DDA6H — серводвигатель переменного тока серии Sigma-V, 1,3 кВт, 400 В, номинальная скорость 1500 об/мин, номинальный момент 8,34 Н·м, инкрементальный энкодер",
       "sell_price": 3735.45,
       "applications": [
@@ -6269,8 +6278,7 @@
         }
       ],
       "price_source": "web_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -7356,6 +7364,7 @@
           "title": "All Three Checked"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Базовый блок защиты двигателя SIMOCODE pro S, питание 110–240 В AC, PROFIBUS DP, 2×NO вспомогательных контакта, производство Германия",
       "sell_price": 259.73,
       "applications": [
@@ -7366,8 +7375,7 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -7765,11 +7773,11 @@
           "title": "Two Boxes Two Verified Units"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Преобразователь частоты серии 8200 vector, 0,55 кВт, однофазный вход 1×240 В, производство Франция, 2 шт. в наличии",
       "sell_price": 375.24,
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -7811,11 +7819,11 @@
           "title": "Two Sensors Same Serial Check"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Бесконтактный инфракрасный термометр, диапазон 0-500°C, питание 24В DC, бренд не подтверждён, производство Китай, 2 шт. в наличии",
       "sell_price": 131.47,
       "price_source": "web_ref",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -8427,6 +8435,7 @@
           "title": "MP377 Project"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "SIMATIC MP 377: резистивный сенсорный TFT-экран 12,1 дюйма, 800 × 600 пикселей, питание 24 В DC; конфигурирование в WinCC flexible 2007 или новее; сделано в Германии",
       "overview": "The Siemens 6AV6644-0AA01-2AX0 is an MP377 12 Touch operator panel with a 12.1-inch, 800 × 600 resistive display and 24V DC supply. Fouwell has new original stock. For a replacement, review the order number, project backup and engineering-software version together before placing the order.",
       "sell_price": 998,
@@ -8434,8 +8443,7 @@
       "price_source": "user_confirmed",
       "meta_description": "6AV6644-0AA01-2AX0: MP377 12 Touch · 12.1-inch. 800 × 600 · 24V DC. Request a quote from Fouwell.",
       "meta_description_ru": "6AV6644-0AA01-2AX0: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -8477,6 +8485,7 @@
           "title": "Motor Voltage"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Преобразователь частоты VFD-M, 1,5 кВт (2 л.с.); вход 200–240 В AC, 1/3 фазы; выход 0–240 В, 3 фазы, 7 А; 0,1–400 Гц; сделано в Китае",
       "overview": "The Delta VFD015M21A is a 1.5kW VFD-M variable-frequency drive with 200–240V AC input and three-phase 0–240V output rated 7A. Fouwell has new original stock. Send the supply phase and voltage with the motor nameplate so the electrical requirements can be reviewed before ordering.",
       "sell_price": 60.5,
@@ -8484,8 +8493,7 @@
       "price_source": "user_confirmed",
       "meta_description": "VFD015M21A: 1.5kW · 200–240V AC input. Three-phase 0–240V output · 7A. Request a quote from Fouwell.",
       "meta_description_ru": "VFD015M21A: новый оригинальный товар в наличии. Отправьте шильдик и требования для расчёта предложения Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -8630,11 +8638,11 @@
           "title": "Match_the_Full_MLFB"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Карта памяти RAM Siemens SIMATIC S7-400, 1 Мбайт, исполнение long design.",
       "sell_price": 94.37,
       "price_source": "user_confirmed",
-      "sell_price_currency": "USD",
-      "release": "WP20261129007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -8679,7 +8687,8 @@
       "spec_ru": "Комплект одиночного монтажа ABB DB25/25A для теплового реле TA25DU; реле приобретается отдельно.",
       "sell_price": 30,
       "price_source": "user_provided",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -8729,7 +8738,8 @@
       "authenticity_note": "Confirm the offered unit's source, condition and available documentation for the exact batch before ordering.",
       "meta_description_ru": "ABB 1SAZ211201R2040 TA25DU-8.5M, тепловое реле перегрузки 6,0–8,5 A, класс 10A. Сверьте ток двигателя и контактор. Наличие уточняется.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и доступные документы именно для предлагаемой партии."
+      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и доступные документы именно для предлагаемой партии.",
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -8814,7 +8824,8 @@
       "authenticity_note": "Confirm the offered batch source, condition and available documentation before ordering.",
       "meta_description_ru": "ABB 1SAZ211201R2047 TA25DU-19M, тепловое реле перегрузки 13.0–19.0 A, класс 10A. Проверьте ток двигателя и модель контактора. Наличие уточняется.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и документы именно для предлагаемой партии."
+      "authenticity_note_ru": "Перед заказом уточните происхождение, состояние и документы именно для предлагаемой партии.",
+      "release": "WP20261129008"
     },
     {
       "cat": "servo",
@@ -9627,7 +9638,8 @@
       "meta_description_ru": "ABB AX32-30-10-80 / 1SBL281074R8010, AC-3 32 А, 15 кВт при 400 В. Катушка 220–230 В 50 Гц / 230–240 В 60 Гц. Новый оригинал, 65 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 65 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -9736,7 +9748,8 @@
       "meta_description_ru": "ABB AX25-30-10-80 / 1SBL931074R8010, AC-3 25 А, 11 кВт при 400 В. Катушка R80 220–230 В 50 Гц / 230–240 В 60 Гц. Новый оригинал, 85 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 85 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -9933,7 +9946,8 @@
       "meta_description_ru": "ABB 2CDS212001R0164 SH202-C16: автоматический выключатель, 2 полюса, 16 А, характеристика C. Новый оригинальный товар в наличии, 80 USD.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 80 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261129008"
     },
     {
       "cat": "spares",
@@ -10341,6 +10355,7 @@
           }
         ]
       },
+      "release": "WP20261129007",
       "spec_ru": "Одноканальный импульсный источник питания MEAN WELL EDR-75-12 на DIN-рейку: вход 100–240 В AC, выход 12 В DC / 6,3 А, мощность 75,6 Вт",
       "sell_price": 15,
       "applications": [
@@ -10370,8 +10385,7 @@
       "reviews_verified": false,
       "order_terms_note_ru": "Новый оригинальный товар в наличии. 15 USD за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "USD",
-      "order_terms_by_quote": true,
-      "release": "WP20261129007"
+      "order_terms_by_quote": true
     },
     {
       "cat": "hmi",
@@ -11042,6 +11056,7 @@
           "title": "Option Code Check"
         }
       ],
+      "release": "WP20261129007",
       "spec_ru": "Azbil SDC36, панельный одноконтурный регулятор температуры: универсальный вход PV, токовый управляющий выход, питание AC 100–240 Vac, три релейных выхода событий, вспомогательный токовый выход, два входа CT, четыре цифровых входа и RS-485; диапазон и настройки нужно проверить.",
       "overview": "Azbil C36TC0UA2200 is an SDC36 panel-mount single-loop temperature controller with universal input, current control output, AC 100–240 Vac supply, three event relays, auxiliary current output, CT and digital inputs, and RS-485. Confirm configured input range, output settings, wiring, and CT requirements before replacement.",
       "sell_price": 356,
@@ -11055,8 +11070,7 @@
       "order_terms_note_ru": "Новый оригинальный товар в наличии; 356 USD. Уточните количество, гарантию, сроки, оплату и доставку в предложении.",
       "sell_price_currency": "USD",
       "authenticity_note_ru": "По подтверждению пользователя, товар новый, оригинальный и имеется в наличии; количество и условия уточняются при запросе предложения.",
-      "order_terms_by_quote": true,
-      "release": "WP20261129007"
+      "order_terms_by_quote": true
     },
     {
       "cat": "sensors",
@@ -11577,6 +11591,7 @@
           }
         ]
       },
+      "release": "WP20261129007",
       "spec_ru": "Siemens SITOP PSU2200 — однофазный стабилизированный источник питания, вход 100–240 В AC, выход 24 В DC / 5 А (120 Вт)",
       "overview": "The Siemens SITOP PSU2200 6EP3333-3SA00-0AY0 is a single-phase stabilized power supply with a 24 V DC, 5 A output rated at 120 W. Rated input is 100–240 V AC at 50/60 Hz. Supplier states the item is new and in stock; confirm quantity and delivery terms when requesting a quote.",
       "sell_price": 14.28,
@@ -11587,8 +11602,7 @@
       "authenticity_note": "Condition and authenticity are supplier-stated for this offer; batch documentation is not independently verified on this page.",
       "meta_description_ru": "Siemens SITOP PSU2200 6EP3333-3SA00-0AY0, стабилизированный источник питания 24 В DC, 5 А (120 Вт). Поставщик указывает наличие; цену и условия поставки подтвердите при запросе.",
       "sell_price_currency": "USD",
-      "authenticity_note_ru": "Состояние и подлинность заявлены поставщиком для данного предложения; документы конкретной партии на этой странице независимо не проверены.",
-      "release": "WP20261129007"
+      "authenticity_note_ru": "Состояние и подлинность заявлены поставщиком для данного предложения; документы конкретной партии на этой странице независимо не проверены."
     },
     {
       "cat": "spares",
@@ -11863,7 +11877,8 @@
           "title": "Packaging Walkthrough"
         }
       ],
-      "spec_ru": "Модуль дискретного ввода серии NX: 4 входа PNP, номинальное напряжение 12–24 В постоянного тока, 12-контактная безвинтовая клеммная колодка."
+      "spec_ru": "Модуль дискретного ввода серии NX: 4 входа PNP, номинальное напряжение 12–24 В постоянного тока, 12-контактная безвинтовая клеммная колодка.",
+      "release": "WP20261129008"
     },
     {
       "cat": "drives",
