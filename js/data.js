@@ -6577,7 +6577,7 @@ const PRODUCTS = [
         "q": "How do I request a quotation?"
       }
     ],
-    "spec": "任务包将 Siemens 1FK7101-2AK71-1QG0 标为伺服电机。准确型号官网入口未能访问，已查官方目录及手册未取得该完整配置的依据，因此暂不填写功率、转速、转矩、电流、编码器、制动器或重量。不得将相近的 1FK7101-2AC71 或 1FK7101-2AF71 参数移用于本型号；应先提供铭牌及原始订货凭证核对。",
+    "spec": "Siemens 1FK7 synchronous servo motor, order number 1FK7101-2AK71-1QG0; rated power, speed, torque, encoder and brake to be confirmed from the nameplate",
     "brand": "Siemens",
     "model": "1FK7101-2AK71-1QG0",
     "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9499.jpg",

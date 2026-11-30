@@ -116,5 +116,5 @@ const PRODUCT_VIDEOS = {
   "XTCE250L22C": [{"src":"/assets/videos/XTCE250L22C.mp4","title":"Control Supply"}],
   "iSV2-CAN8075V48G": [{"src":"/assets/videos/iSV2-CAN8075V48G.mp4","title":"Model and Interface Check"}],
   "社媒发布素材包-2026-10-29": [{"src":"/assets/videos/社媒发布素材包-2026-10-29.mp4","title":"Full Model Check"}],
-  "1FK7101-2AK71-1QG0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9526.mp4","title":"Siemens 1FK7101-2AK71-1QG0"},{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9525.mp4","title":"Siemens 1FK7101-2AK71-1QG0"}],
+  "1FK7101-2AK71-1QG0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9525.mp4","title":"Siemens 1FK7101-2AK71-1QG0"}],
 };
