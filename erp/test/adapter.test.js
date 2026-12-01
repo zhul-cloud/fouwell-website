@@ -169,3 +169,20 @@ test('verify.js passes a good page and catches a broken main image', { skip: !ha
 function hasPlaywright() {
   try { require.resolve('playwright', { paths: [path.join(__dirname, '..')] }); return true; } catch (e) { return false; }
 }
+
+test('urls.json lists every sitemap page with language and page type', () => {
+  const dir = siteCopy();
+  const exported = path.join(dir, 'erp', 'site-data.json');
+  assert.strictEqual(run(dir, ['node', 'erp/export-existing.js', '--out', exported]).status, 0);
+  assert.strictEqual(run(dir, ['bash', 'erp/build.sh', exported], { CACHE_VERSION: 'test9' }).status, 0);
+  const urls = JSON.parse(fs.readFileSync(path.join(dir, 'erp', 'urls.json'), 'utf8'));
+  const locs = fs.readFileSync(path.join(dir, 'sitemap-v2.xml'), 'utf8').match(/<loc>/g).length;
+  assert.strictEqual(urls.length, locs);
+  const { pageType } = require('../urls');
+  const cats = new Set(['servo']);
+  assert.strictEqual(pageType('/products/servo/', cats), 'category');
+  assert.strictEqual(pageType('/ru/products/abb-s202-c63/', cats), 'product');
+  assert.strictEqual(pageType('/ru/brands/delta/', cats), 'brand');
+  assert.strictEqual(pageType('/about/', cats), 'other');
+  assert.ok(urls.every((u) => (u.url.includes('/ru/') ? u.lang === 'ru' : u.lang === 'en')));
+});

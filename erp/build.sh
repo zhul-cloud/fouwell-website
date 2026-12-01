@@ -25,3 +25,4 @@ for step in build-product-pages build-hub-pages build-product-pages-ru build-hub
   echo "{\"step\":\"${step}\",\"ok\":true}"
 done
 node erp/postbuild.js "${DATA}" --cache-version "${CACHE_VERSION}"
+node erp/urls.js

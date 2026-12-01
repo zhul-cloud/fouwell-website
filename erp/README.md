@@ -9,7 +9,7 @@ how pages look stays in this repo.
 | `build.sh [FILE]` | ERP publisher | Apply `FILE` to the data files, rebuild all English and Russian pages, stamp release marks, bump cache versions |
 | `verify.js CHECKS [--root DIR]` | ERP publisher | Open product pages in Chromium with caching off and check them |
 | `export-existing.js [--out FILE]` | ERP import | Export every product on the site in the same format |
-| `apply-site-data.js`, `postbuild.js`, `lib.js` | `build.sh` | Internals |
+| `apply-site-data.js`, `postbuild.js`, `urls.js`, `lib.js` | `build.sh` | Internals |
 
 Setup once: `cd erp && npm ci` (installs Playwright 1.58.2; the browser comes from the
 publisher image or `npx playwright install chromium`). Tests: `cd erp && npm test`.
@@ -99,6 +99,10 @@ CACHE_VERSION=20261127120000 erp/build.sh erp/site-data.json
    `build-hub-pages-ru.js` in that order.
 3. `postbuild.js` stamps release marks and sets one `?v=` on every `.js`/`.css` reference
    (default version: current time).
+4. `urls.js` writes `erp/urls.json`: every page in `sitemap-v2.xml` as `{url, lang, type}`
+   (`lang` is `ru` for `/ru/…`, else `en`; `type` is `product`, `brand`, `category` or `other`).
+   The publisher compares the file before and after the build to find new pages for ERP's
+   indexing tracker.
 
 Stdout is one JSON line per step. On failure stderr ends with `{"errors":[…]}` and the exit
 code is non-zero. Building an unchanged export changes no page except `?v=` versions and the
