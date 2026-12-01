@@ -6592,6 +6592,93 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "A Siemens SINAMICS G120C compact frequency converter with an integrated Class A line filter.",
+        "q": "What is 6SL3210-1KE23-8AF1?"
+      },
+      {
+        "a": "The documented class is 380–480 V, three-phase AC. Match the actual site supply and applicable installation requirements.",
+        "q": "What supply should be checked?"
+      },
+      {
+        "a": "The 18.5 kW rating belongs to LO duty at 400 V three-phase rated input; the model data sheet lists 15 kW for HO duty.",
+        "q": "Why are there two power ratings?"
+      },
+      {
+        "a": "No. The listed interface must be checked against the controller, firmware and project configuration.",
+        "q": "Does PROFINET support guarantee compatibility with my controller?"
+      },
+      {
+        "a": "Supply the old drive label, motor data, duty cycle, parameter backup and accessory details. Similar power is not sufficient evidence of interchangeability.",
+        "q": "What is needed for a replacement review?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete order number, quantity, destination and required condition, together with the technical information for selection.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Siemens SINAMICS G120C compact inverter, 3-phase 380–480 V input, 18.5 kW rated power, 37 A low-overload and 31 A high-overload base-load current, IP20",
+    "brand": "Siemens",
+    "model": "6SL3210-1KE23-8AF1",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3210-1ke23-8af1/9445.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 6SL3210-1KE23-8AF1 is a SINAMICS G120C compact variable frequency drive with an integrated Class A line filter and PROFINET/EtherNet/IP communication. It is a candidate for three-phase motor-drive requirements within its documented ratings. Selection must account for the motor current, overload duty, site supply and existing control configuration.",
+    "sell_price": 1027.24,
+    "overview_ru": "Siemens 6SL3210-1KE23-8AF1 — компактный преобразователь частоты SINAMICS G120C со встроенным сетевым фильтром класса A и интерфейсами PROFINET и EtherNet/IP. Он предназначен для задач электропривода при соответствии документированным параметрам. Перед выбором необходимо проверить трёхфазное питание, ток двигателя, цикл нагрузки и конфигурацию системы управления. Совпадение мощности само по себе не подтверждает возможность замены установленного привода.",
+    "price_source": "erp:reference",
+    "compatibility": [
+      {
+        "from": "6SL3210-1KE23-8UF1",
+        "note": "官方目录将其列为同档功率、同类通信的无集成线路滤波器版本；目标 8AF1 为带集成 A 类滤波器版本。这里只说明配置差异，不确认相互替代；需工程师复核电网、EMC、接线及项目要求。"
+      }
+    ],
+    "meta_description": "Review Siemens 6SL3210-1KE23-8AF1 SINAMICS G120C specifications, overload duties and interface requirements. Send your motor data to Fouwell for quotation.",
+    "meta_description_ru": "Преобразователь Siemens 6SL3210-1KE23-8AF1 SINAMICS G120C: параметры питания, режимы нагрузки и проверка совместимости. Запросите предложение Fouwell.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "servo",
+    "faq": [
+      {
+        "a": "It supports an inquiry for the requested Siemens 1FK7062-2AK71-1QG0 servo motor, subject to complete order-number verification.",
+        "q": "What is this page for?"
+      },
+      {
+        "a": "Use the official data sheet matching the complete order number and compare it with the actual motor nameplate.",
+        "q": "Where should I obtain electrical ratings?"
+      },
+      {
+        "a": "No. Provide the label and drive details so the exact feedback configuration can be checked.",
+        "q": "Is the feedback interface confirmed?"
+      },
+      {
+        "a": "Replacement suitability requires electrical, feedback, brake and mechanical checks; no direct replacement is promised here.",
+        "q": "Can it replace my existing motor?"
+      },
+      {
+        "a": "No. Obtain item-specific condition, availability, delivery and warranty terms in the quotation.",
+        "q": "Are condition and availability guaranteed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete requested model, nameplate photographs, quantity and drive information.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Siemens servo motor, order number 1FK7062-2AK71-1QG0; rated power, speed, torque, voltage, encoder, brake and mechanical dimensions to be confirmed from the nameplate",
+    "brand": "Siemens",
+    "model": "1FK7062-2AK71-1QG0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7062-2ak71-1qg0/9451.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 1FK7062-2AK71-1QG0 is the requested servo motor model for this inquiry page. Its exact order-number configuration requires verification before selection or replacement. Send the motor nameplate, existing drive details and required quantity to support a review of electrical ratings, feedback, brake and mechanical interfaces.",
+    "overview_ru": "Эта страница предназначена для запроса сервомотора Siemens с указанным номером 1FK7062-2AK71-1QG0. Полный заказной номер и исполнение необходимо проверить по шильдику и документации до подбора или замены. Для предметного рассмотрения пришлите фотографии маркировки, модель установленного привода, требуемое количество и сведения о механическом соединении с оборудованием.",
+    "meta_description": "Review Siemens 1FK7062-2AK71-1QG0 servo motor identification and selection requirements. Send the nameplate and drive details for an inquiry.",
+    "meta_description_ru": "Запрос сервомотора Siemens 1FK7062-2AK71-1QG0: проверка полного номера, шильдика, привода и механических интерфейсов перед подбором."
+  },
+  {
     "cat": "servo",
     "faq": [
       {

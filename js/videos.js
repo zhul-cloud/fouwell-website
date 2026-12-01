@@ -118,4 +118,6 @@ const PRODUCT_VIDEOS = {
   "社媒发布素材包-2026-10-29": [{"src":"/assets/videos/社媒发布素材包-2026-10-29.mp4","title":"Full Model Check"}],
   "1FK7101-2AK71-1QG0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7101-2ak71-1qg0/9525.mp4","title":"Siemens 1FK7101-2AK71-1QG0"}],
   "1FK7042-2AK71-1RH0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simotics-s-1fk7-1fk7042-2ak71-1rh0/9713.mp4","title":"Siemens 1FK7042-2AK71-1RH0"}],
+  "6SL3210-1KE23-8AF1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3210-1ke23-8af1/9715.mp4","title":"Siemens 6SL3210-1KE23-8AF1"}],
+  "1FK7062-2AK71-1QG0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7062-2ak71-1qg0/9705.mp4","title":"Siemens 1FK7062-2AK71-1QG0"}],
 };
