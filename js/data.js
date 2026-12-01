@@ -6592,6 +6592,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "servo",
+    "faq": [
+      {
+        "a": "It is identified in the available model document as a SIMOTICS S-1FK7 synchronous servo motor.",
+        "q": "What is this Siemens product?"
+      },
+      {
+        "a": "No. The accessed file is hosted by a third party; obtain the current manufacturer version for final verification.",
+        "q": "Is the available data sheet a current official download?"
+      },
+      {
+        "a": "Compare the documented AM20DQI encoder with the offered nameplate, interface documentation and existing drive configuration.",
+        "q": "What must be checked for feedback compatibility?"
+      },
+      {
+        "a": "No substitute is approved by this page. Compare mechanical and electrical configurations before selecting an alternative.",
+        "q": "Can a similar model be used as a substitute?"
+      },
+      {
+        "a": "No. Confirm condition, accessories, availability, delivery and warranty in the written quotation.",
+        "q": "Does the page confirm stock or delivery?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the full model, quantity, nameplate photo and selection requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Siemens SIMOTICS S-1FK7 permanent-magnet synchronous servo motor, 6000 rpm rated speed, 1.5 Nm rated torque, 20-bit single-turn plus 12-bit multi-turn absolute encoder, IP64, with holding brake; verify configuration against the nameplate",
+    "brand": "Siemens",
+    "model": "1FK7042-2AK71-1RH0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simotics-s-1fk7-1fk7042-2ak71-1rh0/9457.jpg",
+    "series": "SIMOTICS S-1FK7",
+    "status": "instock",
+    "overview": "The Siemens 1FK7042-2AK71-1RH0 is a SIMOTICS S-1FK7 synchronous servo motor for assessment against a specified servo-axis requirement. The available model document describes a brake-equipped configuration with an AM20DQI encoder. Confirm the offered nameplate, mechanical interfaces and drive configuration before selecting it as a replacement.",
+    "sell_price": 1532.88,
+    "overview_ru": "Siemens 1FK7042-2AK71-1RH0 — синхронный серводвигатель семейства SIMOTICS S-1FK7. Для подбора запасной части необходимо сверить полный заказной номер, исполнение энкодера и тормоза, механические интерфейсы и настройки привода. Доступный документ размещён сторонней организацией; перед заказом следует получить актуальную документацию изготовителя и проверить шильдик предлагаемого двигателя, а также условия его поставки.",
+    "price_source": "erp:reference",
+    "meta_description": "Review Siemens 1FK7042-2AK71-1RH0 motor identity, encoder and brake configuration. Send the full nameplate and drive details for selection review.",
+    "meta_description_ru": "Проверка Siemens 1FK7042-2AK71-1RH0: исполнение энкодера, тормоз и параметры выбора. Подготовьте фото шильдика и данные привода для запроса.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
