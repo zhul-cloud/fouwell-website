@@ -133,7 +133,7 @@ const PRODUCTS = [
     "status": "instock",
     "linkedin": "6ES7212-1AE40-0XB0.png",
     "datasheet": "/datasheets/6ES7212-1AE40-0XB0.pdf",
-    "sell_price": 246.1,
+    "sell_price": 176.34,
     "applications": [
       {
         "desc": "Conveyors, packaging lines, mixers, filling machines — replaces relay logic and replaces micro-PLCs in 8–32 I/O class.",
@@ -156,7 +156,7 @@ const PRODUCTS = [
         "title": "Textile & printing machines"
       }
     ],
-    "price_source": "ebay_ref",
+    "price_source": "erp:quote",
     "compatibility": [
       {
         "from": "6ES7212-1AE30-0XB0",

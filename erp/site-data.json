@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-11-30T11:25:08.085211998Z",
-  "release": "WP20261130002",
+  "generatedAt": "2026-12-01T08:35:09.935543147Z",
+  "release": "WP20261201001",
   "products": [
     {
       "cat": "controllers",
@@ -316,11 +316,10 @@
           }
         ]
       },
-      "release": "WP20261129001",
       "spec_ru": "CPU 1212C DC/DC/DC, 8DI/6DO/2AI, 24В DC, CE/CCC",
       "linkedin": "6ES7212-1AE40-0XB0.png",
       "datasheet": "/datasheets/6ES7212-1AE40-0XB0.pdf",
-      "sell_price": 246.1,
+      "sell_price": 176.34,
       "applications": [
         {
           "desc": "Conveyors, packaging lines, mixers, filling machines — replaces relay logic and replaces micro-PLCs in 8–32 I/O class.",
@@ -343,7 +342,7 @@
           "title": "Textile & printing machines"
         }
       ],
-      "price_source": "ebay_ref",
+      "price_source": "erp:quote",
       "compatibility": [
         {
           "from": "6ES7212-1AE30-0XB0",
@@ -366,7 +365,8 @@
           "type": "functional"
         }
       ],
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261201001"
     },
     {
       "cat": "drives",
@@ -12369,6 +12369,7 @@
           }
         ]
       },
+      "release": "WP20261130002",
       "spec_ru": "Синхронный серводвигатель Siemens 1FK7, заказной номер 1FK7101-2AK71-1QG0; мощность, частота вращения, момент, энкодер и тормоз уточняются по шильдику",
       "overview": "Siemens 1FK7101-2AK71-1QG0 is the servo motor reference supplied for this sourcing request. This page helps buyers prepare identification and selection information before ordering. Exact order-number validity, electrical ratings and mechanical configuration require confirmation against the original nameplate and manufacturer documentation; no compatible replacement or specific machine application is established here.",
       "sell_price": 1266,
@@ -12376,8 +12377,7 @@
       "price_source": "erp:manual",
       "meta_description": "Request Siemens 1FK7101-2AK71-1QG0 servo motor identification and sourcing. Submit a nameplate photo, drive details and quantity for configuration review.",
       "meta_description_ru": "Запрос сервомотора Siemens 1FK7101-2AK71-1QG0: проверка шильдика, исполнения и совместимости. Отправьте фото, данные привода и количество.",
-      "sell_price_currency": "USD",
-      "release": "WP20261130002"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
