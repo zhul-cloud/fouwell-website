@@ -1,0 +1,2232 @@
+[
+ {
+  "url": "https://fouwell.com/",
+  "lang": "en",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/products/",
+  "lang": "en",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/brands/",
+  "lang": "en",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/about/",
+  "lang": "en",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/contact/",
+  "lang": "en",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/ru/",
+  "lang": "ru",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/",
+  "lang": "ru",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/",
+  "lang": "ru",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/ru/about/",
+  "lang": "ru",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/ru/contact/",
+  "lang": "ru",
+  "type": "other"
+ },
+ {
+  "url": "https://fouwell.com/products/controllers/",
+  "lang": "en",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/controllers/",
+  "lang": "ru",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/products/hmi/",
+  "lang": "en",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/hmi/",
+  "lang": "ru",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/products/servo/",
+  "lang": "en",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/servo/",
+  "lang": "ru",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/products/drives/",
+  "lang": "en",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/drives/",
+  "lang": "ru",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/products/sensors/",
+  "lang": "en",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/sensors/",
+  "lang": "ru",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/products/spares/",
+  "lang": "en",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/spares/",
+  "lang": "ru",
+  "type": "category"
+ },
+ {
+  "url": "https://fouwell.com/brands/abb/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/abb/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/asa-schalttechnik/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/asa-schalttechnik/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/airtac/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/airtac/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/aliftech/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/aliftech/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/allen-bradley/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/allen-bradley/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/azbil/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/azbil/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/balluff/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/balluff/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/barksdale/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/barksdale/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/beckhoff/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/beckhoff/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/bosch-rexroth/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/bosch-rexroth/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/burkert/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/burkert/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/cx/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/cx/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/dpg/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/dpg/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/danfoss/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/danfoss/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/delta/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/delta/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/eaton/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/eaton/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/engler/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/engler/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/fanox/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/fanox/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/general/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/general/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/generic/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/generic/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/horiba/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/horiba/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/haiwell/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/haiwell/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/honeywell/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/honeywell/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/invt/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/invt/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/jakon/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/jakon/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/kinco/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/kinco/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/ls-electric/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/ls-electric/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/leadshine/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/leadshine/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/lenze/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/lenze/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/mac/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/mac/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/mean-well/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/mean-well/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/mitsubishi/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/mitsubishi/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/mitsubishi/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/mitsubishi/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/nidec/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/nidec/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/norgren/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/norgren/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/omron/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/omron/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/posital/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/posital/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/pwerun/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/pwerun/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/panasonic/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/panasonic/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/pilz/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/pilz/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/pro-face/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/pro-face/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/queen/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/queen/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/sika/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/sika/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/smc/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/smc/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/stiko/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/stiko/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/schneider/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/schneider/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/siemens/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/siemens/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/turck/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/turck/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/telemecanique/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/telemecanique/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/imagingsource/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/imagingsource/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/tianhe/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/tianhe/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/vega/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/vega/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/wecon/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/wecon/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/weidmller/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/weidmller/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/weinview/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/weinview/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/yaskawa/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/yaskawa/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/brands/ifm/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/ifm/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-s7-1200-6es7212-1ae40-0xb0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-s7-1200-6es7212-1ae40-0xb0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-sirius-3rm1-3rm1002-1aa04/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-sirius-3rm1-3rm1002-1aa04/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/schneider-altivar-12-atv12hu15m2/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/schneider-altivar-12-atv12hu15m2/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/schneider-lt3sa-telemecanique-lt3-sa00m/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/schneider-lt3sa-telemecanique-lt3-sa00m/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-fr-d700-fr-d740-050-ec/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-fr-d700-fr-d740-050-ec/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-fr-a700-fr-a740-7-5k/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-fr-a700-fr-a740-7-5k/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-fr-a800-fr-a840-7-5k/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-fr-a800-fr-a840-7-5k/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-melservo-j3-mr-j3-60b/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-melservo-j3-mr-j3-60b/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-ns10-ns10-tv01b-v2/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-ns10-ns10-tv01b-v2/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-mx2-3g3mx2-ab002-v1/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-mx2-3g3mx2-ab002-v1/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-mx2-3g3mx2-ab002-v2/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-mx2-3g3mx2-ab002-v2/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-accurax-g5-r88m-ke75030h/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-accurax-g5-r88m-ke75030h/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-accurax-g5-r88d-kn08h-ect/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-accurax-g5-r88d-kn08h-ect/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-e5ac-e5ac-qr4d5m-000/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-e5ac-e5ac-qr4d5m-000/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-v1000-cimr-vb4a0038fba/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-v1000-cimr-vb4a0038fba/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-ga500-ga50c4038eba/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-ga500-ga50c4038eba/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-ga700-cipr-ga70d4038abma-aaaaba/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-ga700-cipr-ga70d4038abma-aaaaba/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-a1000-cimr-ab4a0011fba/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-a1000-cimr-ab4a0011fba/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-sigma-7-sgm7j-08a6a6c/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-sigma-7-sgm7j-08a6a6c/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-sigma-ii-sgmah-04ada-tf13/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-sigma-ii-sgmah-04ada-tf13/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/allen-bradley-kinetix-350-2097-v34pr6-lm/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/allen-bradley-kinetix-350-2097-v34pr6-lm/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/allen-bradley-smc-3-150-c30nbd/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/allen-bradley-smc-3-150-c30nbd/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-aibp-51-3afe68257913/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-aibp-51-3afe68257913/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-apow-01c-nred-61-3afe68249457/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-apow-01c-nred-61-3afe68249457/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-agdr-71c-68561906a/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-agdr-71c-68561906a/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-rplc-03c-3abd64644521/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-rplc-03c-3abd64644521/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-plastic-fibre-optic-61059113/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-plastic-fibre-optic-61059113/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/delta-as200-as228p-a/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/delta-as200-as228p-a/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/delta-asda-b3-asd-b3-0721-m/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/delta-asda-b3-asd-b3-0721-m/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/ls-electric-g100-lslv0004g100-4e0nn/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/ls-electric-g100-lslv0004g100-4e0nn/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/ls-electric-xgt-xgf-pd4h/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/ls-electric-xgt-xgf-pd4h/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/invt-gd200a-gd200a-018g-022p-4/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/invt-gd200a-gd200a-018g-022p-4/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/pro-face-gp4000-pfxgp4301tadw/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/pro-face-gp4000-pfxgp4301tadw/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/beckhoff-cp6702-cp6702-1028-0040/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/beckhoff-cp6702-cp6702-1028-0040/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/vega-vegapuls-6x-ps6x-2swydbxatkmkhaxxxxxxx/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/vega-vegapuls-6x-ps6x-2swydbxatkmkhaxxxxxxx/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/vega-vegapuls-6x-ps6x-222-2tc/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/vega-vegapuls-6x-ps6x-222-2tc/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/vega-vegapuls-64-ps64-rxhcahxbm00m/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/vega-vegapuls-64-ps64-rxhcahxbm00m/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/honeywell-943-943-f4v-2d-1c0-300e/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/honeywell-943-943-f4v-2d-1c0-300e/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/turck-ni5-g12k-ni5-g12k-ap6x/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/turck-ni5-g12k-ni5-g12k-ap6x/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/barksdale-b2t-b2t-a48ss-p5/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/barksdale-b2t-b2t-a48ss-p5/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/posital-ocd-dpc1b-ocd-dpc1b-1212-c100-h3p/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/posital-ocd-dpc1b-ocd-dpc1b-1212-c100-h3p/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/cx-csp50-csp50-8-500bz-5-30tg5/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/cx-csp50-csp50-8-500bz-5-30tg5/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/weidmller-skh-skh-f48/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/weidmller-skh-skh-f48/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/fanox-u3n-u3n-400/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/fanox-u3n-u3n-400/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/bosch-rexroth-h6xl-1-0630-h6xl-a00-0-m/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/bosch-rexroth-h6xl-1-0630-h6xl-a00-0-m/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/tianhe-wdj36-wdj36-ii/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/tianhe-wdj36-wdj36-ii/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/dpg-5ik120gn-cf-5gn-20-k/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/dpg-5ik120gn-cf-5gn-20-k/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/general-80st-80st-m02430/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/general-80st-80st-m02430/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ua75-ua75-30-00ra/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ua75-ua75-30-00ra/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/airtac-pk506-x-pk506/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/airtac-pk506-x-pk506/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/burkert-type-2000-id-no-00007225/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/burkert-type-2000-id-no-00007225/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/danfoss-avta-avta15-003n2182/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/danfoss-avta-avta15-003n2182/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/haiwell-b7h-b7h-w/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/haiwell-b7h-b7h-w/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/jakon-jk76-jk76/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/jakon-jk76-jk76/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mac-250b-250b-611ja/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mac-250b-250b-611ja/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/pwerun-fx3u-compatible-fx3u-30mr/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/pwerun-fx3u-compatible-fx3u-30mr/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-e2e-e2e-x18mb1d30/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-e2e-e2e-x18mb1d30/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-e2e-e2e-x1r5f2/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-e2e-e2e-x1r5f2/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/panasonic-minas-msm15205c/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/panasonic-minas-msm15205c/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/schneider-tesys-d-lc1d32m7/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/schneider-tesys-d-lc1d32m7/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-sinamics-s120-6sl3120-2te21-0aa4/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-sinamics-s120-6sl3120-2te21-0aa4/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-sitop-psu8200-6ep3437-8sb00-0ay0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-sitop-psu8200-6ep3437-8sb00-0ay0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/telemecanique-xs5-xs512blpal5/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/telemecanique-xs5-xs512blpal5/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-sigma-v-sgmgv-13dda6h/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-sigma-v-sgmgv-13dda6h/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/ifm-smartline-ac3216/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/ifm-smartline-ac3216/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-e6c2-c-e6c2-cwz6c-2500p-r/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-e6c2-c-e6c2-cwz6c-2500p-r/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-g5-r88m-k1k530h-s2/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-g5-r88m-k1k530h-s2/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simatic-et200sp-6es7193-6bp00-0da0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simatic-et200sp-6es7193-6bp00-0da0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-cj1-cj1w-nc413/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-cj1-cj1w-nc413/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-got2000-gs2107-wtbd-n/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-got2000-gs2107-wtbd-n/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-melsec-ans-a2uscpu-s1/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-melsec-ans-a2uscpu-s1/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-cp2e-n-cp2e-n60dt-d/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-cp2e-n-cp2e-n60dt-d/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ac500-dc522/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ac500-dc522/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ac500-di524/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ac500-di524/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-sif2-sif2-b28n-v-02-po/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-sif2-sif2-b28n-v-02-po/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/asa-schalttechnik-sm-10-sm-10-t17s/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/asa-schalttechnik-sm-10-sm-10-t17s/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/aliftech-ag-39-ag-39df/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/aliftech-ag-39-ag-39df/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/honeywell-szr-ly-szr-ly4-n1-ac220v/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/honeywell-szr-ly-szr-ly4-n1-ac220v/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/queen-md-md-15wag-scs13-m16/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/queen-md-md-15wag-scs13-m16/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simatic-et200sp-6es7131-6bh01-0ba0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simatic-et200sp-6es7131-6bh01-0ba0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simocode-pro-s-3uf7020-1au01-0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simocode-pro-s-3uf7020-1au01-0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simatic-s7-1200-sm1222-6es7222-1hh32-0xb0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simatic-s7-1200-sm1222-6es7222-1hh32-0xb0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/balluff-btl7-btl7-e570-m0400-k-sr32/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/balluff-btl7-btl7-e570-m0400-k-sr32/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/lenze-9300-evs9324-es/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/lenze-9300-evs9324-es/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/wecon-lx3v-lx3v-2tc-bd/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/wecon-lx3v-lx3v-2tc-bd/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/wecon-lx3v-lx3v-1616mr-a/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/wecon-lx3v-lx3v-1616mr-a/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/wecon-pi3070-pi3070ig-0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/wecon-pi3070-pi3070ig-0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/lenze-8200-vector-e82ev551k2c/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/lenze-8200-vector-e82ev551k2c/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/generic-s11-m-s11-m3/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/generic-s11-m-s11-m3/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/imagingsource-dmk-33g-dmk-33gx264/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/imagingsource-dmk-33g-dmk-33gx264/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/delta-dop-100-dop-107eg/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/delta-dop-100-dop-107eg/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/delta-dop-100-dop-110ws/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/delta-dop-100-dop-110ws/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/delta-dvp-es2-dvp08xn211r/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/delta-dvp-es2-dvp08xn211r/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/delta-dvp-ex2-dvp20ex200r/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/delta-dvp-ex2-dvp20ex200r/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/weinview-tk-tk8071ip/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/weinview-tk-tk8071ip/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/kinco-sz-sz7pe10m/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/kinco-sz-sz7pe10m/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-fx0n-fx0n-3a/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-fx0n-fx0n-3a/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-v1000-cimr-vb4a0004bba/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-v1000-cimr-vb4a0004bba/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-a1000-cimr-ac4a0139aaa/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-a1000-cimr-ac4a0139aaa/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/yaskawa-a1000-cimr-ac4a0165aaa/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/yaskawa-a1000-cimr-ac4a0165aaa/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-cj1w-cj1w-od262/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-cj1w-cj1w-od262/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-mp377-6av6644-0aa01-2ax0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-mp377-6av6644-0aa01-2ax0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/delta-vfd-m-vfd015m21a/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/delta-vfd-m-vfd015m21a/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-sirius-3rt10-3rt1016-1bb42/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-sirius-3rt10-3rt1016-1bb42/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/eaton-xt-xtce250l22c/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/eaton-xt-xtce250l22c/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simatic-s7-400-6es7952-1ak00-0aa0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simatic-s7-400-6es7952-1ak00-0aa0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ta-tf-1saz201108r0001/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ta-tf-1saz201108r0001/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ta25du-1saz211201r2040/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ta25du-1saz211201r2040/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ta25du-1saz211201r2045/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ta25du-1saz211201r2045/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ta25du-1saz211201r2047/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ta25du-1saz211201r2047/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-melservo-j2s-mr-j2s-100a/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-melservo-j2s-mr-j2s-100a/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-h3dk-h3dk-ge/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-h3dk-h3dk-ge/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/panasonic-minas-e-muma042p1s/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/panasonic-minas-e-muma042p1s/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-s7-1200-6es7215-1ag40-0xb0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-s7-1200-6es7215-1ag40-0xb0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-sinamics-v20-6sl3210-5bb17-5bv1/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-sinamics-v20-6sl3210-5bb17-5bv1/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/engler-ssm-ssm-1-b1-300-61-s4/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/engler-ssm-ssm-1-b1-300-61-s4/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/pilz-pnoz-x-pnozxv1p-777602/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/pilz-pnoz-x-pnozxv1p-777602/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ax-1sbl281074r8010/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ax-1sbl281074r8010/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ax-1sbl931074r8010/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ax-1sbl931074r8010/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-ax-1sfl991074r8611/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-ax-1sfl991074r8611/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-sh200-2cds212001r0164/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-sh200-2cds212001r0164/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-3tk28-3tk2834-1bb40/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-3tk28-3tk2834-1bb40/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-cp2e-cp2e-n60dr-d/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-cp2e-cp2e-n60dr-d/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mean-well-edr-75-edr-75-12/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mean-well-edr-75-edr-75-12/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/kinco-md200-300-md204l/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/kinco-md200-300-md204l/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/wecon-pi8000ig-pi8150ig/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/wecon-pi8000ig-pi8150ig/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/stiko-s-n-024366/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/stiko-s-n-024366/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-s8vk-c-s8vk-c12024-ed2/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-s8vk-c-s8vk-c12024-ed2/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/smc-sy5000-sy5140-5l0z/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/smc-sy5000-sy5140-5l0z/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/azbil-sdc15-c15-c15mtv0ra0100/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/azbil-sdc15-c15-c15mtv0ra0100/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/azbil-sdc36-c36-c36tc0ua2200/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/azbil-sdc36-c36-c36tc0ua2200/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-e5ec-800-e5ec-cr2adm-804/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-e5ec-800-e5ec-cr2adm-804/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-e5ec-800-e5ec-pr2adm-814/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-e5ec-800-e5ec-pr2adm-814/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/leadshine-isv2-can-isv2-can8075v48g/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/leadshine-isv2-can-isv2-can8075v48g/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/horiba-48-96-6108-50b/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/horiba-48-96-6108-50b/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-sitop-psu2200-6ep3333-3sa00-0ay0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-sitop-psu2200-6ep3333-3sa00-0ay0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-sitop-psu4200-6ep3336-3sb00-0ax0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-sitop-psu4200-6ep3336-3sb00-0ax0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simatic-et200sp-6es7132-6bh01-0ba0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simatic-et200sp-6es7132-6bh01-0ba0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simatic-s7-1500-6gk7542-5fx00-0xe0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simatic-s7-1500-6gk7542-5fx00-0xe0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-mds-d2-mds-d2-v2-8080/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-mds-d2-mds-d2-v2-8080/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/omron-nx-series-nx-id3417/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/omron-nx-series-nx-id3417/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/schneider-altivar-71-atv71hd30n4/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/schneider-altivar-71-atv71hd30n4/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/norgren-olympian-plus-b68g-8gk-ar3-rlg/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/norgren-olympian-plus-b68g-8gk-ar3-rlg/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-mds-d-mds-d-cv-300/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-mds-d-mds-d-cv-300/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-melsec-iq-f-fx5s-fx5s-30mt-es/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-melsec-iq-f-fx5s-fx5s-30mt-es/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-melsec-iq-f-fx5u-fx5u-32mr-es/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-melsec-iq-f-fx5u-fx5u-32mr-es/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/abb-npba-npba-12/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/abb-npba-npba-12/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/sika-vhs-vhs10m01171i21/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/sika-vhs-vhs10m01171i21/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/allen-bradley-powerflex-700-20bd014a3aynacd0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/allen-bradley-powerflex-700-20bd014a3aynacd0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-1fk7101-2ak71-1qg0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-1fk7101-2ak71-1qg0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-6sl3210-1ke23-8af1/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-6sl3210-1ke23-8af1/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-1fk7062-2ak71-1qg0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-1fk7062-2ak71-1qg0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/siemens-simotics-s-1fk7-1fk7042-2ak71-1rh0/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/siemens-simotics-s-1fk7-1fk7042-2ak71-1rh0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/mitsubishi-electric-fr-a840-22k-1/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/mitsubishi-electric-fr-a840-22k-1/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/nidec-e1540h-e1540h24b7az-00/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/nidec-e1540h-e1540h24b7az-00/",
+  "lang": "ru",
+  "type": "product"
+ }
+]

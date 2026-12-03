@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-01T14:27:20.478380581Z",
-  "release": "WP20261201003",
+  "generatedAt": "2026-12-03T03:02:59.231557341Z",
+  "release": "WP20261203001",
   "products": [
     {
       "cat": "controllers",
@@ -12474,6 +12474,7 @@
           }
         ]
       },
+      "release": "WP20261201003",
       "spec_ru": "Компактный преобразователь частоты Siemens SINAMICS G120C, вход 3-фазный 380–480 В, номинальная мощность 18,5 кВт, базовый ток 37 А при малой перегрузке и 31 А при высокой перегрузке, IP20",
       "overview": "Siemens 6SL3210-1KE23-8AF1 is a SINAMICS G120C compact variable frequency drive with an integrated Class A line filter and PROFINET/EtherNet/IP communication. It is a candidate for three-phase motor-drive requirements within its documented ratings. Selection must account for the motor current, overload duty, site supply and existing control configuration.",
       "sell_price": 1027.24,
@@ -12487,8 +12488,7 @@
       ],
       "meta_description": "Review Siemens 6SL3210-1KE23-8AF1 SINAMICS G120C specifications, overload duties and interface requirements. Send your motor data to Fouwell for quotation.",
       "meta_description_ru": "Преобразователь Siemens 6SL3210-1KE23-8AF1 SINAMICS G120C: параметры питания, режимы нагрузки и проверка совместимости. Запросите предложение Fouwell.",
-      "sell_price_currency": "USD",
-      "release": "WP20261201003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -12585,12 +12585,12 @@
           }
         ]
       },
+      "release": "WP20261201003",
       "spec_ru": "Сервомотор Siemens, заказной номер 1FK7062-2AK71-1QG0; номинальную мощность, скорость, крутящий момент, напряжение, энкодер, тормоз и механические размеры следует уточнить по табличке",
       "overview": "Siemens 1FK7062-2AK71-1QG0 is the requested servo motor model for this inquiry page. Its exact order-number configuration requires verification before selection or replacement. Send the motor nameplate, existing drive details and required quantity to support a review of electrical ratings, feedback, brake and mechanical interfaces.",
       "overview_ru": "Эта страница предназначена для запроса сервомотора Siemens с указанным номером 1FK7062-2AK71-1QG0. Полный заказной номер и исполнение необходимо проверить по шильдику и документации до подбора или замены. Для предметного рассмотрения пришлите фотографии маркировки, модель установленного привода, требуемое количество и сведения о механическом соединении с оборудованием.",
       "meta_description": "Review Siemens 1FK7062-2AK71-1QG0 servo motor identification and selection requirements. Send the nameplate and drive details for an inquiry.",
-      "meta_description_ru": "Запрос сервомотора Siemens 1FK7062-2AK71-1QG0: проверка полного номера, шильдика, привода и механических интерфейсов перед подбором.",
-      "release": "WP20261201003"
+      "meta_description_ru": "Запрос сервомотора Siemens 1FK7062-2AK71-1QG0: проверка полного номера, шильдика, привода и механических интерфейсов перед подбором."
     },
     {
       "cat": "servo",
@@ -12696,6 +12696,111 @@
       "meta_description": "Review Siemens 1FK7042-2AK71-1RH0 motor identity, encoder and brake configuration. Send the full nameplate and drive details for selection review.",
       "meta_description_ru": "Проверка Siemens 1FK7042-2AK71-1RH0: исполнение энкодера, тормоз и параметры выбора. Подготовьте фото шильдика и данные привода для запроса.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "FR-A840-22K-1, including the complete suffix.",
+          "q": "Which model does this page cover?"
+        },
+        {
+          "a": "Supply conditions, motor nameplate data, duty, control requirements and installation conditions.",
+          "q": "What should be checked before selecting a motor drive?"
+        },
+        {
+          "a": "Use the full model instead; a capacity designation alone does not identify every configuration requirement.",
+          "q": "Can I order using only the 22K designation?"
+        },
+        {
+          "a": "No. Submit the existing configuration for a documented comparison.",
+          "q": "Is replacement compatibility guaranteed?"
+        },
+        {
+          "a": "No. The offered unit and commercial terms require confirmation.",
+          "q": "Does the page guarantee stock or delivery?"
+        },
+        {
+          "a": "Use the inquiry entry on the [Fouwell website](https://www.fouwell.com/) and include the complete model, quantity and destination.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "mitsubishi-electric-fr-a840-22k-1",
+      "spec": "FREQROL-A800 variable frequency drive; verify motor current, duty category and installation requirements before selection.",
+      "brand": "Mitsubishi Electric",
+      "model": "FR-A840-22K-1",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9910.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9910.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9909.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9908.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9907.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9906.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9905.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/10033.mp4",
+          "title": "Mitsubishi Electric FR-A840-22K-1"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "FR-A840-22K-1; суффикс является частью полного обозначения.",
+            "q": "Какая модель рассматривается?"
+          },
+          {
+            "a": "Нет. Нужны также ток, напряжение, тип двигателя и характер нагрузки.",
+            "q": "Достаточно ли знать мощность двигателя?"
+          },
+          {
+            "a": "Нет. Используйте согласованный набор параметров выбранного режима по документации производителя.",
+            "q": "Можно ли объединять параметры разных режимов нагрузки?"
+          },
+          {
+            "a": "Нет. Необходимо сопоставить исполнение, подключение, настройки и условия монтажа.",
+            "q": "Гарантирована ли замена другого преобразователя?"
+          },
+          {
+            "a": "Эти условия уточняются в коммерческом предложении для конкретной поставки.",
+            "q": "Подтверждены ли наличие и гарантия?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полную модель, количество, место доставки и фотографии маркировки.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Преобразователь частоты FREQROL-A800; перед подбором необходимо проверить ток двигателя, режим нагрузки и условия установки.",
+      "overview": "The Mitsubishi Electric FR-A840-22K-1 is a variable frequency drive for motor-control selection and replacement assessment. This page helps buyers identify the exact model and prepare a technically complete inquiry. Confirm the motor data, load duty and existing configuration before treating it as suitable for a specific machine.",
+      "sell_price": 641.22,
+      "overview_ru": "Mitsubishi Electric FR-A840-22K-1 — преобразователь частоты для задач управления электродвигателем. При закупке запасной части важно сохранить полное обозначение и сопоставить исполнение с установленным оборудованием. Для проверки подбора подготовьте данные двигателя, характер нагрузки и сведения о подключении. Пригодность для конкретной машины определяется после технического сравнения, а не только по обозначению мощности.",
+      "price_source": "erp:quote",
+      "meta_description": "Review the Mitsubishi Electric FR-A840-22K-1 inverter. Compare duty ratings, motor requirements and installation details before requesting a quotation.",
+      "meta_description_ru": "Подбор Mitsubishi Electric FR-A840-22K-1: сверка двигателя, режима нагрузки и условий установки. Запросите предложение с полным обозначением модели.",
+      "sell_price_currency": "USD",
+      "release": "WP20261203001"
     },
     {
       "cat": "spares",

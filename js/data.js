@@ -6721,6 +6721,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "FR-A840-22K-1, including the complete suffix.",
+        "q": "Which model does this page cover?"
+      },
+      {
+        "a": "Supply conditions, motor nameplate data, duty, control requirements and installation conditions.",
+        "q": "What should be checked before selecting a motor drive?"
+      },
+      {
+        "a": "Use the full model instead; a capacity designation alone does not identify every configuration requirement.",
+        "q": "Can I order using only the 22K designation?"
+      },
+      {
+        "a": "No. Submit the existing configuration for a documented comparison.",
+        "q": "Is replacement compatibility guaranteed?"
+      },
+      {
+        "a": "No. The offered unit and commercial terms require confirmation.",
+        "q": "Does the page guarantee stock or delivery?"
+      },
+      {
+        "a": "Use the inquiry entry on the [Fouwell website](https://www.fouwell.com/) and include the complete model, quantity and destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "FREQROL-A800 variable frequency drive; verify motor current, duty category and installation requirements before selection.",
+    "brand": "Mitsubishi Electric",
+    "model": "FR-A840-22K-1",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/9910.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FR-A840-22K-1 is a variable frequency drive for motor-control selection and replacement assessment. This page helps buyers identify the exact model and prepare a technically complete inquiry. Confirm the motor data, load duty and existing configuration before treating it as suitable for a specific machine.",
+    "sell_price": 641.22,
+    "overview_ru": "Mitsubishi Electric FR-A840-22K-1 — преобразователь частоты для задач управления электродвигателем. При закупке запасной части важно сохранить полное обозначение и сопоставить исполнение с установленным оборудованием. Для проверки подбора подготовьте данные двигателя, характер нагрузки и сведения о подключении. Пригодность для конкретной машины определяется после технического сравнения, а не только по обозначению мощности.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the Mitsubishi Electric FR-A840-22K-1 inverter. Compare duty ratings, motor requirements and installation details before requesting a quotation.",
+    "meta_description_ru": "Подбор Mitsubishi Electric FR-A840-22K-1: сверка двигателя, режима нагрузки и условий установки. Запросите предложение с полным обозначением модели.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
