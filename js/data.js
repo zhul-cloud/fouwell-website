@@ -6721,6 +6721,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "spares",
+    "faq": [
+      {
+        "a": "The complete requested model is SOPR-3DE-30; preserve any additional nameplate suffix.",
+        "q": "What identifies this requested product?"
+      },
+      {
+        "a": "Verify supply, sensing range, output duties and operating conditions against the actual unit's documentation.",
+        "q": "Which ratings should I approve before ordering?"
+      },
+      {
+        "a": "No. Obtain the applicable manufacturer instructions and verify the offered configuration.",
+        "q": "Can I use a retailer's rating as installation approval?"
+      },
+      {
+        "a": "No. Compare the circuit, terminal diagram and mounting arrangement before approval.",
+        "q": "Is replacement compatibility guaranteed?"
+      },
+      {
+        "a": "Include label photos, the motor nameplate, wiring information, quantity and destination.",
+        "q": "What evidence should accompany an inquiry?"
+      },
+      {
+        "a": "Submit your requirements through the [Fouwell website](https://www.fouwell.com/) and request confirmation of configuration and commercial terms.",
+        "q": "How do I contact Fouwell for a quote?"
+      }
+    ],
+    "spec": "Others electronic overload protection relay, model SOPR-3DE-30, for motor overload and phase-loss protection; current range, supply, output ratings and wiring to be confirmed from the nameplate",
+    "brand": "Others",
+    "model": "SOPR-3DE-30",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9439.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "SOPR-3DE-30 is an electronic overload protection relay model for motor-protection evaluation. This page helps buyers prepare an identification and selection review, not approve a replacement from the model name alone. Submit the complete label, circuit details and quantity so the offered configuration and applicable documentation can be checked before ordering.",
+    "sell_price": 13,
+    "overview_ru": "SOPR-3DE-30 — модель электронного реле защиты от перегрузки для оценки применения в цепях электродвигателя. Перед заказом необходимо проверить исполнение конкретного изделия: полную маркировку, питание, схему подключения и установочные размеры. Пришлите фотографии шильдика, данные двигателя и требуемое количество. Совпадение названия модели само по себе не подтверждает взаимозаменяемость или пригодность для вашей установки.",
+    "price_source": "erp:manual",
+    "meta_description": "Review SOPR-3DE-30 identification and selection requirements. Send label photos, supply details and quantity to Fouwell for a configuration-specific inquiry.",
+    "meta_description_ru": "Подбор SOPR-3DE-30: проверка маркировки, схемы и исполнения. Отправьте фото шильдика, параметры цепи и количество для уточнения предложения.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {

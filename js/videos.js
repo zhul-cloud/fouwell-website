@@ -122,4 +122,5 @@ const PRODUCT_VIDEOS = {
   "1FK7062-2AK71-1QG0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-1fk7062-2ak71-1qg0/9705.mp4","title":"Siemens 1FK7062-2AK71-1QG0"}],
   "FR-A840-22K-1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-22k-1/10033.mp4","title":"Mitsubishi Electric FR-A840-22K-1"}],
   "TDR-240-24": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mean-well-tdr-240-24/10031.mp4","title":"MEAN WELL TDR-240-24"}],
+  "SOPR-3DE-30": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9717.mp4","title":"Others SOPR-3DE-30"}],
 };

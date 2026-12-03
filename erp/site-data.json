@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-03T06:15:19.709833261Z",
-  "release": "WP20261203002",
+  "generatedAt": "2026-12-03T08:55:58.138219162Z",
+  "release": "WP20261203003",
   "products": [
     {
       "cat": "controllers",
@@ -12698,6 +12698,111 @@
       "sell_price_currency": "USD"
     },
     {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "The complete requested model is SOPR-3DE-30; preserve any additional nameplate suffix.",
+          "q": "What identifies this requested product?"
+        },
+        {
+          "a": "Verify supply, sensing range, output duties and operating conditions against the actual unit's documentation.",
+          "q": "Which ratings should I approve before ordering?"
+        },
+        {
+          "a": "No. Obtain the applicable manufacturer instructions and verify the offered configuration.",
+          "q": "Can I use a retailer's rating as installation approval?"
+        },
+        {
+          "a": "No. Compare the circuit, terminal diagram and mounting arrangement before approval.",
+          "q": "Is replacement compatibility guaranteed?"
+        },
+        {
+          "a": "Include label photos, the motor nameplate, wiring information, quantity and destination.",
+          "q": "What evidence should accompany an inquiry?"
+        },
+        {
+          "a": "Submit your requirements through the [Fouwell website](https://www.fouwell.com/) and request confirmation of configuration and commercial terms.",
+          "q": "How do I contact Fouwell for a quote?"
+        }
+      ],
+      "slug": "others-sopr-3de-30",
+      "spec": "Others electronic overload protection relay, model SOPR-3DE-30, for motor overload and phase-loss protection; current range, supply, output ratings and wiring to be confirmed from the nameplate",
+      "brand": "Others",
+      "model": "SOPR-3DE-30",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9439.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9439.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9438.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9417.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9416.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9414.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9410.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9717.mp4",
+          "title": "Others SOPR-3DE-30"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Напишите SOPR-3DE-30 и добавьте все символы с шильдика, включая суффиксы.",
+            "q": "Как правильно указать модель?"
+          },
+          {
+            "a": "Не следует. Проверьте маркировку конкретного исполнения и соответствующую документацию.",
+            "q": "Можно ли определить питание по названию?"
+          },
+          {
+            "a": "Уточните питание, контролируемый ток, параметры выходных контактов и условия эксплуатации.",
+            "q": "Какие параметры важны для согласования?"
+          },
+          {
+            "a": "Прямая замена не подтверждена. Нужны сравнение схемы, исполнения и монтажных размеров.",
+            "q": "Подходит ли реле вместо похожей модели?"
+          },
+          {
+            "a": "Нет. Эти условия, а также состояние и комплект документов согласуются при подготовке предложения.",
+            "q": "Подтверждены ли наличие и сроки?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте маркировку, фотографии, количество и страну доставки.",
+            "q": "Как отправить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Электронное реле защиты от перегрузки Others, модель SOPR-3DE-30, для защиты двигателя от перегрузки и потери фазы; диапазон тока, питание, параметры выходных контактов и схема подключения требуют проверки по паспортной табличке",
+      "overview": "SOPR-3DE-30 is an electronic overload protection relay model for motor-protection evaluation. This page helps buyers prepare an identification and selection review, not approve a replacement from the model name alone. Submit the complete label, circuit details and quantity so the offered configuration and applicable documentation can be checked before ordering.",
+      "sell_price": 13,
+      "overview_ru": "SOPR-3DE-30 — модель электронного реле защиты от перегрузки для оценки применения в цепях электродвигателя. Перед заказом необходимо проверить исполнение конкретного изделия: полную маркировку, питание, схему подключения и установочные размеры. Пришлите фотографии шильдика, данные двигателя и требуемое количество. Совпадение названия модели само по себе не подтверждает взаимозаменяемость или пригодность для вашей установки.",
+      "price_source": "erp:manual",
+      "meta_description": "Review SOPR-3DE-30 identification and selection requirements. Send label photos, supply details and quantity to Fouwell for a configuration-specific inquiry.",
+      "meta_description_ru": "Подбор SOPR-3DE-30: проверка маркировки, схемы и исполнения. Отправьте фото шильдика, параметры цепи и количество для уточнения предложения.",
+      "sell_price_currency": "USD",
+      "release": "WP20261203003"
+    },
+    {
       "cat": "drives",
       "faq": [
         {
@@ -12897,6 +13002,7 @@
           }
         ]
       },
+      "release": "WP20261203002",
       "spec_ru": "TDR-240-24: трёхфазный вход 340–550 В AC; номинальный выход 24 В DC, 10 А, 240 Вт; требуется учитывать снижение допустимой нагрузки.",
       "overview": "The MEAN WELL TDR-240-24 is an industrial DIN rail power supply with three-phase AC input and a rated 24V DC output. It is a candidate for compatible control and automation equipment. Selection requires checking the actual supply system, load demand, mounting arrangement and manufacturer's derating curves.",
       "sell_price": 44.89,
@@ -12904,8 +13010,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review the MEAN WELL TDR-240-24: 24V DC, 10A, 240W and three-phase 340-550VAC input. Check mounting, load and derating before requesting a quote.",
       "meta_description_ru": "TDR-240-24: трёхфазный вход 340–550 В AC, выход 24 В DC, 10 А, 240 Вт. Проверьте нагрузку, монтаж и условия снижения мощности перед заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261203002"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",

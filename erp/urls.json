@@ -470,6 +470,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/others/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/others/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/posital/",
   "lang": "en",
   "type": "brand"
@@ -2206,6 +2216,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/siemens-simotics-s-1fk7-1fk7042-2ak71-1rh0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/others-sopr-3de-30/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/others-sopr-3de-30/",
   "lang": "ru",
   "type": "product"
  },
