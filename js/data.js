@@ -6550,6 +6550,48 @@ const PRODUCTS = [
     "status": "quote"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "The requested DV300-2015-T general purpose variable frequency drive designation.",
+        "q": "What does this page identify?"
+      },
+      {
+        "a": "No. Use the offered unit's nameplate and applicable manufacturer documentation to verify the ratings and their conditions.",
+        "q": "Does the model alone establish the electrical specification?"
+      },
+      {
+        "a": "Power alone is not a complete comparison. Check supply, output, motor, control and installation requirements.",
+        "q": "Can I choose a drive using motor power alone?"
+      },
+      {
+        "a": "Direct interchangeability has not been established. Require a documented comparison before accepting another suffix.",
+        "q": "Can DV300-2015-TS replace this model?"
+      },
+      {
+        "a": "Confirm the unit's manufacturer and nameplate, technical suitability, condition, availability, delivery terms, price and warranty terms.",
+        "q": "What must be confirmed before purchase?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit DV300-2015-T, quantity, destination and clear drive and motor nameplate photographs.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Others DV300-2015-T general-purpose inverter, 1.5 kW rated power, 7 A current, 220 VAC input and output, 50/60 Hz input; verify ratings and wiring against the nameplate before installation",
+    "brand": "Others",
+    "model": "DV300-2015-T",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9367.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "DV300-2015-T is the requested model designation for a general purpose variable frequency drive. This page supports exact-model sourcing and replacement enquiries. Before selecting a unit, compare its nameplate, supply requirements, motor data, control connections and mounting details with the intended installation. Compatibility and commercial terms require confirmation.",
+    "sell_price": 72,
+    "overview_ru": "DV300-2015-T — обозначение запрашиваемого преобразователя частоты общего назначения. Страница предназначена для поиска изделия по полному коду и подготовки запроса на замену. Для подбора необходимо сопоставить шильдик предлагаемого устройства, параметры питания и двигателя, управляющие подключения и монтажные размеры. Совместимость с конкретным оборудованием, состояние изделия и условия поставки подтверждаются до заказа.",
+    "price_source": "erp:reference",
+    "meta_description": "Request DV300-2015-T drive information. Compare the full model suffix, supply requirements, motor data and installation details before ordering.",
+    "meta_description_ru": "Запросите DV300-2015-T: проверка полного обозначения, питания, данных двигателя и монтажа перед подбором и заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "servo",
     "faq": [
       {
