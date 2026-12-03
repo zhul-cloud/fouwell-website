@@ -190,6 +190,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/baumer/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/baumer/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/beckhoff/",
   "lang": "en",
   "type": "brand"
@@ -2226,6 +2236,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/others-sopr-3de-30/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/baumer-o500-rr-pv1z-720/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/baumer-o500-rr-pv1z-720/",
   "lang": "ru",
   "type": "product"
  },

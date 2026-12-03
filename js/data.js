@@ -6763,6 +6763,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is the supplied designation for a Baumer O500 series photoelectric sensor request; the full suffix still needs nameplate confirmation.",
+        "q": "What is O500.RR-PV1Z.720?"
+      },
+      {
+        "a": "Not without evidence. Confirm the original label and corresponding manufacturer documentation first.",
+        "q": "Should I change .720 to .72O?"
+      },
+      {
+        "a": "No. Optical arrangement, electrical interface and installation requirements must match the verified configuration.",
+        "q": "Can I select it from the series name alone?"
+      },
+      {
+        "a": "Provide the original nameplate, wiring diagram, detection requirements and mounting information. No direct replacement is established here.",
+        "q": "What is needed for a replacement check?"
+      },
+      {
+        "a": "No. Request current commercial terms for the specific item and quantity.",
+        "q": "Are stock and delivery confirmed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the model, label photo, quantity and technical requirements.",
+        "q": "How do I request a quotation from Fouwell?"
+      }
+    ],
+    "spec": "Baumer O500 photoelectric sensor, model O500.RR-PV1Z.720, PNP output, 4 m sensing range, 10–30 VDC supply, IP67",
+    "brand": "Baumer",
+    "model": "O500.RR-PV1Z.720",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/baumer-o500-rr-pv1z-720/9431.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Baumer O500.RR-PV1Z.720 is the supplied designation for an O500 series photoelectric sensor inquiry. This page helps buyers prepare identification and selection checks before ordering. Confirm the full nameplate designation, sensing arrangement and electrical interface first; application suitability and the exact operating specifications require documentation matching the verified model.",
+    "sell_price": 80.15,
+    "overview_ru": "Под обозначением Baumer O500.RR-PV1Z.720 запрошен фотоэлектрический датчик серии O500. Перед подбором и заказом необходимо сверить полную маркировку на шильдике, особенно последний символ. Для проверки применимости нужны схема обнаружения, требования к электрическому подключению и документация производителя, соответствующая подтвержденному исполнению. Совместимость с установленным датчиком не предполагается только по названию серии.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the Baumer O500.RR-PV1Z.720 sensor request. Check the full suffix, sensing arrangement, electrical interface and application before ordering.",
+    "meta_description_ru": "Подбор Baumer O500.RR-PV1Z.720: проверка обозначения, схемы обнаружения и электрического подключения перед заказом. Отправьте фото шильдика для сверки.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {
