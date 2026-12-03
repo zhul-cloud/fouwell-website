@@ -6764,6 +6764,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It identifies the MEAN WELL TDR-240 series model with nominal 24V DC output.",
+        "q": "What does TDR-240-24 identify?"
+      },
+      {
+        "a": "That is not supported by the published input range for this model.",
+        "q": "Does it accept ordinary single-phase 220VAC?"
+      },
+      {
+        "a": "No. The maximum power and operating-condition limits still apply.",
+        "q": "Can 10A be assumed at every output adjustment setting?"
+      },
+      {
+        "a": "Compare input system, load, startup behavior, dimensions, mounting, terminals and environmental requirements.",
+        "q": "What should I compare for a replacement?"
+      },
+      {
+        "a": "No. Use the manufacturer's derating curves for the actual installation.",
+        "q": "Does the listed operating temperature guarantee full output?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide TDR-240-24, quantity, delivery destination and relevant operating requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "TDR-240-24 DIN rail power supply, three-phase 340–550VAC input, rated 24V DC, 10A, 240W; load derating applies.",
+    "brand": "MEAN WELL",
+    "model": "TDR-240-24",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mean-well-tdr-240-24/9379.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The MEAN WELL TDR-240-24 is an industrial DIN rail power supply with three-phase AC input and a rated 24V DC output. It is a candidate for compatible control and automation equipment. Selection requires checking the actual supply system, load demand, mounting arrangement and manufacturer's derating curves.",
+    "sell_price": 44.89,
+    "overview_ru": "MEAN WELL TDR-240-24 — промышленный блок питания для DIN-рейки с трёхфазным входом и номинальным выходом 24 В постоянного тока. При подборе для шкафа управления необходимо проверить сеть питания, рабочий и пусковой ток нагрузки, монтажное пространство и температурный режим. Совпадение выходного напряжения само по себе не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the MEAN WELL TDR-240-24: 24V DC, 10A, 240W and three-phase 340-550VAC input. Check mounting, load and derating before requesting a quote.",
+    "meta_description_ru": "TDR-240-24: трёхфазный вход 340–550 В AC, выход 24 В DC, 10 А, 240 Вт. Проверьте нагрузку, монтаж и условия снижения мощности перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
