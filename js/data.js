@@ -6847,6 +6847,54 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "hmi",
+    "faq": [
+      {
+        "a": "It identifies the Kinco MT4523TE HMI operator panel, not a generic touchscreen component.",
+        "q": "What does this product reference identify?"
+      },
+      {
+        "a": "No. Compare the cutout, housing clearance, connectors, electrical limits and application requirements.",
+        "q": "Can I select by screen size alone?"
+      },
+      {
+        "a": "Use the document matching the actual hardware revision and nameplate. Historical editions contain differences.",
+        "q": "Which electrical specification should I use?"
+      },
+      {
+        "a": "This depends on project availability, access rights, software version and target hardware. Validate the result with the controller.",
+        "q": "Can an existing application be reused?"
+      },
+      {
+        "a": "No. Even the catalog's same-cutout replacement reference requires an electrical and software review.",
+        "q": "Is another model automatically compatible?"
+      },
+      {
+        "a": "Start at [Fouwell](https://www.fouwell.com/) and submit the full model, quantity, label photographs, controller details and required program scope.",
+        "q": "How do I request a quote?"
+      }
+    ],
+    "spec": "Kinco MT4000 Series 10.4-inch HMI, 800×600 resolution, 65,536 colors, 4-wire resistive touch, 10/100 Base-T Ethernet, 24 VDC rated supply, IP65 front panel",
+    "brand": "Kinco",
+    "model": "MT4523TE",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-mt4523te/9423.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Kinco MT4523TE is an MT4000-series HMI touch panel for operator interaction with industrial control systems. This page supports identification, installation review and repair procurement. Match the existing unit, controller and application project before ordering; a model match does not confirm software compatibility or inclusion of a working machine program.",
+    "sell_price": 264.5,
+    "overview_ru": "Kinco MT4523TE — сенсорная панель оператора серии MT4000 для взаимодействия с промышленной системой управления. При закупке для ремонта важно проверить не только обозначение, но и исполнение панели, подключение контроллера и доступность проекта HMI. Наличие готовой программы не подтверждено. Совместимость с конкретным оборудованием и объём программных работ необходимо согласовать до заказа.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "MT4523TE",
+        "note": "S03 官方历史目录列 GH104E 为替代型号，并注明相同开孔；仅据此评估安装条件，不认定接线、通信驱动、固件、工程文件及功能直接兼容，也不证明 GH104E 当前仍在生产。"
+      }
+    ],
+    "meta_description": "Review Kinco MT4523TE documentation, installation checks and program requirements. Send your label and project details for a configuration review.",
+    "meta_description_ru": "Подбор Kinco MT4523TE: документация, проверка монтажа и проекта HMI. Перед заказом уточните исполнение, программу и условия поставки.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {
