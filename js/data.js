@@ -6808,6 +6808,48 @@ const PRODUCTS = [
     "cat": "drives",
     "faq": [
       {
+        "a": "R912005091 identifies the listed order variant.",
+        "q": "What is the material number?"
+      },
+      {
+        "a": "Similar series designations do not establish identical configuration.",
+        "q": "Why is the full suffix important?"
+      },
+      {
+        "a": "No. Check motor current, supply, duty and installation conditions as well.",
+        "q": "Can I select it by motor power alone?"
+      },
+      {
+        "a": "Provide the existing nameplate, wiring and options for a documented comparison.",
+        "q": "Can it replace my existing drive?"
+      },
+      {
+        "a": "No. Request a quotation for the specified quantity and supply conditions.",
+        "q": "Is the listed public-market price a Fouwell offer?"
+      },
+      {
+        "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include the full model, motor data and destination.",
+        "q": "How do I inquire?"
+      }
+    ],
+    "spec": "Bosch Rexroth EFC 3610 general-purpose inverter, 5.5 kW rated output, 3-phase 380–480 V AC input at 50–60 Hz, 12.7 A continuous output, 0–400 Hz output frequency",
+    "brand": "Bosch Rexroth",
+    "model": "EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9429.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN is an EFC 3610 frequency converter, identified by material number R912005091. It is a candidate for motor-drive selection and replacement review. Before ordering, compare the complete code with your installation and submit motor data, load duty and required options for an application-specific check.",
+    "sell_price": 323.82,
+    "overview_ru": "Нужен преобразователь для замены или нового проекта? Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN относится к серии EFC 3610 и имеет номер материала R912005091. Перед заказом проверьте полный код исполнения, параметры двигателя, режим нагрузки и установленные опции. Совпадение мощности само по себе не подтверждает совместимость с вашим оборудованием или пригодность для конкретной задачи.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN: 5.5 kW, three-phase 380-480 V. Send your motor and duty details for a quotation.",
+    "meta_description_ru": "Подбор EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN: питание 3 × 380–480 В, 50/60 Гц. Сверьте полный код, ток двигателя и режим нагрузки перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "drives",
+    "faq": [
+      {
         "a": "FR-A840-22K-1, including the complete suffix.",
         "q": "Which model does this page cover?"
       },

@@ -124,4 +124,5 @@ const PRODUCT_VIDEOS = {
   "TDR-240-24": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mean-well-tdr-240-24/10031.mp4","title":"MEAN WELL TDR-240-24"}],
   "SOPR-3DE-30": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-sopr-3de-30/9717.mp4","title":"Others SOPR-3DE-30"}],
   "O500.RR-PV1Z.720": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/baumer-o500-rr-pv1z-720/9719.mp4","title":"Baumer O500.RR-PV1Z.720"}],
+  "EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9707.mp4","title":"Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN"}],
 };

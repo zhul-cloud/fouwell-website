@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-03T09:26:30.829483356Z",
-  "release": "WP20261203004",
+  "generatedAt": "2026-12-03T09:28:25.542299638Z",
+  "release": "WP20261203005",
   "products": [
     {
       "cat": "controllers",
@@ -12897,6 +12897,7 @@
           }
         ]
       },
+      "release": "WP20261203004",
       "spec_ru": "Фотоэлектрический датчик Baumer O500, модель O500.RR-PV1Z.720, выход PNP, дальность обнаружения 4 м, питание 10–30 В постоянного тока, IP67",
       "overview": "Baumer O500.RR-PV1Z.720 is the supplied designation for an O500 series photoelectric sensor inquiry. This page helps buyers prepare identification and selection checks before ordering. Confirm the full nameplate designation, sensing arrangement and electrical interface first; application suitability and the exact operating specifications require documentation matching the verified model.",
       "sell_price": 80.15,
@@ -12904,8 +12905,112 @@
       "price_source": "erp:quote",
       "meta_description": "Review the Baumer O500.RR-PV1Z.720 sensor request. Check the full suffix, sensing arrangement, electrical interface and application before ordering.",
       "meta_description_ru": "Подбор Baumer O500.RR-PV1Z.720: проверка обозначения, схемы обнаружения и электрического подключения перед заказом. Отправьте фото шильдика для сверки.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "R912005091 identifies the listed order variant.",
+          "q": "What is the material number?"
+        },
+        {
+          "a": "Similar series designations do not establish identical configuration.",
+          "q": "Why is the full suffix important?"
+        },
+        {
+          "a": "No. Check motor current, supply, duty and installation conditions as well.",
+          "q": "Can I select it by motor power alone?"
+        },
+        {
+          "a": "Provide the existing nameplate, wiring and options for a documented comparison.",
+          "q": "Can it replace my existing drive?"
+        },
+        {
+          "a": "No. Request a quotation for the specified quantity and supply conditions.",
+          "q": "Is the listed public-market price a Fouwell offer?"
+        },
+        {
+          "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include the full model, motor data and destination.",
+          "q": "How do I inquire?"
+        }
+      ],
+      "slug": "bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn",
+      "spec": "Bosch Rexroth EFC 3610 general-purpose inverter, 5.5 kW rated output, 3-phase 380–480 V AC input at 50–60 Hz, 12.7 A continuous output, 0–400 Hz output frequency",
+      "brand": "Bosch Rexroth",
+      "model": "EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9429.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9429.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9428.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9427.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9426.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9425.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9424.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9707.mp4",
+          "title": "Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Укажите R912005091 и полный код модели.",
+            "q": "Какой номер материала нужен для запроса?"
+          },
+          {
+            "a": "Указанная мощность относится к режиму HD; условия нагрузки необходимо проверить отдельно.",
+            "q": "К какому режиму относится мощность?"
+          },
+          {
+            "a": "Трёхфазное питание в указанном диапазоне; перед подключением сверяют фактическую сеть и инструкцию.",
+            "q": "Какое питание предусмотрено?"
+          },
+          {
+            "a": "Только после сравнения исполнения, параметров, соединений и опций.",
+            "q": "Можно ли заменить другой привод той же серии?"
+          },
+          {
+            "a": "Нет. Эти условия, состояние и комплектность уточняются в коммерческом предложении.",
+            "q": "Подтверждены ли наличие и срок поставки?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и приложите код модели, данные двигателя, количество и адрес доставки.",
+            "q": "Как отправить запрос?"
+          }
+        ]
+      },
+      "spec_ru": "Универсальный преобразователь частоты Bosch Rexroth EFC 3610, номинальная выходная мощность 5,5 кВт, трёхфазный вход 380–480 В перем. тока, 50–60 Гц, длительный выходной ток 12,7 А, выходная частота 0–400 Гц",
+      "overview": "The Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN is an EFC 3610 frequency converter, identified by material number R912005091. It is a candidate for motor-drive selection and replacement review. Before ordering, compare the complete code with your installation and submit motor data, load duty and required options for an application-specific check.",
+      "sell_price": 323.82,
+      "overview_ru": "Нужен преобразователь для замены или нового проекта? Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN относится к серии EFC 3610 и имеет номер материала R912005091. Перед заказом проверьте полный код исполнения, параметры двигателя, режим нагрузки и установленные опции. Совпадение мощности само по себе не подтверждает совместимость с вашим оборудованием или пригодность для конкретной задачи.",
+      "price_source": "erp:quote",
+      "meta_description": "Review the Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN: 5.5 kW, three-phase 380-480 V. Send your motor and duty details for a quotation.",
+      "meta_description_ru": "Подбор EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN: питание 3 × 380–480 В, 50/60 Гц. Сверьте полный код, ток двигателя и режим нагрузки перед заказом.",
       "sell_price_currency": "USD",
-      "release": "WP20261203004"
+      "release": "WP20261203005"
     },
     {
       "cat": "drives",
