@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-04T06:24:48.620430917Z",
-  "release": "WP20261204002",
+  "generatedAt": "2026-12-04T06:54:07.608618090Z",
+  "release": "WP20261204003",
   "products": [
     {
       "cat": "controllers",
@@ -13436,7 +13436,7 @@
       "meta_description": "Identify Siemens 6SL3120-1TE13-0AD0, review duty-current distinctions and prepare the configuration details needed for a motor-module quotation.",
       "meta_description_ru": "Проверка Siemens 6SL3120-1TE13-0AD0 перед закупкой: полный артикул, режим нагрузки и данные установленной системы для согласования комплектации.",
       "sell_price_currency": "USD",
-      "release": "WP20261204002"
+      "release": "WP20261204003"
     },
     {
       "cat": "spares",
