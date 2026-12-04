@@ -7047,6 +7047,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "servo",
+    "faq": [
+      {
+        "a": "It identifies the intended motor variant; it does not by itself prove the offered unit's condition or compatibility.",
+        "q": "What does the complete code help establish?"
+      },
+      {
+        "a": "Yes. The gearhead and motor must be identified separately when assessing an assembly.",
+        "q": "Should I send the gearhead code too?"
+      },
+      {
+        "a": "No. Obtain measured package dimensions and shipping weight.",
+        "q": "Can I use the frame dimension as a shipping dimension?"
+      },
+      {
+        "a": "No. The manufacturer marks this model as discontinued.",
+        "q": "Is current production confirmed?"
+      },
+      {
+        "a": "Ask for actual unit identification, configuration, condition and any application-specific documents you require.",
+        "q": "What evidence should I request before ordering?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the full model, quantity, destination and motor/gearhead photos.",
+        "q": "How do I start an inquiry?"
+      }
+    ],
+    "spec": "Panasonic M9MZ90G4YGA, Shin-G three-phase pinion shaft motor, 90 W, 90 mm square, leadwire, IP20; 200 V at 50/60 Hz or 220/230 V at 60 Hz.",
+    "brand": "Panasonic",
+    "model": "M9MZ90G4YGA",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9361.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Panasonic M9MZ90G4YGA is a three-phase AC motor for assessment against an existing machine configuration. This page helps maintenance buyers organize the electrical, mounting and gearhead information needed for an inquiry. Do not approve a replacement from the model name alone; compare the actual unit and its applicable documentation.",
+    "sell_price": 120.23,
+    "overview_ru": "Panasonic M9MZ90G4YGA — трёхфазный электродвигатель, который следует подбирать с учётом существующего привода машины. Для оценки замены нужны не только обозначение и мощность, но и данные питания, монтажный чертёж и код редуктора. Эта страница помогает подготовить технический запрос; окончательную совместимость необходимо проверить по документации и фактически предлагаемому изделию до оформления заказа.",
+    "price_source": "erp:quote",
+    "meta_description": "Check the exact motor code, supply conditions and gearhead interface before requesting a replacement quote.",
+    "meta_description_ru": "Перед заказом сверьте полный код двигателя, параметры питания и сопряжение с редуктором. Подготовьте фото шильдиков и монтажный чертёж.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {

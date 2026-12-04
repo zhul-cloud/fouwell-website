@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-04T07:16:24.417852112Z",
-  "release": "WP20261204004",
+  "generatedAt": "2026-12-04T07:26:30.881949448Z",
+  "release": "WP20261204005",
   "products": [
     {
       "cat": "controllers",
@@ -182,6 +182,7 @@
           }
         ]
       },
+      "release": "WP20261204004",
       "spec_ru": "S7-1200 CPU 1212C DC/DC/DC: питание 20,4–28,8 В DC; 8 DI и 6 DO на 24 В DC; 2 AI 0–10 В DC.",
       "linkedin": "6ES7212-1AE40-0XB0.png",
       "overview": "The Siemens 6ES7212-1AE40-0XB0 is a SIMATIC S7-1200 CPU 1212C compact PLC in the DC/DC/DC configuration. It is a candidate for control tasks whose supply and I/O requirements match its documented specifications. For replacement work, verify the installed CPU, firmware and engineering project before ordering.",
@@ -223,8 +224,7 @@
       ],
       "meta_description": "Siemens 6ES7212-1AE40-0XB0 CPU 1212C: DC/DC/DC, 8 DI, 6 DO and 2 AI. Review supply voltage, I/O signals and replacement requirements before requesting a quote.",
       "meta_description_ru": "Siemens 6ES7212-1AE40-0XB0: CPU 1212C DC/DC/DC. Питание 20,4–28,8 В DC, 8 DI, 6 DO, 2 AI 0–10 В. Проверьте прошивку и проект перед заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261204004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -13400,6 +13400,111 @@
       "meta_description": "Review the MEAN WELL TDR-240-24: 24V DC, 10A, 240W and three-phase 340-550VAC input. Check mounting, load and derating before requesting a quote.",
       "meta_description_ru": "TDR-240-24: трёхфазный вход 340–550 В AC, выход 24 В DC, 10 А, 240 Вт. Проверьте нагрузку, монтаж и условия снижения мощности перед заказом.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "servo",
+      "faq": [
+        {
+          "a": "It identifies the intended motor variant; it does not by itself prove the offered unit's condition or compatibility.",
+          "q": "What does the complete code help establish?"
+        },
+        {
+          "a": "Yes. The gearhead and motor must be identified separately when assessing an assembly.",
+          "q": "Should I send the gearhead code too?"
+        },
+        {
+          "a": "No. Obtain measured package dimensions and shipping weight.",
+          "q": "Can I use the frame dimension as a shipping dimension?"
+        },
+        {
+          "a": "No. The manufacturer marks this model as discontinued.",
+          "q": "Is current production confirmed?"
+        },
+        {
+          "a": "Ask for actual unit identification, configuration, condition and any application-specific documents you require.",
+          "q": "What evidence should I request before ordering?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the full model, quantity, destination and motor/gearhead photos.",
+          "q": "How do I start an inquiry?"
+        }
+      ],
+      "slug": "panasonic-m9mz90g4yga",
+      "spec": "Panasonic M9MZ90G4YGA, Shin-G three-phase pinion shaft motor, 90 W, 90 mm square, leadwire, IP20; 200 V at 50/60 Hz or 220/230 V at 60 Hz.",
+      "brand": "Panasonic",
+      "model": "M9MZ90G4YGA",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9361.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9361.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9360.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9359.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9358.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9357.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9356.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9968.mp4",
+          "title": "Panasonic M9MZ90G4YGA"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Изготовитель относит модель к трёхфазным двигателям с валом-шестернёй, а не к серии AC Servo.",
+            "q": "Это серводвигатель?"
+          },
+          {
+            "a": "Нет. Дополнительно сверяют питание, крепления и механическое сопряжение.",
+            "q": "Можно ли подобрать замену только по мощности?"
+          },
+          {
+            "a": "Это необходимо отдельно согласовать в предложении; передаточное отношение здесь не заявлено.",
+            "q": "Редуктор входит в поставку?"
+          },
+          {
+            "a": "Нет. Нужны фактические размеры упаковки и масса брутто.",
+            "q": "Размер фланца подходит для расчёта перевозки?"
+          },
+          {
+            "a": "Нет. Официальная страница отмечает прекращение производства модели.",
+            "q": "Подтверждено ли текущее производство?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и укажите полный код, количество, адрес доставки и данные установленного привода.",
+            "q": "Как направить запрос?"
+          }
+        ]
+      },
+      "spec_ru": "Panasonic M9MZ90G4YGA: трёхфазный двигатель Shin-G с валом-шестернёй, 90 Вт, квадратный фланец 90 мм, проводные выводы, IP20; 200 В при 50/60 Гц или 220/230 В при 60 Гц.",
+      "overview": "Panasonic M9MZ90G4YGA is a three-phase AC motor for assessment against an existing machine configuration. This page helps maintenance buyers organize the electrical, mounting and gearhead information needed for an inquiry. Do not approve a replacement from the model name alone; compare the actual unit and its applicable documentation.",
+      "sell_price": 120.23,
+      "overview_ru": "Panasonic M9MZ90G4YGA — трёхфазный электродвигатель, который следует подбирать с учётом существующего привода машины. Для оценки замены нужны не только обозначение и мощность, но и данные питания, монтажный чертёж и код редуктора. Эта страница помогает подготовить технический запрос; окончательную совместимость необходимо проверить по документации и фактически предлагаемому изделию до оформления заказа.",
+      "price_source": "erp:quote",
+      "meta_description": "Check the exact motor code, supply conditions and gearhead interface before requesting a replacement quote.",
+      "meta_description_ru": "Перед заказом сверьте полный код двигателя, параметры питания и сопряжение с редуктором. Подготовьте фото шильдиков и монтажный чертёж.",
+      "sell_price_currency": "USD",
+      "release": "WP20261204005"
     },
     {
       "cat": "drives",
