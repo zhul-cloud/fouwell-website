@@ -640,6 +640,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/toho-electronics/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/toho-electronics/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/vega/",
   "lang": "en",
   "type": "brand"
@@ -2336,6 +2346,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/ls-electric-gmc-32/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/toho-electronics-ttm-214-pr-m-l/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/toho-electronics-ttm-214-pr-m-l/",
   "lang": "ru",
   "type": "product"
  },

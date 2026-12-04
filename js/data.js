@@ -7172,6 +7172,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is a Toho digital PID temperature controller configuration within the TTM-210 family.",
+        "q": "What is TTM-214-PR-M-L?"
+      },
+      {
+        "a": "No. These are separate circuits; confirm the supply option and physical nameplate before wiring.",
+        "q": "Is the SSR drive voltage the supply voltage?"
+      },
+      {
+        "a": "Provide the installed sensor type, wiring and operating range so input suitability can be checked.",
+        "q": "Which sensor should I specify?"
+      },
+      {
+        "a": "No. Supply, outputs, terminals, communication and settings also require comparison.",
+        "q": "Is a matching panel face enough for replacement?"
+      },
+      {
+        "a": "None is promised here; request current price, condition, availability, delivery and warranty terms.",
+        "q": "What commercial information is confirmed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete model, quantity, nameplate and application details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "TTM-210-family PID temperature controller; 48 x 48 mm panel, SSR drive and relay outputs, RS-485, and suffix L for 24 VAC/DC supply.",
+    "brand": "Toho Electronics",
+    "model": "TTM-214-PR-M-L",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9391.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Toho Electronics TTM-214-PR-M-L is a digital PID temperature controller for panel temperature-control applications. Use the complete model code to review supply, output and communication options. For replacement projects, compare the existing nameplate, sensor, wiring and panel requirements before deciding whether this configuration is suitable.",
+    "sell_price": 339.53,
+    "overview_ru": "Toho Electronics TTM-214-PR-M-L — цифровой ПИД-регулятор для оценки применимости в контуре регулирования температуры с панельным монтажом. При подборе важно сохранить полный код исполнения и сопоставить питание, датчик, выходные цепи и интерфейс связи. Для замены установленного прибора нужны фото шильдика, схема подключения и требования процесса; одинаковая лицевая панель не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Compare the TTM-214-PR-M-L model code, supply option, outputs and panel requirements. Send your label and wiring details for a configuration review.",
+    "meta_description_ru": "Подбор Toho TTM-214-PR-M-L: проверьте питание, выходы, интерфейс и монтаж. Отправьте фото шильдика и схему подключения для проверки конфигурации.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {

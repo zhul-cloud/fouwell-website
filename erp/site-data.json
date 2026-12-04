@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-04T07:29:39.365458254Z",
-  "release": "WP20261204007",
+  "generatedAt": "2026-12-04T07:44:28.525440200Z",
+  "release": "WP20261204008",
   "products": [
     {
       "cat": "controllers",
@@ -13695,6 +13695,7 @@
           }
         ]
       },
+      "release": "WP20261204007",
       "spec_ru": "LS Electric GMC-32 — контактор META MEC с катушкой переменного тока; в каталоге представлено трёхполюсное исполнение. Параметры катушки и вспомогательных контактов уточняются.",
       "overview": "The LS Electric GMC-32 is a META MEC AC magnetic contactor for electrical switching and motor-control selection. It is not a PLC. For maintenance or replacement procurement, match the actual coil voltage, frequency, poles, auxiliary contacts and mounting arrangement before ordering; the basic model name does not define every configuration.",
       "sell_price": 11.22,
@@ -13708,8 +13709,112 @@
       ],
       "meta_description": "Identify the LS Electric GMC-32 contactor and check coil voltage, frequency, contact layout and mounting before ordering. Send your nameplate for review.",
       "meta_description_ru": "Подбор контактора LS Electric GMC-32: проверьте напряжение и частоту катушки, контакты и монтаж. Отправьте фото шильдика для согласования исполнения.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is a Toho digital PID temperature controller configuration within the TTM-210 family.",
+          "q": "What is TTM-214-PR-M-L?"
+        },
+        {
+          "a": "No. These are separate circuits; confirm the supply option and physical nameplate before wiring.",
+          "q": "Is the SSR drive voltage the supply voltage?"
+        },
+        {
+          "a": "Provide the installed sensor type, wiring and operating range so input suitability can be checked.",
+          "q": "Which sensor should I specify?"
+        },
+        {
+          "a": "No. Supply, outputs, terminals, communication and settings also require comparison.",
+          "q": "Is a matching panel face enough for replacement?"
+        },
+        {
+          "a": "None is promised here; request current price, condition, availability, delivery and warranty terms.",
+          "q": "What commercial information is confirmed?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete model, quantity, nameplate and application details.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "toho-electronics-ttm-214-pr-m-l",
+      "spec": "TTM-210-family PID temperature controller; 48 x 48 mm panel, SSR drive and relay outputs, RS-485, and suffix L for 24 VAC/DC supply.",
+      "brand": "Toho Electronics",
+      "model": "TTM-214-PR-M-L",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9391.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9391.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9390.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9389.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9388.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9387.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9386.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9960.mp4",
+          "title": "Toho Electronics TTM-214-PR-M-L"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это полное обозначение исполнения цифрового ПИД-регулятора Toho семейства TTM-210.",
+            "q": "Что обозначает TTM-214-PR-M-L?"
+          },
+          {
+            "a": "Такое применение не подтверждено. Суффикс L в официальной таблице соответствует24 В AC/DC; перед подключением проверьте шильдик.",
+            "q": "Можно ли использовать питание12 В DC?"
+          },
+          {
+            "a": "Выход1 предназначен для управления SSR, выход2 — релейный контакт; назначение и нагрузку нужно проверить отдельно.",
+            "q": "Что означает PR?"
+          },
+          {
+            "a": "Нет. Требуется согласовать протокол, адрес, параметры порта и подключение.",
+            "q": "Гарантирует ли RS-485 совместимость с системой?"
+          },
+          {
+            "a": "Нет. Нужна проверка полного кода, датчика, питания, выходов, клемм и настроек.",
+            "q": "Можно ли заменить любой TTM-214?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и отправьте модель, количество, фото шильдика и требования к применению.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "ПИД-регулятор серии TTM-210: панель 48×48 мм, выход управления SSR и релейный выход, RS-485; суффикс L обозначает питание 24 В AC/DC.",
+      "overview": "The Toho Electronics TTM-214-PR-M-L is a digital PID temperature controller for panel temperature-control applications. Use the complete model code to review supply, output and communication options. For replacement projects, compare the existing nameplate, sensor, wiring and panel requirements before deciding whether this configuration is suitable.",
+      "sell_price": 339.53,
+      "overview_ru": "Toho Electronics TTM-214-PR-M-L — цифровой ПИД-регулятор для оценки применимости в контуре регулирования температуры с панельным монтажом. При подборе важно сохранить полный код исполнения и сопоставить питание, датчик, выходные цепи и интерфейс связи. Для замены установленного прибора нужны фото шильдика, схема подключения и требования процесса; одинаковая лицевая панель не подтверждает взаимозаменяемость.",
+      "price_source": "erp:quote",
+      "meta_description": "Compare the TTM-214-PR-M-L model code, supply option, outputs and panel requirements. Send your label and wiring details for a configuration review.",
+      "meta_description_ru": "Подбор Toho TTM-214-PR-M-L: проверьте питание, выходы, интерфейс и монтаж. Отправьте фото шильдика и схему подключения для проверки конфигурации.",
       "sell_price_currency": "USD",
-      "release": "WP20261204007"
+      "release": "WP20261204008"
     },
     {
       "cat": "drives",
