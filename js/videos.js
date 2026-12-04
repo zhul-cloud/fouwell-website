@@ -130,4 +130,5 @@ const PRODUCT_VIDEOS = {
   "FR-F840-11K-1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/10198.mp4","title":"Mitsubishi Electric FR-F840-11K-1"}],
   "6SL3120-1TE13-0AD0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9972.mp4","title":"Siemens 6SL3120-1TE13-0AD0"}],
   "M9MZ90G4YGA": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9968.mp4","title":"Panasonic M9MZ90G4YGA"}],
+  "LX5S-1412MR-A": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9964.mp4","title":"WECON LX5S-1412MR-A"}],
 };

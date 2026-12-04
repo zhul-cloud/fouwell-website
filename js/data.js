@@ -7089,6 +7089,45 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "WECON LX5S-1412MR-A identifies the A-suffix relay-output PLC addressed on this page.",
+        "q": "What does the full model identify?"
+      },
+      {
+        "a": "No. Do not confuse A with AN when reviewing communication requirements.",
+        "q": "Is this the Ethernet version?"
+      },
+      {
+        "a": "Do not select it on that basis; the MR model has no high-speed pulse outputs.",
+        "q": "Is the relay version suitable for transistor pulse-output tasks?"
+      },
+      {
+        "a": "That requires an electrical, software and mechanical comparison. No direct replacement is confirmed here.",
+        "q": "Can another PLC be replaced without changes?"
+      },
+      {
+        "a": "No. Confirm availability, condition, accessories, delivery and warranty with the quotation.",
+        "q": "Are supply and warranty terms already fixed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the full model, quantity, destination and supporting selection documents.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "LX5S PLC with 14 inputs, 12 relay outputs and AC 220V rated supply; no built-in Ethernet or high-speed pulse outputs.",
+    "brand": "WECON",
+    "model": "LX5S-1412MR-A",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9373.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "WECON LX5S-1412MR-A is a programmable logic controller for buyers evaluating a relay-output control configuration. Use the complete model number to check the proposed controller against your equipment documentation. Selection depends on power, wiring, loads, program and communication requirements; it is not established by a similar model name alone.",
+    "overview_ru": "WECON LX5S-1412MR-A — программируемый логический контроллер для оценки задач управления с релейными выходами. При закупке важно сохранить полное обозначение, включая суффикс A. Для подбора или замены сравните питание, электрическую схему, нагрузки, программу и требования к связи. Совпадение количества каналов само по себе не подтверждает совместимость с установленным оборудованием.",
+    "meta_description": "Check WECON LX5S-1412MR-A specifications: relay outputs, AC 220V supply and no built-in Ethernet. Send your wiring and application requirements for selection review.",
+    "meta_description_ru": "ПЛК WECON LX5S-1412MR-A: 14 входов, 12 релейных выходов, питание 220 В AC. Проверьте исполнение, нагрузку и связь перед заказом."
+  },
+  {
     "cat": "drives",
     "faq": [
       {

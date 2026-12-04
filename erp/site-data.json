@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-04T07:26:30.881949448Z",
-  "release": "WP20261204005",
+  "generatedAt": "2026-12-04T07:28:05.351585905Z",
+  "release": "WP20261204006",
   "products": [
     {
       "cat": "controllers",
@@ -13496,6 +13496,7 @@
           }
         ]
       },
+      "release": "WP20261204005",
       "spec_ru": "Panasonic M9MZ90G4YGA: трёхфазный двигатель Shin-G с валом-шестернёй, 90 Вт, квадратный фланец 90 мм, проводные выводы, IP20; 200 В при 50/60 Гц или 220/230 В при 60 Гц.",
       "overview": "Panasonic M9MZ90G4YGA is a three-phase AC motor for assessment against an existing machine configuration. This page helps maintenance buyers organize the electrical, mounting and gearhead information needed for an inquiry. Do not approve a replacement from the model name alone; compare the actual unit and its applicable documentation.",
       "sell_price": 120.23,
@@ -13503,8 +13504,109 @@
       "price_source": "erp:quote",
       "meta_description": "Check the exact motor code, supply conditions and gearhead interface before requesting a replacement quote.",
       "meta_description_ru": "Перед заказом сверьте полный код двигателя, параметры питания и сопряжение с редуктором. Подготовьте фото шильдиков и монтажный чертёж.",
-      "sell_price_currency": "USD",
-      "release": "WP20261204005"
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "WECON LX5S-1412MR-A identifies the A-suffix relay-output PLC addressed on this page.",
+          "q": "What does the full model identify?"
+        },
+        {
+          "a": "No. Do not confuse A with AN when reviewing communication requirements.",
+          "q": "Is this the Ethernet version?"
+        },
+        {
+          "a": "Do not select it on that basis; the MR model has no high-speed pulse outputs.",
+          "q": "Is the relay version suitable for transistor pulse-output tasks?"
+        },
+        {
+          "a": "That requires an electrical, software and mechanical comparison. No direct replacement is confirmed here.",
+          "q": "Can another PLC be replaced without changes?"
+        },
+        {
+          "a": "No. Confirm availability, condition, accessories, delivery and warranty with the quotation.",
+          "q": "Are supply and warranty terms already fixed?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and send the full model, quantity, destination and supporting selection documents.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "wecon-lx5s-1412mr-a",
+      "spec": "LX5S PLC with 14 inputs, 12 relay outputs and AC 220V rated supply; no built-in Ethernet or high-speed pulse outputs.",
+      "brand": "WECON",
+      "model": "LX5S-1412MR-A",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9373.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9373.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9372.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9371.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9370.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9369.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9368.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9964.mp4",
+          "title": "WECON LX5S-1412MR-A"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "WECON LX5S-1412MR-A, релейное исполнение с суффиксом A.",
+            "q": "Какую модель описывает эта страница?"
+          },
+          {
+            "a": "Нет. Для требований Ethernet нельзя автоматически использовать описание исполнения AN.",
+            "q": "Есть ли встроенный Ethernet?"
+          },
+          {
+            "a": "У исполнения MR отсутствуют высокоскоростные импульсные выходы; параметры транзисторных моделей неприменимы.",
+            "q": "Подходит ли модель для высокоскоростного импульсного управления через выходы?"
+          },
+          {
+            "a": "Нет. Нужна проверка программы, схемы, питания, нагрузки и интерфейсов.",
+            "q": "Можно ли гарантировать прямую замену другого ПЛК?"
+          },
+          {
+            "a": "Аппаратную версию, состояние, принадлежности, наличие, сроки, стоимость и гарантийные условия.",
+            "q": "Что согласовать при закупке?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полное обозначение, количество и документы для технической проверки.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "ПЛК LX5S: 14 входов, 12 релейных выходов, номинальное питание 220 В AC; без встроенного Ethernet и высокоскоростных импульсных выходов.",
+      "overview": "WECON LX5S-1412MR-A is a programmable logic controller for buyers evaluating a relay-output control configuration. Use the complete model number to check the proposed controller against your equipment documentation. Selection depends on power, wiring, loads, program and communication requirements; it is not established by a similar model name alone.",
+      "overview_ru": "WECON LX5S-1412MR-A — программируемый логический контроллер для оценки задач управления с релейными выходами. При закупке важно сохранить полное обозначение, включая суффикс A. Для подбора или замены сравните питание, электрическую схему, нагрузки, программу и требования к связи. Совпадение количества каналов само по себе не подтверждает совместимость с установленным оборудованием.",
+      "meta_description": "Check WECON LX5S-1412MR-A specifications: relay outputs, AC 220V supply and no built-in Ethernet. Send your wiring and application requirements for selection review.",
+      "meta_description_ru": "ПЛК WECON LX5S-1412MR-A: 14 входов, 12 релейных выходов, питание 220 В AC. Проверьте исполнение, нагрузку и связь перед заказом.",
+      "release": "WP20261204006"
     },
     {
       "cat": "drives",
