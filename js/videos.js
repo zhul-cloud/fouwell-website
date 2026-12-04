@@ -127,4 +127,5 @@ const PRODUCT_VIDEOS = {
   "EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9707.mp4","title":"Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN"}],
   "MT4523TE": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-mt4523te/9721.mp4","title":"Kinco MT4523TE"}],
   "DV300-2015-T": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9966.mp4","title":"Others DV300-2015-T"}],
+  "FR-F840-11K-1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/10198.mp4","title":"Mitsubishi Electric FR-F840-11K-1"}],
 };

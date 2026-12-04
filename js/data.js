@@ -7021,6 +7021,44 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "Record FR-F840-11K-1 in full and attach the installed equipment nameplate.",
+        "q": "What should I identify first?"
+      },
+      {
+        "a": "No. Mechanical, electrical and control compatibility need a project-specific review.",
+        "q": "Does this page establish a drop-in replacement?"
+      },
+      {
+        "a": "Provide the full nameplate, operating duty and relevant load information.",
+        "q": "Which motor details are useful?"
+      },
+      {
+        "a": "No. Request batch-specific documents and photographs.",
+        "q": "Can the listed information confirm the supplied unit's origin or condition?"
+      },
+      {
+        "a": "Visit [https://www.fouwell.com/](https://www.fouwell.com/) and submit the complete model and purchasing requirements.",
+        "q": "How do I request a quotation from Fouwell?"
+      }
+    ],
+    "spec": "FR-F800 variable frequency drive; verify the complete suffix, motor requirements and selected duty before ordering.",
+    "brand": "Mitsubishi Electric",
+    "model": "FR-F840-11K-1",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9886.jpg",
+    "series": "FR-F800",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FR-F840-11K-1 is a variable frequency drive in the FR-F800 series. This page helps buyers prepare an exact-model inquiry and a selection review. For a proposed installation or replacement, provide motor and drive nameplates, operating duty and control requirements before accepting a configuration.",
+    "sell_price": 416.79,
+    "overview_ru": "FR-F840-11K-1 — преобразователь частоты Mitsubishi Electric серии FR-F800. При закупке важно сохранить полный индекс модели и согласовать условия применения. Для проверки нового привода или замены подготовьте фотографии шильдиков двигателя и установленного преобразователя, описание нагрузки и требования системы управления. Совпадение мощности само по себе не подтверждает совместимость оборудования.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Mitsubishi Electric FR-F840-11K-1 specifications, duty selection and procurement checks. Send the full model and motor details for an inquiry.",
+    "meta_description_ru": "Проверьте модель FR-F840-11K-1, режим нагрузки и данные двигателя перед заказом. Отправьте шильдик и требования к поставке для согласования.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

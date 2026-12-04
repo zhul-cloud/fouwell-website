@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-03T09:36:37.428979861Z",
-  "release": "WP20261203007",
+  "generatedAt": "2026-12-04T02:17:50.425441336Z",
+  "release": "WP20261204001",
   "products": [
     {
       "cat": "controllers",
@@ -12369,6 +12369,7 @@
           }
         ]
       },
+      "release": "WP20261203007",
       "spec_ru": "Others DV300-2015-T преобразователь частоты общего назначения, номинальная мощность 1,5 кВт, ток 7 А, вход и выход 220 В переменного тока, входная частота 50/60 Гц; перед установкой проверьте параметры и схему подключения по шильдику",
       "overview": "DV300-2015-T is the requested model designation for a general purpose variable frequency drive. This page supports exact-model sourcing and replacement enquiries. Before selecting a unit, compare its nameplate, supply requirements, motor data, control connections and mounting details with the intended installation. Compatibility and commercial terms require confirmation.",
       "sell_price": 72,
@@ -12376,8 +12377,7 @@
       "price_source": "erp:reference",
       "meta_description": "Request DV300-2015-T drive information. Compare the full model suffix, supply requirements, motor data and installation details before ordering.",
       "meta_description_ru": "Запросите DV300-2015-T: проверка полного обозначения, питания, данных двигателя и монтажа перед подбором и заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261203007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -13437,6 +13437,103 @@
       "meta_description": "Review the MEAN WELL TDR-240-24: 24V DC, 10A, 240W and three-phase 340-550VAC input. Check mounting, load and derating before requesting a quote.",
       "meta_description_ru": "TDR-240-24: трёхфазный вход 340–550 В AC, выход 24 В DC, 10 А, 240 Вт. Проверьте нагрузку, монтаж и условия снижения мощности перед заказом.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "Record FR-F840-11K-1 in full and attach the installed equipment nameplate.",
+          "q": "What should I identify first?"
+        },
+        {
+          "a": "No. Mechanical, electrical and control compatibility need a project-specific review.",
+          "q": "Does this page establish a drop-in replacement?"
+        },
+        {
+          "a": "Provide the full nameplate, operating duty and relevant load information.",
+          "q": "Which motor details are useful?"
+        },
+        {
+          "a": "No. Request batch-specific documents and photographs.",
+          "q": "Can the listed information confirm the supplied unit's origin or condition?"
+        },
+        {
+          "a": "Visit [https://www.fouwell.com/](https://www.fouwell.com/) and submit the complete model and purchasing requirements.",
+          "q": "How do I request a quotation from Fouwell?"
+        }
+      ],
+      "slug": "mitsubishi-electric-fr-f800-fr-f840-11k-1",
+      "spec": "FR-F800 variable frequency drive; verify the complete suffix, motor requirements and selected duty before ordering.",
+      "brand": "Mitsubishi Electric",
+      "model": "FR-F840-11K-1",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9886.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9886.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9885.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9884.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9883.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9882.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/9881.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "FR-F800",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/10198.mp4",
+          "title": "Mitsubishi Electric FR-F840-11K-1"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Полное обозначение FR-F840-11K-1 без сокращения индекса.",
+            "q": "Какую модель указывать в запросе?"
+          },
+          {
+            "a": "Нет. Необходимо проверить ток, напряжение, нагрузку и условия эксплуатации.",
+            "q": "Достаточно ли совпадения мощности двигателя?"
+          },
+          {
+            "a": "Только после проверки механических, электрических и управляющих интерфейсов.",
+            "q": "Можно ли заменить привод похожей моделью?"
+          },
+          {
+            "a": "Шильдики оборудования, требования к комплектации и согласованные документы на поставляемую партию.",
+            "q": "Какие документы нужны для закупки?"
+          },
+          {
+            "a": "Откройте [https://www.fouwell.com/](https://www.fouwell.com/) и отправьте модель, количество и требования к поставке.",
+            "q": "Как запросить предложение Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Преобразователь частоты серии FR-F800; перед заказом проверьте полный индекс, данные двигателя и режим нагрузки.",
+      "overview": "The Mitsubishi Electric FR-F840-11K-1 is a variable frequency drive in the FR-F800 series. This page helps buyers prepare an exact-model inquiry and a selection review. For a proposed installation or replacement, provide motor and drive nameplates, operating duty and control requirements before accepting a configuration.",
+      "sell_price": 416.79,
+      "overview_ru": "FR-F840-11K-1 — преобразователь частоты Mitsubishi Electric серии FR-F800. При закупке важно сохранить полный индекс модели и согласовать условия применения. Для проверки нового привода или замены подготовьте фотографии шильдиков двигателя и установленного преобразователя, описание нагрузки и требования системы управления. Совпадение мощности само по себе не подтверждает совместимость оборудования.",
+      "price_source": "erp:quote",
+      "meta_description": "Review Mitsubishi Electric FR-F840-11K-1 specifications, duty selection and procurement checks. Send the full model and motor details for an inquiry.",
+      "meta_description_ru": "Проверьте модель FR-F840-11K-1, режим нагрузки и данные двигателя перед заказом. Отправьте шильдик и требования к поставке для согласования.",
+      "sell_price_currency": "USD",
+      "release": "WP20261204001"
     },
     {
       "cat": "spares",
