@@ -15,39 +15,31 @@ const PRODUCTS = [
     "cat": "controllers",
     "faq": [
       {
-        "a": "It is a Siemens SIMATIC S7-1200 CPU 1212C with DC/DC/DC power supply, 8 digital inputs, 6 digital outputs and 2 analog inputs, in 24 VDC — supplied with CE and CCC approvals. Fouwell sources this part from official Siemens channels and ships it worldwide with full traceability.",
-        "q": "What does the order code 6ES7212-1AE40-0XB0 mean?"
+        "a": "It identifies the Siemens CPU 1212C DC/DC/DC covered by this page.",
+        "q": "What does this part number identify?"
       },
       {
-        "a": "Yes. The 6ES7212-1AE40-0XB0 is fully supported by Siemens TIA Portal V13 SP1 and later, and by STEP 7 Basic in the same line. Programming, hardware configuration and firmware updates all work the same as other S7-1200 CPUs.",
-        "q": "Is this CPU 1212C compatible with Siemens TIA Portal and STEP 7?"
+        "a": "The digital output type differs; verify the electrical design rather than assuming interchangeability.",
+        "q": "What is the key distinction from a relay version?"
       },
       {
-        "a": "The 1212C sits in the middle of the family: bigger than the 1211C (6DI/4DO/2AI, 30 KB) but smaller than 1214C (14DI/10DO/2AI), 1215C (14DI/10DO/2AI/2AO with 2 PROFINET ports and analog outputs) and 1217C (16DI/16DO with 1 ns bit time). For 8DI/6DO/2AI it gives the best price-per-I/O and leaves expansion room via one SB (signal board) and up to 3 CM (communication) modules.",
-        "q": "How does the CPU 1212C compare with other S7-1200 models (1211C / 1214C / 1215C / 1217C)?"
+        "a": "Compare the sensor output against the documented voltage-input range and review the installation requirements.",
+        "q": "How should analog compatibility be assessed?"
       },
       {
-        "a": "Bit memory (M) is 4 KB; counters, timers and function blocks are limited only by program memory (50 KB). Retentive data is 10 KB of non-volatile memory that survives power loss — enough to hold recipes, counters and operator setpoints without a battery. If your project needs more, move up to the 1214C (75 KB program / 10 KB retentive) or 1215C (100 KB / 10 KB).",
-        "q": "What are the limits on bit memory, counters, timers and retentive data?"
+        "a": "No. Review the full order number, hardware, firmware and engineering project.",
+        "q": "Does a matching family name establish replacement compatibility?"
       },
       {
-        "a": "The on-board PROFINET interface supports PROFINET IO (controller and device), S7 communication, TCP/IP, ISO-on-TCP, Modbus TCP (via library) and open user comm. Through the RS485 / CM 1241 add-on you get Modbus RTU master/slave, USS and ASCII. PROFINET also natively drives Siemens HMI (KTP / Comfort / Unified) and third-party HMI via the open Ethernet protocol.",
-        "q": "What fieldbus and HMI protocols are supported out of the box?"
+        "a": "No. Request unit-specific identification and commercial confirmation separately.",
+        "q": "Can I assume the listed specifications prove the offered unit's condition?"
       },
       {
-        "a": "In-stock units ship within 24 hours via DHL, FedEx or UPS with full insurance. Economy air freight to most Asian / Middle East / European destinations arrives in 3–5 working days; sea freight is available for larger orders. Each box ships in original Siemens packaging with an inspection report.",
-        "q": "How is the unit shipped and how long does delivery take?"
-      },
-      {
-        "a": "Yes. Every Fouwell-supplied Siemens part is 100% genuine, factory-sealed, and backed by a 12-month replacement warranty against manufacturing defects. Warranty does not cover damage from improper installation, lightning, or use outside the official Siemens specifications.",
-        "q": "Do you offer a warranty on this Siemens PLC?"
-      },
-      {
-        "a": "Yes. Send your original Siemens part number (e.g. 6ES7212-1AE30-0XB0 or any S7-1200 / S7-1500 / ET 200 code) to info@fouwell.com and our engineers will reply with current availability, alternatives and a price within one business day — usually within an hour during Asia/Shanghai office hours.",
-        "q": "Can you cross-reference an old or hard-to-find S7-1200 part number?"
+        "a": "Open [https://www.fouwell.com/](https://www.fouwell.com/) and submit the complete order number, quantity and selection details.",
+        "q": "How do I enquire through Fouwell?"
       }
     ],
-    "spec": "CPU 1212C DC/DC/DC, 8DI/6DO/2AI, 24VDC, CE/CCC",
+    "spec": "S7-1200 CPU 1212C, DC/DC/DC; 20.4–28.8 V DC supply; 8 DI and 6 DO at 24 V DC; 2 AI at 0–10 V DC.",
     "brand": "Siemens",
     "model": "6ES7212-1AE40-0XB0",
     "photo": "6ES7212-1AE40-0XB0.jpg",
@@ -132,8 +124,10 @@ const PRODUCTS = [
     "series": "S7-1200",
     "status": "instock",
     "linkedin": "6ES7212-1AE40-0XB0.png",
+    "overview": "The Siemens 6ES7212-1AE40-0XB0 is a SIMATIC S7-1200 CPU 1212C compact PLC in the DC/DC/DC configuration. It is a candidate for control tasks whose supply and I/O requirements match its documented specifications. For replacement work, verify the installed CPU, firmware and engineering project before ordering.",
     "datasheet": "/datasheets/6ES7212-1AE40-0XB0.pdf",
     "sell_price": 176.34,
+    "overview_ru": "Siemens 6ES7212-1AE40-0XB0 — компактный ПЛК SIMATIC S7-1200 CPU 1212C в исполнении DC/DC/DC. При подборе проверьте питание, типы сигналов и подключённые нагрузки. Для замены установленного контроллера необходимо сопоставить полный артикул, аппаратную версию, прошивку и исходный проект. Совпадение названия CPU само по себе не подтверждает совместимость с существующей системой.",
     "applications": [
       {
         "desc": "Conveyors, packaging lines, mixers, filling machines — replaces relay logic and replaces micro-PLCs in 8–32 I/O class.",
@@ -159,26 +153,16 @@ const PRODUCTS = [
     "price_source": "erp:quote",
     "compatibility": [
       {
-        "from": "6ES7212-1AE30-0XB0",
-        "note": "Direct predecessor — same firmware, same pin-out, drop-in replacement.",
-        "type": "direct"
+        "from": "6ES7212-1AD30-0XB0",
+        "note": "S03 将其列为 CPU 1212C DC/DC/DC 旧订货号，并列出新订货号 6ES7212-1AE40-0XB0；官方明确不能完全替代，须执行工程及硬件版本核对。"
       },
       {
         "from": "6ES7212-1AE31-0XB0",
-        "note": "Earlier firmware revision — also compatible, same I/O count.",
-        "type": "compatible"
-      },
-      {
-        "from": "6ES7212-1BE40-0XB0",
-        "note": "Different firmware signature — check project; can be migrated via TIA Portal.",
-        "type": "functional"
-      },
-      {
-        "from": "6ES7212-1HE40-0XB0",
-        "note": "AC/DC/RLY variant — same CPU, only PSU/relay outputs differ. Verify output type before swap.",
-        "type": "functional"
+        "note": "S03 将其列为同配置旧订货号；属于迁移核对线索，不是即插即用、程序无修改或全部附件兼容的证明。"
       }
     ],
+    "meta_description": "Siemens 6ES7212-1AE40-0XB0 CPU 1212C: DC/DC/DC, 8 DI, 6 DO and 2 AI. Review supply voltage, I/O signals and replacement requirements before requesting a quote.",
+    "meta_description_ru": "Siemens 6ES7212-1AE40-0XB0: CPU 1212C DC/DC/DC. Питание 20,4–28,8 В DC, 8 DI, 6 DO, 2 AI 0–10 В. Проверьте прошивку и проект перед заказом.",
     "sell_price_currency": "USD"
   },
   {
