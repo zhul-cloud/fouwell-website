@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-04T02:17:50.425441336Z",
-  "release": "WP20261204001",
+  "generatedAt": "2026-12-04T06:24:48.620430917Z",
+  "release": "WP20261204002",
   "products": [
     {
       "cat": "controllers",
@@ -13334,6 +13334,111 @@
       "sell_price_currency": "USD"
     },
     {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "It is identified as a motor module. Review the complete system rather than assuming the module alone forms an independent drive.",
+          "q": "Is this a complete standalone drive?"
+        },
+        {
+          "a": "A family name or shortened number does not establish identical construction or replacement suitability.",
+          "q": "Why is the complete suffix important?"
+        },
+        {
+          "a": "No. Use the relevant rated and duty-specific values, and verify overload timing separately.",
+          "q": "Can the maximum-current value be used for continuous operation?"
+        },
+        {
+          "a": "Compare hardware version, motor requirements, control configuration, firmware, connections and installation requirements.",
+          "q": "What should be checked for a replacement?"
+        },
+        {
+          "a": "No. Those conditions are established only for the specific offer.",
+          "q": "Does this page confirm stock or warranty?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the full part number, quantity, label photos and delivery destination.",
+          "q": "How do I send a quotation request?"
+        }
+      ],
+      "slug": "siemens-sinamics-s120-6sl3120-1te13-0ad0",
+      "spec": "SINAMICS S120 Single Motor Module, Booksize D-type, internal air cooling; verify system configuration and motor duty before ordering.",
+      "brand": "Siemens",
+      "model": "6SL3120-1TE13-0AD0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9349.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9349.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9348.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9347.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9346.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9345.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9344.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "SINAMICS S120",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9972.mp4",
+          "title": "Siemens 6SL3120-1TE13-0AD0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Однодвигательный модуль Siemens семейства SINAMICS S120.",
+            "q": "Что обозначает этот артикул?"
+          },
+          {
+            "a": "Для точной идентификации нужен полный артикул и данные установленного исполнения.",
+            "q": "Можно ли заказать только по названию S120?"
+          },
+          {
+            "a": "Нет. Нужно различать номинальные значения, режим нагрузки и условия перегрузки.",
+            "q": "Можно ли считать максимальный ток длительно допустимым?"
+          },
+          {
+            "a": "Сопоставьте аппаратную версию, двигатель, блок управления, прошивку, подключения и требования к монтажу.",
+            "q": "Как проверить возможность замены?"
+          },
+          {
+            "a": "Нет. Эти условия уточняются для конкретного предложения и экземпляра.",
+            "q": "Подтверждены ли наличие и гарантия?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полный артикул, количество, фотографии шильдика и адрес доставки.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Однодвигательный модуль SINAMICS S120, Booksize D-type, внутреннее воздушное охлаждение; перед заказом проверьте конфигурацию системы и режим двигателя.",
+      "overview": "The Siemens 6SL3120-1TE13-0AD0 is a motor-side module in the SINAMICS S120 family. This page helps engineers and spare-parts buyers identify the exact order number, distinguish operating-current conditions and prepare a configuration review. Final suitability depends on the installed drive system, motor requirements and application duty.",
+      "sell_price": 699.99,
+      "overview_ru": "Для закупки Siemens 6SL3120-1TE13-0AD0 сначала сверьте полный артикул и данные установленного оборудования. Это однодвигательный модуль семейства SINAMICS S120, а не готовый автономный привод. При подборе важны режим нагрузки двигателя, исполнение модуля и конфигурация управления. Совпадение названия серии само по себе не подтверждает возможность замены; окончательное решение требует технической проверки.",
+      "price_source": "erp:reference",
+      "meta_description": "Identify Siemens 6SL3120-1TE13-0AD0, review duty-current distinctions and prepare the configuration details needed for a motor-module quotation.",
+      "meta_description_ru": "Проверка Siemens 6SL3120-1TE13-0AD0 перед закупкой: полный артикул, режим нагрузки и данные установленной системы для согласования комплектации.",
+      "sell_price_currency": "USD",
+      "release": "WP20261204002"
+    },
+    {
       "cat": "spares",
       "faq": [
         {
@@ -13525,6 +13630,7 @@
           }
         ]
       },
+      "release": "WP20261204001",
       "spec_ru": "Преобразователь частоты серии FR-F800; перед заказом проверьте полный индекс, данные двигателя и режим нагрузки.",
       "overview": "The Mitsubishi Electric FR-F840-11K-1 is a variable frequency drive in the FR-F800 series. This page helps buyers prepare an exact-model inquiry and a selection review. For a proposed installation or replacement, provide motor and drive nameplates, operating duty and control requirements before accepting a configuration.",
       "sell_price": 416.79,
@@ -13532,8 +13638,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review Mitsubishi Electric FR-F840-11K-1 specifications, duty selection and procurement checks. Send the full model and motor details for an inquiry.",
       "meta_description_ru": "Проверьте модель FR-F840-11K-1, режим нагрузки и данные двигателя перед заказом. Отправьте шильдик и требования к поставке для согласования.",
-      "sell_price_currency": "USD",
-      "release": "WP20261204001"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",

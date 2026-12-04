@@ -128,4 +128,5 @@ const PRODUCT_VIDEOS = {
   "MT4523TE": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-mt4523te/9721.mp4","title":"Kinco MT4523TE"}],
   "DV300-2015-T": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9966.mp4","title":"Others DV300-2015-T"}],
   "FR-F840-11K-1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/10198.mp4","title":"Mitsubishi Electric FR-F840-11K-1"}],
+  "6SL3120-1TE13-0AD0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9972.mp4","title":"Siemens 6SL3120-1TE13-0AD0"}],
 };
