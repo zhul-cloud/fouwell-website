@@ -131,4 +131,5 @@ const PRODUCT_VIDEOS = {
   "6SL3120-1TE13-0AD0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9972.mp4","title":"Siemens 6SL3120-1TE13-0AD0"}],
   "M9MZ90G4YGA": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9968.mp4","title":"Panasonic M9MZ90G4YGA"}],
   "LX5S-1412MR-A": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9964.mp4","title":"WECON LX5S-1412MR-A"}],
+  "GMC-32": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-gmc-32/9962.mp4","title":"LS Electric GMC-32"}],
 };

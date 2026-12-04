@@ -7128,6 +7128,50 @@ const PRODUCTS = [
     "meta_description_ru": "ПЛК WECON LX5S-1412MR-A: 14 входов, 12 релейных выходов, питание 220 В AC. Проверьте исполнение, нагрузку и связь перед заказом."
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It is a META MEC AC magnetic contactor, not a PLC or communication module.",
+        "q": "What is LS Electric GMC-32?"
+      },
+      {
+        "a": "Include both the main-circuit voltage and the operating-coil voltage, clearly identified, plus the coil frequency.",
+        "q": "Which voltage should I include in an inquiry?"
+      },
+      {
+        "a": "No. Check the actual marking, terminal arrangement and order number.",
+        "q": "Can the catalog auxiliary layout be assumed for my unit?"
+      },
+      {
+        "a": "No. Coil supply, utilization category, contacts, mounting and protection coordination also require review.",
+        "q": "Can I order an alternative by current rating alone?"
+      },
+      {
+        "a": "Start at the [Fouwell homepage](https://www.fouwell.com/) and send the nameplate, coil details, application requirements and quantity.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "LS Electric GMC-32 META MEC AC magnetic contactor; catalog three-pole configuration. Confirm coil voltage, frequency and auxiliary contacts for the offered unit.",
+    "brand": "LS Electric",
+    "model": "GMC-32",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-gmc-32/9385.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The LS Electric GMC-32 is a META MEC AC magnetic contactor for electrical switching and motor-control selection. It is not a PLC. For maintenance or replacement procurement, match the actual coil voltage, frequency, poles, auxiliary contacts and mounting arrangement before ordering; the basic model name does not define every configuration.",
+    "sell_price": 11.22,
+    "overview_ru": "LS Electric GMC-32 — электромагнитный контактор серии META MEC, а не программируемый контроллер. Его рассматривают для коммутации электрических цепей и подбора аппаратов управления двигателем. При закупке для ремонта необходимо сверить напряжение и частоту катушки, число полюсов, вспомогательные контакты и монтаж: одного обозначения модели недостаточно для подтверждения взаимозаменяемости конкретных исполнений.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "GMC-32",
+        "note": "官方 Meta-MEC／Metasol 比较表将 GMC-32／GMC-40 组的安装兼容性标为需使用支架；不能据此认定任意 Metasol 型号电气等效或直接替换，具体替代订货号仍待确认（S03）。"
+      }
+    ],
+    "meta_description": "Identify the LS Electric GMC-32 contactor and check coil voltage, frequency, contact layout and mounting before ordering. Send your nameplate for review.",
+    "meta_description_ru": "Подбор контактора LS Electric GMC-32: проверьте напряжение и частоту катушки, контакты и монтаж. Отправьте фото шильдика для согласования исполнения.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {
