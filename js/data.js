@@ -7307,6 +7307,44 @@ const PRODUCTS = [
     "cat": "drives",
     "faq": [
       {
+        "a": "Yes. It is an SMC-3 smart motor controller for three-phase motor starting.",
+        "q": "Is 150-C30NBR a soft starter?"
+      },
+      {
+        "a": "It identifies a 24 V AC/DC control supply, not the main motor supply.",
+        "q": "What does the control-voltage specification mean?"
+      },
+      {
+        "a": "This product is identified as a soft starter; do not select it as a continuous variable-speed drive.",
+        "q": "Is it a variable-frequency drive?"
+      },
+      {
+        "a": "Provide both unit labels, motor data, wiring, control supply and starting-duty information. A direct replacement has not been established here.",
+        "q": "What is needed to assess a replacement?"
+      },
+      {
+        "a": "Use the inquiry entry on the [Fouwell website](https://www.fouwell.com/) and include the complete part number and quantity.",
+        "q": "How do I send Fouwell an inquiry?"
+      }
+    ],
+    "spec": "SMC-3 open-type three-phase soft starter, 30 A, 24 V AC/DC control, with internal bypass and integrated motor overload protection.",
+    "brand": "Allen-Bradley",
+    "model": "150-C30NBR",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-150-c30nbr/9488.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Allen-Bradley 150-C30NBR is an SMC-3 soft starter for three-phase motor starting. This open-type controller uses 24 V AC/DC control power and includes internal bypass and motor overload protection. Buyers should verify the motor connection, supply voltage and starting duty before selecting it for a new installation or replacement.",
+    "sell_price": 250,
+    "overview_ru": "Allen-Bradley 150-C30NBR — устройство плавного пуска серии SMC-3 для трёхфазных электродвигателей. Открытое исполнение, питание управления 24 В AC/DC, встроенный байпас и защита от перегрузки определяют основные проверки при подборе. Для закупки или замены необходимо сопоставить данные двигателя, схему подключения, напряжение сети и режим пусков с документацией производителя.",
+    "price_source": "erp:reference",
+    "meta_description": "Compare 150-C30NBR specifications, 30A rating and 24V AC/DC control. Check motor connection, supply voltage and starting duty before requesting a quote.",
+    "meta_description_ru": "Параметры Allen-Bradley 150-C30NBR SMC-3: 30 А, управление 24 В AC/DC. Проверьте схему подключения двигателя и режим пуска перед запросом цены.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "drives",
+    "faq": [
+      {
         "a": "Record FR-F840-11K-1 in full and attach the installed equipment nameplate.",
         "q": "What should I identify first?"
       },

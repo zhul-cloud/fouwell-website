@@ -135,4 +135,5 @@ const PRODUCT_VIDEOS = {
   "TTM-214-PR-M-L": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9960.mp4","title":"Toho Electronics TTM-214-PR-M-L"}],
   "LX3V-4AD": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-4ad/9958.mp4","title":"WECON LX3V-4AD"}],
   "VLT2815PT4B20STR1DBF12A00C0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-vlt2815pt4b20str1dbf12a00c0/9956.mp4","title":"Danfoss VLT2815PT4B20STR1DBF12A00C0"}],
+  "150-C30NBR": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-150-c30nbr/9709.mp4","title":"Allen-Bradley 150-C30NBR"}],
 };
