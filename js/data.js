@@ -7259,6 +7259,54 @@ const PRODUCTS = [
     "cat": "drives",
     "faq": [
       {
+        "a": "It is the part-number reference associated with VLT2815PT4B20STR1DBF12A00C0 in the supplied product information and cross-checked product list.",
+        "q": "What is Danfoss 178B2742?"
+      },
+      {
+        "a": "A 1.5 kW power class and three-phase 380-480 V AC supply, with an IP20 enclosure.",
+        "q": "What electrical configuration is specified?"
+      },
+      {
+        "a": "No. Include the full suffix and part number, and compare the actual unit label.",
+        "q": "Is a shorter VLT2815 description enough for ordering?"
+      },
+      {
+        "a": "Not from the model alone. Supply motor data, interface requirements, wiring information and the existing drive label for assessment.",
+        "q": "Can you guarantee compatibility with my machine?"
+      },
+      {
+        "a": "Confirm condition, photographs, inspection or test evidence, availability, shipping terms and warranty before purchase.",
+        "q": "What should I confirm about an offered unit?"
+      },
+      {
+        "a": "Go to [Fouwell's website](https://www.fouwell.com/) and submit the full model, 178B2742, quantity and delivery destination.",
+        "q": "How do I request a quote from Fouwell?"
+      }
+    ],
+    "spec": "Danfoss VLT 2800 frequency converter, VLT2815PT4B20STR1DBF12A00C0, part number 178B2742; 1.5 kW, three-phase 380-480 V AC, IP20.",
+    "brand": "Danfoss",
+    "model": "VLT2815PT4B20STR1DBF12A00C0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-vlt2815pt4b20str1dbf12a00c0/9343.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Danfoss VLT2815PT4B20STR1DBF12A00C0 is a VLT 2800 frequency converter, identified by part number 178B2742. Its specified configuration is 1.5 kW, three-phase 380-480 V AC, IP20. Buyers evaluating a spare should compare the complete type code, motor requirements and control interfaces before selecting an offered unit.",
+    "sell_price": 256.49,
+    "overview_ru": "Danfoss VLT2815PT4B20STR1DBF12A00C0 — преобразователь частоты серии VLT 2800 с артикулом 178B2742 для управления электродвигателем. Заявленное исполнение: 1,5 кВт, трёхфазное питание 380–480 В переменного тока и защита IP20. При подборе запасного привода сравнивайте полный код, данные двигателя и интерфейсы управления; совпадения мощности недостаточно для подтверждения замены на конкретной машине.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "VLT2815PT4B20STR1DBF12A00C0",
+        "note": "官方将 VLT Midi Drive FC 280 列为 VLT 2800 系列后继产品，但未核定本完整型号的直接替代订货号。官方同时提示特殊配置未必可转换、DeviceNet 选件不能直接对应 FC 280、原系列附件不能默认沿用；须进行工程选型。S04"
+      }
+    ],
+    "meta_description": "Identify Danfoss 178B2742, VLT2815PT4B20STR1DBF12A00C0: 1.5 kW, 3 x 380-480 V, IP20. Review selection checks and request a quote.",
+    "meta_description_ru": "Danfoss VLT2815PT4B20STR1DBF12A00C0, артикул 178B2742: 1,5 кВт, 3 × 380–480 В, IP20. Проверьте исполнение перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "drives",
+    "faq": [
+      {
         "a": "Record FR-F840-11K-1 in full and attach the installed equipment nameplate.",
         "q": "What should I identify first?"
       },
