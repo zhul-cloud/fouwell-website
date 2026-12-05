@@ -136,4 +136,5 @@ const PRODUCT_VIDEOS = {
   "LX3V-4AD": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-4ad/9958.mp4","title":"WECON LX3V-4AD"}],
   "VLT2815PT4B20STR1DBF12A00C0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-vlt2815pt4b20str1dbf12a00c0/9956.mp4","title":"Danfoss VLT2815PT4B20STR1DBF12A00C0"}],
   "150-C30NBR": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-150-c30nbr/9709.mp4","title":"Allen-Bradley 150-C30NBR"}],
+  "6ED1052-1CC01-0BA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6ed1052-1cc01-0ba0/9711.mp4","title":"Siemens 6ED1052-1CC01-0BA0"}],
 };

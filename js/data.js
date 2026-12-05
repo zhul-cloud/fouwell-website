@@ -7342,6 +7342,45 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It supports an identification and procurement inquiry for the supplied reference Siemens 6ED1052-1CC01-0BA0.",
+        "q": "What is this page for?"
+      },
+      {
+        "a": "No. These require documentation matching the exact identified unit.",
+        "q": "Are voltage and I/O counts confirmed?"
+      },
+      {
+        "a": "No. Different order numbers must be checked separately.",
+        "q": "Can I use specifications from a similar order number?"
+      },
+      {
+        "a": "Send the old unit's label, wiring details, program requirements and installation constraints.",
+        "q": "What should I send for replacement assessment?"
+      },
+      {
+        "a": "No. Confirm condition, availability, price, delivery and warranty terms in the quotation.",
+        "q": "Does this page confirm stock or warranty?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete reference, nameplate photographs, quantity and destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Requested Siemens PLC CPU / integrated controller, code 6ED1052-1CC01-0BA0; exact identity and electrical specifications require confirmation.",
+    "brand": "Siemens",
+    "model": "6ED1052-1CC01-0BA0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6ed1052-1cc01-0ba0/9463.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 6ED1052-1CC01-0BA0 is the reference supplied for a PLC CPU / integrated controller inquiry. Exact product identity and specifications require confirmation. For procurement or replacement assessment, send a clear nameplate photograph, the original order reference and your electrical requirements before selecting a unit or accepting an alternative.",
+    "overview_ru": "Обозначение Siemens 6ED1052-1CC01-0BA0 указано в запросе на CPU ПЛК или контроллер со встроенными функциями. Точное исполнение и характеристики пока не подтверждены. Перед закупкой или согласованием замены необходимо сверить полный артикул по шильдику, подготовить исходную документацию, требования к подключению и количество. Данные похожих модификаций нельзя автоматически переносить на этот запрос.",
+    "meta_description": "Request Siemens 6ED1052-1CC01-0BA0 identification review. Send nameplate photos, electrical requirements and quantity before selecting a replacement.",
+    "meta_description_ru": "Проверка обозначения Siemens 6ED1052-1CC01-0BA0 перед закупкой. Подготовьте фото шильдика, требования к подключению и количество."
+  },
+  {
     "cat": "drives",
     "faq": [
       {
