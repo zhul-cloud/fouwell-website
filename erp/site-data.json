@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-05T06:51:47.492937021Z",
-  "release": "WP20261205005",
+  "generatedAt": "2026-12-05T06:56:04.981005540Z",
+  "release": "WP20261205006",
   "products": [
     {
       "cat": "controllers",
@@ -3209,10 +3209,10 @@
         }
       ],
       "slug": "ls-electric-xgt-xgf-pd4h",
-      "spec": "XGT four-axis positioning module with line driver pulse output up to 4 Mpps; verify CPU, drive interface and wiring before selection.",
+      "spec": "LS Electric XGT 4-axis positioning module XGF-PD4H, line-driver pulse output, maximum output rate 4 Mpps, maximum encoder input 500 kpps, maximum connection distance 10 m",
       "brand": "LS Electric",
       "model": "XGF-PD4H",
-      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2f7009a7b3f540c9b13bc8ae0d2d8c33.jpg",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10967.jpg",
       "specs": [
         [
           "Type",
@@ -3240,30 +3240,6 @@
         ]
       ],
       "photos": [
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2f7009a7b3f540c9b13bc8ae0d2d8c33.jpg",
-          "tag": "Photo"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/7904cefb5f5347fd91646a4bdb6f0327.jpg",
-          "tag": "Photo"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/e85aa50b1cca46e1bbf3a9e951b776c4.jpg",
-          "tag": "Photo"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/f32eb4d11774449c9fe161f5644363d8.jpg",
-          "tag": "Photo"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/10abf88bbd6748eb9be489ebc7b320c2.jpg",
-          "tag": "Photo"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2cf0122a5a5943c69d7bd6117668d5b9.jpg",
-          "tag": "Photo"
-        },
         {
           "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10967.jpg",
           "tag": "Photo"
@@ -3327,7 +3303,7 @@
           }
         ]
       },
-      "spec_ru": "Модуль позиционирования XGT на 4 оси с импульсным выходом Line Driver до 4 Mpps; перед подбором проверьте CPU, интерфейс привода и схему подключения.",
+      "spec_ru": "LS Electric XGT, 4-осевой модуль позиционирования XGF-PD4H, импульсный выход с линейным драйвером, максимальная частота выходных импульсов 4 Mpps, максимальная частота входных импульсов энкодера 500 kpps, максимальная длина подключения 10 м",
       "linkedin": "XGF-PD4H.png",
       "overview": "The LS Electric XGF-PD4H is a four-axis positioning module for XGT PLC configurations. It provides line driver pulse output up to 4 Mpps for compatible drive interfaces. Use this page to identify the module and prepare a selection inquiry; confirm the CPU, firmware, wiring and required accessories before ordering.",
       "sell_price": 920.84,
@@ -3343,7 +3319,7 @@
       "meta_description": "Review the LS Electric XGF-PD4H: four axes, line driver pulse output up to 4 Mpps. Check CPU versions, drive interface and wiring before requesting a quote.",
       "meta_description_ru": "XGF-PD4H серии XGT: 4 оси, выход Line Driver до 4 Mpps. Проверьте версию CPU, интерфейс привода и подключение перед заказом.",
       "sell_price_currency": "USD",
-      "release": "WP20261205005"
+      "release": "WP20261205006"
     },
     {
       "cat": "drives",

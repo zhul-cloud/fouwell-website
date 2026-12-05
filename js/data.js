@@ -1998,10 +1998,10 @@ const PRODUCTS = [
         "q": "How do I request a quote?"
       }
     ],
-    "spec": "XGT four-axis positioning module with line driver pulse output up to 4 Mpps; verify CPU, drive interface and wiring before selection.",
+    "spec": "LS Electric XGT 4-axis positioning module XGF-PD4H, line-driver pulse output, maximum output rate 4 Mpps, maximum encoder input 500 kpps, maximum connection distance 10 m",
     "brand": "LS Electric",
     "model": "XGF-PD4H",
-    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2f7009a7b3f540c9b13bc8ae0d2d8c33.jpg",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10967.jpg",
     "specs": [
       [
         "Type",
