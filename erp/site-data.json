@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-05T06:56:04.981005540Z",
-  "release": "WP20261205006",
+  "generatedAt": "2026-12-05T07:07:40.933527805Z",
+  "release": "WP20261205007",
   "products": [
     {
       "cat": "controllers",
@@ -3303,6 +3303,7 @@
           }
         ]
       },
+      "release": "WP20261205006",
       "spec_ru": "LS Electric XGT, 4-осевой модуль позиционирования XGF-PD4H, импульсный выход с линейным драйвером, максимальная частота выходных импульсов 4 Mpps, максимальная частота входных импульсов энкодера 500 kpps, максимальная длина подключения 10 м",
       "linkedin": "XGF-PD4H.png",
       "overview": "The LS Electric XGF-PD4H is a four-axis positioning module for XGT PLC configurations. It provides line driver pulse output up to 4 Mpps for compatible drive interfaces. Use this page to identify the module and prepare a selection inquiry; confirm the CPU, firmware, wiring and required accessories before ordering.",
@@ -3318,8 +3319,7 @@
       "price_source": "ebay_ref",
       "meta_description": "Review the LS Electric XGF-PD4H: four axes, line driver pulse output up to 4 Mpps. Check CPU versions, drive interface and wiring before requesting a quote.",
       "meta_description_ru": "XGF-PD4H серии XGT: 4 оси, выход Line Driver до 4 Mpps. Проверьте версию CPU, интерфейс привода и подключение перед заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261205006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -14272,6 +14272,111 @@
       "overview_ru": "Обозначение Siemens 6ED1052-1CC01-0BA0 указано в запросе на CPU ПЛК или контроллер со встроенными функциями. Точное исполнение и характеристики пока не подтверждены. Перед закупкой или согласованием замены необходимо сверить полный артикул по шильдику, подготовить исходную документацию, требования к подключению и количество. Данные похожих модификаций нельзя автоматически переносить на этот запрос.",
       "meta_description": "Request Siemens 6ED1052-1CC01-0BA0 identification review. Send nameplate photos, electrical requirements and quantity before selecting a replacement.",
       "meta_description_ru": "Проверка обозначения Siemens 6ED1052-1CC01-0BA0 перед закупкой. Подготовьте фото шильдика, требования к подключению и количество."
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "Match the complete model and suffix on the offered unit against your requirement.",
+          "q": "What is the main identification check?"
+        },
+        {
+          "a": "No. It is identified as a protection relay.",
+          "q": "Can it be treated as a circuit breaker?"
+        },
+        {
+          "a": "Published regional documents give different current ranges.",
+          "q": "Why is version confirmation important?"
+        },
+        {
+          "a": "No. Compare the electrical, protection, connection and installation requirements first.",
+          "q": "Is a drop-in replacement guaranteed?"
+        },
+        {
+          "a": "The exact reference, supplied condition, quantity, documentation, delivery and warranty terms.",
+          "q": "What should a quotation specify?"
+        },
+        {
+          "a": "Submit your full reference and selection information through [Fouwell](https://www.fouwell.com/).",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "schneider-electric-3dm2-wrduwz",
+      "spec": "EOCR digital motor protection relay with window connection; confirm the supplied version and required protection settings before ordering.",
+      "brand": "Schneider Electric",
+      "model": "3DM2-WRDUWZ",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9477.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9477.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9473.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9472.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9471.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9470.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9469.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9703.mp4",
+          "title": "Schneider Electric 3DM2-WRDUWZ"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Реле защиты двигателя EOCR, а не автоматический выключатель.",
+            "q": "Что это за устройство?"
+          },
+          {
+            "a": "Полное обозначение 3DM2-WRDUWZ без сокращения суффикса.",
+            "q": "Какое обозначение указывать в запросе?"
+          },
+          {
+            "a": "Региональные документы содержат различающиеся диапазоны тока.",
+            "q": "Почему нужно уточнять исполнение?"
+          },
+          {
+            "a": "Только после сравнения электрических параметров, защиты, подключения и монтажа; прямая замена не подтверждена.",
+            "q": "Можно ли заменить устройство похожей моделью?"
+          },
+          {
+            "a": "Шильдик, данные двигателя, питание цепи управления, количество, требования к состоянию и доставке.",
+            "q": "Какие сведения нужны для предложения?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полное обозначение и данные для подбора.",
+            "q": "Как направить запрос цены?"
+          }
+        ]
+      },
+      "spec_ru": "Цифровое реле защиты двигателя EOCR с оконным подключением; перед заказом необходимо проверить исполнение и требуемые настройки защиты.",
+      "overview": "The 3DM2-WRDUWZ is a Schneider Electric EOCR protection relay for motor protection. It is not a motor circuit breaker. For replacement or new selection, compare the complete reference, control supply, connection arrangement and version-specific protection settings before approving a unit for your application.",
+      "sell_price": 540,
+      "overview_ru": "При закупке Schneider Electric 3DM2-WRDUWZ важно сначала определить роль устройства: это реле защиты двигателя EOCR, а не автоматический выключатель. Для подбора нового устройства или замены нужны полная маркировка, параметры питания цепи управления и требования к защите. Диапазон тока следует сверять по документации именно предлагаемого исполнения, а не по общему названию серии.",
+      "price_source": "erp:reference",
+      "meta_description": "Review Schneider Electric 3DM2-WRDUWZ identification, control supply and protection-setting requirements. Send nameplate details for selection and quotation.",
+      "meta_description_ru": "Подбор 3DM2-WRDUWZ: сверка полного обозначения, питания цепи управления и версии документации. Для запроса цены подготовьте фото шильдика и данные двигателя.",
+      "sell_price_currency": "USD",
+      "release": "WP20261205007"
     },
     {
       "cat": "drives",

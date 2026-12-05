@@ -7401,6 +7401,48 @@ const PRODUCTS = [
     "meta_description_ru": "Проверка обозначения Siemens 6ED1052-1CC01-0BA0 перед закупкой. Подготовьте фото шильдика, требования к подключению и количество."
   },
   {
+    "cat": "spares",
+    "faq": [
+      {
+        "a": "Match the complete model and suffix on the offered unit against your requirement.",
+        "q": "What is the main identification check?"
+      },
+      {
+        "a": "No. It is identified as a protection relay.",
+        "q": "Can it be treated as a circuit breaker?"
+      },
+      {
+        "a": "Published regional documents give different current ranges.",
+        "q": "Why is version confirmation important?"
+      },
+      {
+        "a": "No. Compare the electrical, protection, connection and installation requirements first.",
+        "q": "Is a drop-in replacement guaranteed?"
+      },
+      {
+        "a": "The exact reference, supplied condition, quantity, documentation, delivery and warranty terms.",
+        "q": "What should a quotation specify?"
+      },
+      {
+        "a": "Submit your full reference and selection information through [Fouwell](https://www.fouwell.com/).",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "EOCR digital motor protection relay with window connection; confirm the supplied version and required protection settings before ordering.",
+    "brand": "Schneider Electric",
+    "model": "3DM2-WRDUWZ",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9477.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The 3DM2-WRDUWZ is a Schneider Electric EOCR protection relay for motor protection. It is not a motor circuit breaker. For replacement or new selection, compare the complete reference, control supply, connection arrangement and version-specific protection settings before approving a unit for your application.",
+    "sell_price": 540,
+    "overview_ru": "При закупке Schneider Electric 3DM2-WRDUWZ важно сначала определить роль устройства: это реле защиты двигателя EOCR, а не автоматический выключатель. Для подбора нового устройства или замены нужны полная маркировка, параметры питания цепи управления и требования к защите. Диапазон тока следует сверять по документации именно предлагаемого исполнения, а не по общему названию серии.",
+    "price_source": "erp:reference",
+    "meta_description": "Review Schneider Electric 3DM2-WRDUWZ identification, control supply and protection-setting requirements. Send nameplate details for selection and quotation.",
+    "meta_description_ru": "Подбор 3DM2-WRDUWZ: сверка полного обозначения, питания цепи управления и версии документации. Для запроса цены подготовьте фото шильдика и данные двигателя.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {
