@@ -1974,18 +1974,34 @@ const PRODUCTS = [
     "cat": "controllers",
     "faq": [
       {
-        "a": "LS Electric's XGT series — it's a positioning expansion module, not a standalone controller.",
-        "q": "What PLC series does the XGF-PD4H fit?"
+        "a": "No. It is an XGT positioning module used within a suitable PLC configuration.",
+        "q": "Is the XGF-PD4H a PLC CPU?"
       },
       {
-        "a": "Yes, in stock, genuine LS Electric, ships within 24 hours.",
-        "q": "Is this in stock and genuine LS Electric?"
+        "a": "The complete model is XGF-PD4H, with four axes and line driver pulse output.",
+        "q": "What are its key identification points?"
+      },
+      {
+        "a": "It describes the maximum output pulse rate, not guaranteed machine performance.",
+        "q": "What does 4 Mpps describe?"
+      },
+      {
+        "a": "No. Check the output interface, CPU, firmware, wiring and project requirements as well.",
+        "q": "Can I order by axis count alone?"
+      },
+      {
+        "a": "The available supply scope has not been established. Request an itemized quotation.",
+        "q": "Are cables and connectors included?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide XGF-PD4H, quantity, destination and the relevant system information.",
+        "q": "How do I request a quote?"
       }
     ],
-    "spec": "Positioning module, line-drive differential pulse output, 4-axis, UL/CE/KC, Made in Korea",
+    "spec": "XGT four-axis positioning module with line driver pulse output up to 4 Mpps; verify CPU, drive interface and wiring before selection.",
     "brand": "LS Electric",
     "model": "XGF-PD4H",
-    "photo": "XGF-PD4H.jpg",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2f7009a7b3f540c9b13bc8ae0d2d8c33.jpg",
     "specs": [
       [
         "Type",
@@ -2015,7 +2031,9 @@ const PRODUCTS = [
     "series": "XGT",
     "status": "instock",
     "linkedin": "XGF-PD4H.png",
+    "overview": "The LS Electric XGF-PD4H is a four-axis positioning module for XGT PLC configurations. It provides line driver pulse output up to 4 Mpps for compatible drive interfaces. Use this page to identify the module and prepare a selection inquiry; confirm the CPU, firmware, wiring and required accessories before ordering.",
     "sell_price": 920.84,
+    "overview_ru": "LS Electric XGF-PD4H — модуль позиционирования серии XGT для управления четырьмя осями. Он формирует импульсные команды через интерфейс Line Driver с частотой до 4 Mpps. Модуль рассматривают для совместимой конфигурации ПЛК и приводов. Перед заказом необходимо проверить модель CPU, версии программного обеспечения, электрический интерфейс и схему подключения оборудования.",
     "applications": [
       {
         "desc": "4-axis line-drive differential pulse output module for coordinating multiple stepper/servo axes from an LS Electric XGT PLC.",
@@ -2024,6 +2042,8 @@ const PRODUCTS = [
       }
     ],
     "price_source": "ebay_ref",
+    "meta_description": "Review the LS Electric XGF-PD4H: four axes, line driver pulse output up to 4 Mpps. Check CPU versions, drive interface and wiring before requesting a quote.",
+    "meta_description_ru": "XGF-PD4H серии XGT: 4 оси, выход Line Driver до 4 Mpps. Проверьте версию CPU, интерфейс привода и подключение перед заказом.",
     "sell_price_currency": "USD"
   },
   {

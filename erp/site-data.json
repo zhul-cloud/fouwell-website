@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-05T02:54:21.499307700Z",
-  "release": "WP20261205004",
+  "generatedAt": "2026-12-05T06:51:47.492937021Z",
+  "release": "WP20261205005",
   "products": [
     {
       "cat": "controllers",
@@ -3184,19 +3184,35 @@
       "cat": "controllers",
       "faq": [
         {
-          "a": "LS Electric's XGT series — it's a positioning expansion module, not a standalone controller.",
-          "q": "What PLC series does the XGF-PD4H fit?"
+          "a": "No. It is an XGT positioning module used within a suitable PLC configuration.",
+          "q": "Is the XGF-PD4H a PLC CPU?"
         },
         {
-          "a": "Yes, in stock, genuine LS Electric, ships within 24 hours.",
-          "q": "Is this in stock and genuine LS Electric?"
+          "a": "The complete model is XGF-PD4H, with four axes and line driver pulse output.",
+          "q": "What are its key identification points?"
+        },
+        {
+          "a": "It describes the maximum output pulse rate, not guaranteed machine performance.",
+          "q": "What does 4 Mpps describe?"
+        },
+        {
+          "a": "No. Check the output interface, CPU, firmware, wiring and project requirements as well.",
+          "q": "Can I order by axis count alone?"
+        },
+        {
+          "a": "The available supply scope has not been established. Request an itemized quotation.",
+          "q": "Are cables and connectors included?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide XGF-PD4H, quantity, destination and the relevant system information.",
+          "q": "How do I request a quote?"
         }
       ],
       "slug": "ls-electric-xgt-xgf-pd4h",
-      "spec": "Positioning module, line-drive differential pulse output, 4-axis, UL/CE/KC, Made in Korea",
+      "spec": "XGT four-axis positioning module with line driver pulse output up to 4 Mpps; verify CPU, drive interface and wiring before selection.",
       "brand": "LS Electric",
       "model": "XGF-PD4H",
-      "photo": "XGF-PD4H.jpg",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2f7009a7b3f540c9b13bc8ae0d2d8c33.jpg",
       "specs": [
         [
           "Type",
@@ -3225,50 +3241,97 @@
       ],
       "photos": [
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_01.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2f7009a7b3f540c9b13bc8ae0d2d8c33.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_02.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/7904cefb5f5347fd91646a4bdb6f0327.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_03.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/e85aa50b1cca46e1bbf3a9e951b776c4.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_04.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/f32eb4d11774449c9fe161f5644363d8.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_05.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/10abf88bbd6748eb9be489ebc7b320c2.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_06.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/shared/product/ls-electric/xgf-pd4h/2cf0122a5a5943c69d7bd6117668d5b9.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_07.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10967.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/XGF-PD4H/photos/XGF-PD4H_08.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10966.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10965.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10964.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10963.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10962.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10961.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/10960.jpg",
           "tag": "Photo"
         }
       ],
       "series": "XGT",
       "status": "instock",
-      "videos": [
-        {
-          "src": "/assets/videos/XGF-PD4H.mp4",
-          "title": "The Axis They Couldnt Find"
-        }
-      ],
-      "release": "WP20261129003",
-      "spec_ru": "Модуль позиционирования, дифференциальный импульсный выход line-drive, 4 оси, UL/CE/KC, производство Корея",
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это четырехосевой модуль позиционирования LS Electric серии XGT, а не CPU ПЛК.",
+            "q": "Что представляет собой XGF-PD4H?"
+          },
+          {
+            "a": "Импульсный выход Line Driver; необходимо проверить совместимость входа привода.",
+            "q": "Какой интерфейс используется?"
+          },
+          {
+            "a": "Это максимальная частота выходных импульсов, а не гарантированная скорость механизма.",
+            "q": "Что означает 4 Mpps?"
+          },
+          {
+            "a": "Нет. Требуется проверка полного обозначения, интерфейса, подключения и проекта.",
+            "q": "Можно ли заменить им любой четырехосевой модуль?"
+          },
+          {
+            "a": "Подтвержденной комплектации пока нет; запросите перечень включенных компонентов.",
+            "q": "Входят ли разъемы в поставку?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и отправьте модель XGF-PD4H, количество, данные системы и адрес доставки.",
+            "q": "Как запросить коммерческое предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Модуль позиционирования XGT на 4 оси с импульсным выходом Line Driver до 4 Mpps; перед подбором проверьте CPU, интерфейс привода и схему подключения.",
       "linkedin": "XGF-PD4H.png",
+      "overview": "The LS Electric XGF-PD4H is a four-axis positioning module for XGT PLC configurations. It provides line driver pulse output up to 4 Mpps for compatible drive interfaces. Use this page to identify the module and prepare a selection inquiry; confirm the CPU, firmware, wiring and required accessories before ordering.",
       "sell_price": 920.84,
+      "overview_ru": "LS Electric XGF-PD4H — модуль позиционирования серии XGT для управления четырьмя осями. Он формирует импульсные команды через интерфейс Line Driver с частотой до 4 Mpps. Модуль рассматривают для совместимой конфигурации ПЛК и приводов. Перед заказом необходимо проверить модель CPU, версии программного обеспечения, электрический интерфейс и схему подключения оборудования.",
       "applications": [
         {
           "desc": "4-axis line-drive differential pulse output module for coordinating multiple stepper/servo axes from an LS Electric XGT PLC.",
@@ -3277,7 +3340,10 @@
         }
       ],
       "price_source": "ebay_ref",
-      "sell_price_currency": "USD"
+      "meta_description": "Review the LS Electric XGF-PD4H: four axes, line driver pulse output up to 4 Mpps. Check CPU versions, drive interface and wiring before requesting a quote.",
+      "meta_description_ru": "XGF-PD4H серии XGT: 4 оси, выход Line Driver до 4 Mpps. Проверьте версию CPU, интерфейс привода и подключение перед заказом.",
+      "sell_price_currency": "USD",
+      "release": "WP20261205005"
     },
     {
       "cat": "drives",
@@ -14224,12 +14290,12 @@
           }
         ]
       },
+      "release": "WP20261205004",
       "spec_ru": "Запрошен Siemens 6ED1052-1CC01-0BA0 категории CPU ПЛК / контроллер со встроенными функциями; точное исполнение и электрические параметры требуют подтверждения.",
       "overview": "Siemens 6ED1052-1CC01-0BA0 is the reference supplied for a PLC CPU / integrated controller inquiry. Exact product identity and specifications require confirmation. For procurement or replacement assessment, send a clear nameplate photograph, the original order reference and your electrical requirements before selecting a unit or accepting an alternative.",
       "overview_ru": "Обозначение Siemens 6ED1052-1CC01-0BA0 указано в запросе на CPU ПЛК или контроллер со встроенными функциями. Точное исполнение и характеристики пока не подтверждены. Перед закупкой или согласованием замены необходимо сверить полный артикул по шильдику, подготовить исходную документацию, требования к подключению и количество. Данные похожих модификаций нельзя автоматически переносить на этот запрос.",
       "meta_description": "Request Siemens 6ED1052-1CC01-0BA0 identification review. Send nameplate photos, electrical requirements and quantity before selecting a replacement.",
-      "meta_description_ru": "Проверка обозначения Siemens 6ED1052-1CC01-0BA0 перед закупкой. Подготовьте фото шильдика, требования к подключению и количество.",
-      "release": "WP20261205004"
+      "meta_description_ru": "Проверка обозначения Siemens 6ED1052-1CC01-0BA0 перед закупкой. Подготовьте фото шильдика, требования к подключению и количество."
     },
     {
       "cat": "drives",

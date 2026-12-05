@@ -111,7 +111,6 @@ const PRODUCT_VIDEOS = {
   "VHS10M01171I21": [{"src":"/assets/videos/VHS10M01171I21.mp4","title":"Flow Switch Walkthrough"}],
   "WDJ36-II": [{"src":"/assets/videos/WDJ36-II.mp4","title":"One Spec Doesnt Fit All"}],
   "X-PK506": [{"src":"/assets/videos/X-PK506.mp4","title":"Nameplate Verified"}],
-  "XGF-PD4H": [{"src":"/assets/videos/XGF-PD4H.mp4","title":"The Axis They Couldnt Find"}],
   "XS512BLPAL5": [{"src":"/assets/videos/XS512BLPAL5.mp4","title":"Nameplate Verified"}],
   "XTCE250L22C": [{"src":"/assets/videos/XTCE250L22C.mp4","title":"Control Supply"}],
   "iSV2-CAN8075V48G": [{"src":"/assets/videos/iSV2-CAN8075V48G.mp4","title":"Model and Interface Check"}],
