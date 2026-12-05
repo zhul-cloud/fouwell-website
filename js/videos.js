@@ -133,4 +133,5 @@ const PRODUCT_VIDEOS = {
   "LX5S-1412MR-A": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx5s-1412mr-a/9964.mp4","title":"WECON LX5S-1412MR-A"}],
   "GMC-32": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-gmc-32/9962.mp4","title":"LS Electric GMC-32"}],
   "TTM-214-PR-M-L": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/toho-electronics-ttm-214-pr-m-l/9960.mp4","title":"Toho Electronics TTM-214-PR-M-L"}],
+  "LX3V-4AD": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-4ad/9958.mp4","title":"WECON LX3V-4AD"}],
 };

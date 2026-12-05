@@ -7214,6 +7214,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It receives analog input signals and converts them into data for a suitable PLC system.",
+        "q": "What does LX3V-4AD do?"
+      },
+      {
+        "a": "No. It identifies an expansion module that requires an appropriate main unit.",
+        "q": "Does the model name identify a standalone CPU?"
+      },
+      {
+        "a": "Verify its electrical range, source-power arrangement, terminal connections and channel settings against the manufacturer's instructions.",
+        "q": "What should I check before connecting a signal?"
+      },
+      {
+        "a": "Do not assume so. Review the hardware version, input configuration and data scaling before reuse.",
+        "q": "Can I retain the existing program unchanged?"
+      },
+      {
+        "a": "No. Confirm availability, condition, delivery and other commercial terms in the quotation.",
+        "q": "Are stock and delivery guaranteed by this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit LX3V-4AD, quantity, destination, CPU model and any replacement-version requirements.",
+        "q": "How do I request a quote?"
+      }
+    ],
+    "spec": "WECON LX3V-4AD four-channel analog input expansion module for LX3V systems; verify the CPU, wiring, channel settings and hardware version.",
+    "brand": "WECON",
+    "model": "LX3V-4AD",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-4ad/9397.jpg",
+    "series": "LX3V",
+    "status": "instock",
+    "overview": "The WECON LX3V-4AD is an analog input expansion module for a suitable LX3V PLC system. It receives external analog signals for use in the controller program. Before selecting a unit for integration or replacement, verify the main-unit model, signal requirements, terminal connections and hardware version.",
+    "sell_price": 61.72,
+    "overview_ru": "WECON LX3V-4AD предназначен для приёма аналоговых сигналов в совместимой системе ПЛК LX3V. Это модуль расширения, а не отдельный контроллер. При подборе для нового проекта или замены сначала уточните модель основного блока, параметры сигналов, схему подключения и аппаратную версию. Совпадение обозначения само по себе не подтверждает возможность переноса настроек без проверки.",
+    "price_source": "erp:quote",
+    "meta_description": "Explore the WECON LX3V-4AD analog input module. Check channel configuration, PLC compatibility and documentation before requesting a quote.",
+    "meta_description_ru": "Модуль WECON LX3V-4AD: аналоговый ввод для ПЛК. Проверьте конфигурацию каналов, совместимость и документацию перед запросом предложения.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {
