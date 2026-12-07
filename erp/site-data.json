@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-05T07:07:40.933527805Z",
-  "release": "WP20261205007",
+  "generatedAt": "2026-12-07T03:05:13.132708578Z",
+  "release": "WP20261207001",
   "products": [
     {
       "cat": "controllers",
@@ -14368,6 +14368,7 @@
           }
         ]
       },
+      "release": "WP20261205007",
       "spec_ru": "Цифровое реле защиты двигателя EOCR с оконным подключением; перед заказом необходимо проверить исполнение и требуемые настройки защиты.",
       "overview": "The 3DM2-WRDUWZ is a Schneider Electric EOCR protection relay for motor protection. It is not a motor circuit breaker. For replacement or new selection, compare the complete reference, control supply, connection arrangement and version-specific protection settings before approving a unit for your application.",
       "sell_price": 540,
@@ -14375,8 +14376,7 @@
       "price_source": "erp:reference",
       "meta_description": "Review Schneider Electric 3DM2-WRDUWZ identification, control supply and protection-setting requirements. Send nameplate details for selection and quotation.",
       "meta_description_ru": "Подбор 3DM2-WRDUWZ: сверка полного обозначения, питания цепи управления и версии документации. Для запроса цены подготовьте фото шильдика и данные двигателя.",
-      "sell_price_currency": "USD",
-      "release": "WP20261205007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -14474,6 +14474,111 @@
       "meta_description": "Review Mitsubishi Electric FR-F840-11K-1 specifications, duty selection and procurement checks. Send the full model and motor details for an inquiry.",
       "meta_description_ru": "Проверьте модель FR-F840-11K-1, режим нагрузки и данные двигателя перед заказом. Отправьте шильдик и требования к поставке для согласования.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "Danfoss 034G2001, type ETS 250.",
+          "q": "What is the complete requested reference?"
+        },
+        {
+          "a": "The historical ordering table lists 35 × 35 mm ODF, also shown as 1 3/8 × 1 3/8 in.",
+          "q": "Which connection option does it identify?"
+        },
+        {
+          "a": "Do not assume this. Provide the driver reference and verify its suitability for the valve configuration.",
+          "q": "Can I use any ETS 250 driver?"
+        },
+        {
+          "a": "No. The complete old code, connections, driver and operating requirements are needed.",
+          "q": "Can you confirm a replacement from the type name alone?"
+        },
+        {
+          "a": "Availability, offered condition and delivery must be confirmed in a quotation; this page does not promise stock.",
+          "q": "Is the valve currently available?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide 034G2001, quantity, destination and the relevant technical details.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "danfoss-034g2001",
+      "spec": "Danfoss 034G2001, ETS 250 electric expansion valve with 35 × 35 mm (1 3/8 × 1 3/8 in.) ODF connections.",
+      "brand": "Danfoss",
+      "model": "034G2001",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9904.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9904.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9903.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9902.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9901.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9900.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9899.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/11438.mp4",
+          "title": "Danfoss 034G2001"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Полный код Danfoss 034G2001; тип клапана — ETS 250.",
+            "q": "Какой код необходимо указать в заказе?"
+          },
+          {
+            "a": "В исторической таблице указаны ODF 35 × 35 мм, или 1 3/8 × 1 3/8 дюйма.",
+            "q": "Какие соединения предусмотрены?"
+          },
+          {
+            "a": "Нет. Нужны данные о хладагенте, производительности, температурах, перепаде давления и драйвере.",
+            "q": "Можно ли выбрать клапан только по диаметру?"
+          },
+          {
+            "a": "Это нельзя подтвердить только по названию. Необходимо сравнить полные коды и параметры исполнения.",
+            "q": "Другой ETS 250 будет прямой заменой?"
+          },
+          {
+            "a": "Нет. Состояние, комплектация, наличие, срок и гарантийные условия уточняются при запросе предложения.",
+            "q": "Подтверждены ли наличие и срок поставки?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и передайте код 034G2001, количество, пункт назначения и параметры системы.",
+            "q": "Как отправить запрос поставщику?"
+          }
+        ]
+      },
+      "spec_ru": "Danfoss 034G2001, электронный расширительный клапан ETS 250, соединения ODF 35 × 35 мм (1 3/8 × 1 3/8 дюйма).",
+      "overview": "Danfoss 034G2001 is the ETS 250 electric expansion valve version listed with 35 × 35 mm ODF connections. It is intended for evaporator liquid injection in refrigeration and air-conditioning systems. For a replacement or new selection, check the complete order code, refrigerant, operating conditions and driver before approving the purchase.",
+      "sell_price": 609.16,
+      "overview_ru": "Danfoss 034G2001 — исполнение электронного расширительного клапана ETS 250 с соединениями ODF 35 × 35 мм. Клапан предназначен для регулирования подачи жидкого хладагента в испаритель холодильной системы или установки кондиционирования. При подборе запасной части необходимо сверить полный код заказа, параметры контура и драйвер: совпадения названия ETS 250 недостаточно для подтверждения взаимозаменяемости.",
+      "price_source": "erp:quote",
+      "meta_description": "Identify Danfoss 034G2001 ETS 250 with 35 x 35 mm ODF connections. Review selection checks and send your refrigerant, operating conditions and quantity for inquiry.",
+      "meta_description_ru": "Клапан Danfoss 034G2001 ETS 250 с соединениями ODF 35 × 35 мм. Проверьте код заказа, условия работы и драйвер; укажите количество для запроса предложения.",
+      "sell_price_currency": "USD",
+      "release": "WP20261207001"
     },
     {
       "cat": "spares",

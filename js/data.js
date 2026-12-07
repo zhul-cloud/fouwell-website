@@ -7482,6 +7482,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "Danfoss 034G2001, type ETS 250.",
+        "q": "What is the complete requested reference?"
+      },
+      {
+        "a": "The historical ordering table lists 35 × 35 mm ODF, also shown as 1 3/8 × 1 3/8 in.",
+        "q": "Which connection option does it identify?"
+      },
+      {
+        "a": "Do not assume this. Provide the driver reference and verify its suitability for the valve configuration.",
+        "q": "Can I use any ETS 250 driver?"
+      },
+      {
+        "a": "No. The complete old code, connections, driver and operating requirements are needed.",
+        "q": "Can you confirm a replacement from the type name alone?"
+      },
+      {
+        "a": "Availability, offered condition and delivery must be confirmed in a quotation; this page does not promise stock.",
+        "q": "Is the valve currently available?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide 034G2001, quantity, destination and the relevant technical details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Danfoss 034G2001, ETS 250 electric expansion valve with 35 × 35 mm (1 3/8 × 1 3/8 in.) ODF connections.",
+    "brand": "Danfoss",
+    "model": "034G2001",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/9904.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Danfoss 034G2001 is the ETS 250 electric expansion valve version listed with 35 × 35 mm ODF connections. It is intended for evaporator liquid injection in refrigeration and air-conditioning systems. For a replacement or new selection, check the complete order code, refrigerant, operating conditions and driver before approving the purchase.",
+    "sell_price": 609.16,
+    "overview_ru": "Danfoss 034G2001 — исполнение электронного расширительного клапана ETS 250 с соединениями ODF 35 × 35 мм. Клапан предназначен для регулирования подачи жидкого хладагента в испаритель холодильной системы или установки кондиционирования. При подборе запасной части необходимо сверить полный код заказа, параметры контура и драйвер: совпадения названия ETS 250 недостаточно для подтверждения взаимозаменяемости.",
+    "price_source": "erp:quote",
+    "meta_description": "Identify Danfoss 034G2001 ETS 250 with 35 x 35 mm ODF connections. Review selection checks and send your refrigerant, operating conditions and quantity for inquiry.",
+    "meta_description_ru": "Клапан Danfoss 034G2001 ETS 250 с соединениями ODF 35 × 35 мм. Проверьте код заказа, условия работы и драйвер; укажите количество для запроса предложения.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
