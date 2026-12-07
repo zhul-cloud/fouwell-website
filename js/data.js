@@ -7687,6 +7687,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "A Siemens SINAMICS V90 PROFINET servo drive.",
+        "q": "What does this order number identify?"
+      },
+      {
+        "a": "0.75 kW and FSC.",
+        "q": "What are the documented power and frame?"
+      },
+      {
+        "a": "No. They describe the drive body in width, height and depth.",
+        "q": "Are the listed dimensions for shipping?"
+      },
+      {
+        "a": "Compare the complete order number, motor, supply, feedback, firmware and controller project; do not rely only on power.",
+        "q": "How do I check replacement suitability?"
+      },
+      {
+        "a": "No. Availability, condition, accessories, delivery and warranty are quotation-specific.",
+        "q": "Does the page confirm stock or warranty?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the full model, required quantity and configuration information.",
+        "q": "How do I enquire through Fouwell?"
+      }
+    ],
+    "spec": "SINAMICS V90 PROFINET servo drive, 0.75 kW, frame FSC; body dimensions 80 × 170 × 195 mm (W × H × D).",
+    "brand": "Siemens",
+    "model": "6SL3210-5FB10-8UF0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11502.jpg",
+    "series": "SINAMICS V90",
+    "status": "instock",
+    "overview": "The Siemens 6SL3210-5FB10-8UF0 is a SINAMICS V90 PROFINET servo drive rated at 0.75 kW in frame FSC. It is a drive component, not a PLC. Evaluate it for a compatible servo system by checking the motor, supply, controller configuration and actual nameplate before ordering.",
+    "sell_price": 131.45,
+    "overview_ru": "Siemens 6SL3210-5FB10-8UF0 — сервопривод SINAMICS V90 с интерфейсом PROFINET, номинальной мощностью 0,75 кВт и типоразмером FSC. Это приводной компонент, а не ПЛК. При подборе для существующей машины необходимо сверить полный артикул, данные двигателя, питание, версию прошивки и конфигурацию контроллера; одной мощности недостаточно для подтверждения взаимозаменяемости.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 PROFINET servo drive, 0.75 kW, FSC. Check supply, motor and controller details before requesting a quote.",
+    "meta_description_ru": "Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 с PROFINET, 0,75 кВт, габарит FSC. Сверьте питание, двигатель и контроллер перед запросом предложения.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

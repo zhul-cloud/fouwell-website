@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-07T07:04:35.989111981Z",
-  "release": "WP20261207005",
+  "generatedAt": "2026-12-07T09:07:48.313478923Z",
+  "release": "WP20261207006",
   "products": [
     {
       "cat": "controllers",
@@ -14675,6 +14675,7 @@
           }
         ]
       },
+      "release": "WP20261207005",
       "spec_ru": "Weintek MT6071iP: HMI с экраном 7 дюймов, разрешением 800 x 480 и последовательными интерфейсами; версию оборудования и проект необходимо проверить.",
       "overview": "The Weintek MT6071iP is an iP-series human-machine interface for operator-display tasks. It is a candidate for projects needing a touch interface and a supported serial controller connection. Before ordering, verify the hardware revision, installation requirements and application project; a matching model name alone does not establish machine compatibility.",
       "sell_price": 72.14,
@@ -14682,8 +14683,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review the Weintek MT6071iP HMI: display, serial interfaces and panel cutout. Confirm hardware revision and application project before ordering.",
       "meta_description_ru": "Подбор Weintek MT6071iP: характеристики экрана, интерфейсы и монтаж. Перед заказом согласуйте аппаратную версию и проект.",
-      "sell_price_currency": "USD",
-      "release": "WP20261207005"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -14991,6 +14991,105 @@
       "meta_description": "Review Norgren 0880313 identification, connection checks and replacement requirements. Send nameplate photos and operating details for a configuration-specific quote.",
       "meta_description_ru": "Подбор Norgren 0880313: идентификация, проверка присоединения и условий замены. Отправьте фото шильдика и рабочие параметры для уточнения исполнения.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "A Siemens SINAMICS V90 PROFINET servo drive.",
+          "q": "What does this order number identify?"
+        },
+        {
+          "a": "0.75 kW and FSC.",
+          "q": "What are the documented power and frame?"
+        },
+        {
+          "a": "No. They describe the drive body in width, height and depth.",
+          "q": "Are the listed dimensions for shipping?"
+        },
+        {
+          "a": "Compare the complete order number, motor, supply, feedback, firmware and controller project; do not rely only on power.",
+          "q": "How do I check replacement suitability?"
+        },
+        {
+          "a": "No. Availability, condition, accessories, delivery and warranty are quotation-specific.",
+          "q": "Does the page confirm stock or warranty?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and send the full model, required quantity and configuration information.",
+          "q": "How do I enquire through Fouwell?"
+        }
+      ],
+      "slug": "siemens-sinamics-v90-6sl3210-5fb10-8uf0",
+      "spec": "SINAMICS V90 PROFINET servo drive, 0.75 kW, frame FSC; body dimensions 80 × 170 × 195 mm (W × H × D).",
+      "brand": "Siemens",
+      "model": "6SL3210-5FB10-8UF0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11502.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11502.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11500.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11499.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11498.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11497.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11496.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "SINAMICS V90",
+      "status": "instock",
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это сервопривод Siemens SINAMICS V90 с PROFINET, а не ПЛК.",
+            "q": "Что представляет собой 6SL3210-5FB10-8UF0?"
+          },
+          {
+            "a": "В официальной таблице указана номинальная мощность 0,75 кВт и типоразмер FSC.",
+            "q": "Какая мощность указана для модели?"
+          },
+          {
+            "a": "Это ширина, высота и глубина корпуса, а не упаковки.",
+            "q": "Как понимать размеры 80 × 170 × 195 мм?"
+          },
+          {
+            "a": "Без проверки нельзя. Нужны полный артикул, параметры двигателя, питание, обратная связь, прошивка и конфигурация контроллера.",
+            "q": "Можно ли заменить другой привод V90 той же мощности?"
+          },
+          {
+            "a": "Нет. Состояние, комплектация, наличие, сроки и гарантия уточняются в коммерческом предложении.",
+            "q": "Подтверждены ли наличие и условия поставки?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полный артикул, количество и данные оборудования.",
+            "q": "Как направить запрос Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "SINAMICS V90 с PROFINET, 0,75 кВт, типоразмер FSC; размеры корпуса 80 × 170 × 195 мм (ширина × высота × глубина).",
+      "overview": "The Siemens 6SL3210-5FB10-8UF0 is a SINAMICS V90 PROFINET servo drive rated at 0.75 kW in frame FSC. It is a drive component, not a PLC. Evaluate it for a compatible servo system by checking the motor, supply, controller configuration and actual nameplate before ordering.",
+      "sell_price": 131.45,
+      "overview_ru": "Siemens 6SL3210-5FB10-8UF0 — сервопривод SINAMICS V90 с интерфейсом PROFINET, номинальной мощностью 0,75 кВт и типоразмером FSC. Это приводной компонент, а не ПЛК. При подборе для существующей машины необходимо сверить полный артикул, данные двигателя, питание, версию прошивки и конфигурацию контроллера; одной мощности недостаточно для подтверждения взаимозаменяемости.",
+      "price_source": "erp:quote",
+      "meta_description": "Review Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 PROFINET servo drive, 0.75 kW, FSC. Check supply, motor and controller details before requesting a quote.",
+      "meta_description_ru": "Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 с PROFINET, 0,75 кВт, габарит FSC. Сверьте питание, двигатель и контроллер перед запросом предложения.",
+      "sell_price_currency": "USD",
+      "release": "WP20261207006"
     },
     {
       "cat": "spares",
