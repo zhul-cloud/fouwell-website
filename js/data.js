@@ -7485,6 +7485,44 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It is a WECON HMI touch panel; the manufacturer styles the base model PI3070ig.",
+        "q": "What is PI3070IG?"
+      },
+      {
+        "a": "Compare the complete suffix, mounting dimensions, connections, controller protocol and project migration requirements.",
+        "q": "What matters most for a replacement?"
+      },
+      {
+        "a": "The checked official specifications say they cannot be used simultaneously.",
+        "q": "Can USB Host and Client operate together?"
+      },
+      {
+        "a": "No such equivalence should be assumed. Confirm the required functions against the proposed configuration.",
+        "q": "Does the base model provide every -C cloud function?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the nameplate, quantity, destination and technical requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "7-inch resistive HMI, 800 x 480 pixels, 128 MB Flash / 128 MB RAM; rated 24V DC, 12–28V DC input.",
+    "brand": "WECON",
+    "model": "PI3070IG",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3070ig/9337.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The WECON PI3070IG is a 7-inch HMI operator panel for evaluating equipment-interface requirements. Its selection starts with the exact model suffix, connected controller and existing project. Check panel fit, supply conditions and communication compatibility before ordering; do not assume that wireless or cloud-data functions are included in the base model.",
+    "sell_price": 70.53,
+    "overview_ru": "WECON PI3070IG — сенсорная панель оператора для оценки задач визуализации и управления интерфейсом оборудования. При подборе важны полная маркировка, подключаемый контроллер и исходный проект. Перед заказом проверьте монтажный вырез, питание и протокол обмена. Наличие беспроводной связи и облачных функций нельзя определять только по названию семейства: требуется проверка конкретного исполнения.",
+    "price_source": "erp:quote",
+    "meta_description": "Review WECON PI3070IG HMI specifications, panel fit and suffix differences. Send your nameplate and project requirements to request a quote.",
+    "meta_description_ru": "Параметры WECON PI3070IG, проверка монтажа и исполнения. Отправьте фото шильдика и требования проекта для подбора и запроса цены.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {
