@@ -141,4 +141,5 @@ const PRODUCT_VIDEOS = {
   "0880313": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/11436.mp4","title":"Norgren 0880313"}],
   "PI3102ig‑C (WIFI)": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9529.mp4","title":"WECON PI3102ig‑C (WIFI)"}],
   "PI3070IG": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3070ig/9854.mp4","title":"WECON PI3070IG"}],
+  "MT6071iP": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9527.mp4","title":"Weintek MT6071iP"}],
 };

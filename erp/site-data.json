@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-07T06:33:03.651154484Z",
-  "release": "WP20261207004",
+  "generatedAt": "2026-12-07T07:04:35.989111981Z",
+  "release": "WP20261207005",
   "products": [
     {
       "cat": "controllers",
@@ -14570,6 +14570,7 @@
           }
         ]
       },
+      "release": "WP20261207004",
       "spec_ru": "Резистивная HMI-панель 7 дюймов, 800 x 480 пикселей, Flash и RAM по 128 МБ; питание 24 В DC, допустимый вход 12–28 В DC.",
       "overview": "The WECON PI3070IG is a 7-inch HMI operator panel for evaluating equipment-interface requirements. Its selection starts with the exact model suffix, connected controller and existing project. Check panel fit, supply conditions and communication compatibility before ordering; do not assume that wireless or cloud-data functions are included in the base model.",
       "sell_price": 70.53,
@@ -14577,8 +14578,112 @@
       "price_source": "erp:quote",
       "meta_description": "Review WECON PI3070IG HMI specifications, panel fit and suffix differences. Send your nameplate and project requirements to request a quote.",
       "meta_description_ru": "Параметры WECON PI3070IG, проверка монтажа и исполнения. Отправьте фото шильдика и требования проекта для подбора и запроса цены.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "hmi",
+      "faq": [
+        {
+          "a": "Record the full MT6071iP model and hardware revision from the actual unit.",
+          "q": "What should I identify first?"
+        },
+        {
+          "a": "The reviewed model specifications list Ethernet as N/A. Do not assume another iP model's ports apply.",
+          "q": "Does this model have Ethernet?"
+        },
+        {
+          "a": "Reuse requires review of the project, software version, controller settings and access permissions; it is not guaranteed by model identity.",
+          "q": "Can an existing project be reused?"
+        },
+        {
+          "a": "This is unverified. Define the application and require written confirmation of the delivered files and tests.",
+          "q": "Is a preloaded machine application included?"
+        },
+        {
+          "a": "Condition, availability, price, delivery, warranty and any programming service scope must be agreed for the actual offer.",
+          "q": "What commercial details need confirmation?"
+        },
+        {
+          "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide MT6071iP, quantity, destination, label photos and application requirements.",
+          "q": "How do I request a quote from Fouwell?"
+        }
+      ],
+      "slug": "weintek-ip-series-mt6071ip",
+      "spec": "Weintek MT6071iP HMI with a 7-inch 800 x 480 display and serial interfaces; verify hardware revision and application-project requirements.",
+      "brand": "Weintek",
+      "model": "MT6071iP",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9508.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9508.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9507.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9506.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9502.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9501.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9500.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "iP Series",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/weintek-ip-series-mt6071ip/9527.mp4",
+          "title": "Weintek MT6071iP"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Сверьте MT6071iP и аппаратную версию с шильдиком фактического устройства, а не только с названием объявления.",
+            "q": "Как проверить модель панели?"
+          },
+          {
+            "a": "Нет такого подтверждения. Нужны точная модель ПЛК, драйвер, протокол, параметры связи и схема подключения.",
+            "q": "Подойдёт ли панель к любому ПЛК?"
+          },
+          {
+            "a": "Проверьте данные шильдика и документацию соответствующей аппаратной версии; записи разных документов нельзя считать взаимозаменяемыми.",
+            "q": "Какое питание использовать?"
+          },
+          {
+            "a": "Это не подтверждено. Согласуйте проект, файлы, доступ, права использования и испытания до заказа.",
+            "q": "Поставляется ли программа для моей машины?"
+          },
+          {
+            "a": "Нет. Дополнительно проверяют питание, распиновку, связь, проект и требуемые функции.",
+            "q": "Достаточно ли совпадения монтажного выреза для замены?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте модель, количество, адрес доставки, фото шильдика и требования к приложению.",
+            "q": "Как отправить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Weintek MT6071iP: HMI с экраном 7 дюймов, разрешением 800 x 480 и последовательными интерфейсами; версию оборудования и проект необходимо проверить.",
+      "overview": "The Weintek MT6071iP is an iP-series human-machine interface for operator-display tasks. It is a candidate for projects needing a touch interface and a supported serial controller connection. Before ordering, verify the hardware revision, installation requirements and application project; a matching model name alone does not establish machine compatibility.",
+      "sell_price": 72.14,
+      "overview_ru": "Weintek MT6071iP — панель оператора серии iP для задач визуализации и взаимодействия с системой управления. При подборе необходимо проверить поддерживаемое соединение с контроллером, монтаж и аппаратную версию. Для замены установленной панели также нужны сведения о проекте: совпадение модели само по себе не подтверждает совместимость с конкретным станком или машиной.",
+      "price_source": "erp:quote",
+      "meta_description": "Review the Weintek MT6071iP HMI: display, serial interfaces and panel cutout. Confirm hardware revision and application project before ordering.",
+      "meta_description_ru": "Подбор Weintek MT6071iP: характеристики экрана, интерфейсы и монтаж. Перед заказом согласуйте аппаратную версию и проект.",
       "sell_price_currency": "USD",
-      "release": "WP20261207004"
+      "release": "WP20261207005"
     },
     {
       "cat": "drives",
