@@ -138,4 +138,5 @@ const PRODUCT_VIDEOS = {
   "6ED1052-1CC01-0BA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6ed1052-1cc01-0ba0/9711.mp4","title":"Siemens 6ED1052-1CC01-0BA0"}],
   "3DM2-WRDUWZ": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9703.mp4","title":"Schneider Electric 3DM2-WRDUWZ"}],
   "034G2001": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/11438.mp4","title":"Danfoss 034G2001"}],
+  "0880313": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/11436.mp4","title":"Norgren 0880313"}],
 };

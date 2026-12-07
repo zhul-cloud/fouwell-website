@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-07T03:05:13.132708578Z",
-  "release": "WP20261207001",
+  "generatedAt": "2026-12-07T03:28:11.431331194Z",
+  "release": "WP20261207002",
   "products": [
     {
       "cat": "controllers",
@@ -14570,6 +14570,7 @@
           }
         ]
       },
+      "release": "WP20261207001",
       "spec_ru": "Danfoss 034G2001, электронный расширительный клапан ETS 250, соединения ODF 35 × 35 мм (1 3/8 × 1 3/8 дюйма).",
       "overview": "Danfoss 034G2001 is the ETS 250 electric expansion valve version listed with 35 × 35 mm ODF connections. It is intended for evaporator liquid injection in refrigeration and air-conditioning systems. For a replacement or new selection, check the complete order code, refrigerant, operating conditions and driver before approving the purchase.",
       "sell_price": 609.16,
@@ -14577,8 +14578,112 @@
       "price_source": "erp:quote",
       "meta_description": "Identify Danfoss 034G2001 ETS 250 with 35 x 35 mm ODF connections. Review selection checks and send your refrigerant, operating conditions and quantity for inquiry.",
       "meta_description_ru": "Клапан Danfoss 034G2001 ETS 250 с соединениями ODF 35 × 35 мм. Проверьте код заказа, условия работы и драйвер; укажите количество для запроса предложения.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is identified in the supplied information as an 18D pressure switch.",
+          "q": "What is Norgren 0880313?"
+        },
+        {
+          "a": "No. It is the supplied adjustment-range description; actual settings and pressure limits require confirmation.",
+          "q": "Is 0.5–8 bar the verified factory setting?"
+        },
+        {
+          "a": "Not yet. Resolve conflicting descriptions with a drawing or physical verification.",
+          "q": "Can I rely on the supplied G1/4 connection?"
+        },
+        {
+          "a": "First confirm the actual connector and configuration. Series documentation covers different arrangements.",
+          "q": "Can I use a generic 18D wiring diagram?"
+        },
+        {
+          "a": "Provide the original nameplate, port and connector details, medium, required switching/reset pressures and electrical load.",
+          "q": "What is required for a replacement assessment?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit model 0880313, quantity and the configuration details for review.",
+          "q": "How do I request a quote?"
+        }
+      ],
+      "slug": "norgren-0880313",
+      "spec": "Norgren 0880313, supplied as an 18D pressure switch; verify the pressure connection and exact electrical configuration before selection.",
+      "brand": "Norgren",
+      "model": "0880313",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9898.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9898.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9897.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9896.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9895.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9894.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9893.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/11436.mp4",
+          "title": "Norgren 0880313"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "По исходным данным это реле давления Norgren серии 18D.",
+            "q": "Что представляет собой 0880313?"
+          },
+          {
+            "a": "Нет. Это описание диапазона регулировки; фактические точки срабатывания и возврата следует уточнить.",
+            "q": "Означает ли 0.5–8 bar готовую уставку?"
+          },
+          {
+            "a": "Нет. Из-за противоречивых описаний необходим чертёж конкретного исполнения или проверка резьбы.",
+            "q": "Подтверждена ли резьба G1/4?"
+          },
+          {
+            "a": "Только после сравнения присоединения, электрических параметров, материалов и характеристик переключения.",
+            "q": "Можно ли заменить другое реле 18D?"
+          },
+          {
+            "a": "Фото шильдика, порта и разъёма, рабочая среда, уставки, напряжение, нагрузка и необходимая комплектация.",
+            "q": "Какие данные нужны для подбора?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и отправьте обозначение 0880313, количество и сведения для проверки исполнения.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Norgren 0880313: по исходному описанию реле давления серии 18D; перед подбором уточните присоединение и электрическое исполнение.",
+      "overview": "Norgren 0880313 is identified in the supplied product information as an 18D pressure switch. This page supports identification and selection review for pressure-monitoring requirements. Confirm the actual connection, switching settings and electrical configuration before approving a purchase or replacement; the model number alone is not sufficient evidence of compatibility.",
+      "sell_price": 192.37,
+      "overview_ru": "Norgren 0880313 указан в исходных данных как реле давления серии 18D. При закупке важно проверить не только обозначение, но и фактическое исполнение: резьбу, разъём, электрические параметры и точки срабатывания. Эта страница помогает подготовить запрос на подбор; совместимость с установленным оборудованием необходимо подтвердить до заказа.",
+      "price_source": "erp:quote",
+      "meta_description": "Review Norgren 0880313 identification, connection checks and replacement requirements. Send nameplate photos and operating details for a configuration-specific quote.",
+      "meta_description_ru": "Подбор Norgren 0880313: идентификация, проверка присоединения и условий замены. Отправьте фото шильдика и рабочие параметры для уточнения исполнения.",
       "sell_price_currency": "USD",
-      "release": "WP20261207001"
+      "release": "WP20261207002"
     },
     {
       "cat": "spares",

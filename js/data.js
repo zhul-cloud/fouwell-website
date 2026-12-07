@@ -7523,6 +7523,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is identified in the supplied information as an 18D pressure switch.",
+        "q": "What is Norgren 0880313?"
+      },
+      {
+        "a": "No. It is the supplied adjustment-range description; actual settings and pressure limits require confirmation.",
+        "q": "Is 0.5–8 bar the verified factory setting?"
+      },
+      {
+        "a": "Not yet. Resolve conflicting descriptions with a drawing or physical verification.",
+        "q": "Can I rely on the supplied G1/4 connection?"
+      },
+      {
+        "a": "First confirm the actual connector and configuration. Series documentation covers different arrangements.",
+        "q": "Can I use a generic 18D wiring diagram?"
+      },
+      {
+        "a": "Provide the original nameplate, port and connector details, medium, required switching/reset pressures and electrical load.",
+        "q": "What is required for a replacement assessment?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit model 0880313, quantity and the configuration details for review.",
+        "q": "How do I request a quote?"
+      }
+    ],
+    "spec": "Norgren 0880313, supplied as an 18D pressure switch; verify the pressure connection and exact electrical configuration before selection.",
+    "brand": "Norgren",
+    "model": "0880313",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/9898.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Norgren 0880313 is identified in the supplied product information as an 18D pressure switch. This page supports identification and selection review for pressure-monitoring requirements. Confirm the actual connection, switching settings and electrical configuration before approving a purchase or replacement; the model number alone is not sufficient evidence of compatibility.",
+    "sell_price": 192.37,
+    "overview_ru": "Norgren 0880313 указан в исходных данных как реле давления серии 18D. При закупке важно проверить не только обозначение, но и фактическое исполнение: резьбу, разъём, электрические параметры и точки срабатывания. Эта страница помогает подготовить запрос на подбор; совместимость с установленным оборудованием необходимо подтвердить до заказа.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Norgren 0880313 identification, connection checks and replacement requirements. Send nameplate photos and operating details for a configuration-specific quote.",
+    "meta_description_ru": "Подбор Norgren 0880313: идентификация, проверка присоединения и условий замены. Отправьте фото шильдика и рабочие параметры для уточнения исполнения.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
