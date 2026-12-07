@@ -7443,6 +7443,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "hmi",
+    "faq": [
+      {
+        "a": "The requested WECON PI3102ig‑C (WIFI) industrial HMI configuration.",
+        "q": "What does this page identify?"
+      },
+      {
+        "a": "No. Check the complete configuration, mounting drawing, controller connection and project requirements.",
+        "q": "Is screen size alone enough for selection?"
+      },
+      {
+        "a": "Ask the supplier to confirm the relationship to the requested WIFI designation and the offered hardware revision.",
+        "q": "Can the current PI3102ig-C(W) naming be used for procurement?"
+      },
+      {
+        "a": "No direct replacement is verified. Compare electrical, mechanical, software and service requirements first.",
+        "q": "Can I replace a different HMI directly?"
+      },
+      {
+        "a": "A readable nameplate, connectors and installation area help establish the configuration and fit-check requirements.",
+        "q": "What photos are useful?"
+      },
+      {
+        "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide the complete model, quantity, destination and application details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Industrial resistive touchscreen HMI with Ethernet and serial interface options; confirm hardware revision and Wi-Fi configuration.",
+    "brand": "WECON",
+    "model": "PI3102ig‑C (WIFI)",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9509.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The WECON PI3102ig‑C (WIFI) is an industrial touchscreen HMI for operator-interface projects. Its product family provides resistive touch, Ethernet and serial communication options. For a replacement or new installation, confirm the exact wireless version, controller driver, project compatibility and cabinet fit before placing an order.",
+    "sell_price": 176.39,
+    "overview_ru": "WECON PI3102ig‑C (WIFI) — промышленная сенсорная панель оператора для проектов автоматизации. При подборе важны не только дисплей и разъёмы, но и точное исполнение, драйвер контроллера, исходный проект и монтажные условия. Документация семейства описывает резистивный ввод, Ethernet и последовательные интерфейсы; совместимость конкретной поставки следует проверить до оформления заказа.",
+    "price_source": "erp:manual",
+    "meta_description": "Explore the WECON PI3102ig‑C (WIFI) HMI. Review interfaces, mounting requirements and variant identification before requesting a quote.",
+    "meta_description_ru": "Подбор WECON PI3102ig‑C (WIFI): интерфейсы, монтаж и проверка исполнения. Отправьте фото шильдика и данные контроллера для согласования.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {

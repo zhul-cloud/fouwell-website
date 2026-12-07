@@ -139,4 +139,5 @@ const PRODUCT_VIDEOS = {
   "3DM2-WRDUWZ": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-3dm2-wrduwz/9703.mp4","title":"Schneider Electric 3DM2-WRDUWZ"}],
   "034G2001": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/danfoss-034g2001/11438.mp4","title":"Danfoss 034G2001"}],
   "0880313": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/norgren-0880313/11436.mp4","title":"Norgren 0880313"}],
+  "PI3102ig‑C (WIFI)": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9529.mp4","title":"WECON PI3102ig‑C (WIFI)"}],
 };

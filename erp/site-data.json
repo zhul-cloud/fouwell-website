@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-07T03:28:11.431331194Z",
-  "release": "WP20261207002",
+  "generatedAt": "2026-12-07T06:08:40.211028360Z",
+  "release": "WP20261207003",
   "products": [
     {
       "cat": "controllers",
@@ -14379,6 +14379,111 @@
       "sell_price_currency": "USD"
     },
     {
+      "cat": "hmi",
+      "faq": [
+        {
+          "a": "The requested WECON PI3102ig‑C (WIFI) industrial HMI configuration.",
+          "q": "What does this page identify?"
+        },
+        {
+          "a": "No. Check the complete configuration, mounting drawing, controller connection and project requirements.",
+          "q": "Is screen size alone enough for selection?"
+        },
+        {
+          "a": "Ask the supplier to confirm the relationship to the requested WIFI designation and the offered hardware revision.",
+          "q": "Can the current PI3102ig-C(W) naming be used for procurement?"
+        },
+        {
+          "a": "No direct replacement is verified. Compare electrical, mechanical, software and service requirements first.",
+          "q": "Can I replace a different HMI directly?"
+        },
+        {
+          "a": "A readable nameplate, connectors and installation area help establish the configuration and fit-check requirements.",
+          "q": "What photos are useful?"
+        },
+        {
+          "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide the complete model, quantity, destination and application details.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "wecon-pi3102igc-wifi",
+      "spec": "Industrial resistive touchscreen HMI with Ethernet and serial interface options; confirm hardware revision and Wi-Fi configuration.",
+      "brand": "WECON",
+      "model": "PI3102ig‑C (WIFI)",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9509.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9509.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9468.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9467.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9466.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9465.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9464.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3102igc-wifi/9529.mp4",
+          "title": "WECON PI3102ig‑C (WIFI)"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это промышленная сенсорная панель оператора WECON.",
+            "q": "Что представляет собой PI3102ig‑C (WIFI)?"
+          },
+          {
+            "a": "Нет. Необходимо проверить полное обозначение, аппаратную ревизию, интерфейсы и монтаж.",
+            "q": "Можно ли выбирать только по внешнему виду?"
+          },
+          {
+            "a": "Документы показывают связь с исполнением Wi-Fi, но соответствие конкретных заказных позиций должен подтвердить поставщик.",
+            "q": "Обозначения WIFI и (W) полностью взаимозаменяемы?"
+          },
+          {
+            "a": "Для проверки нужны модель контроллера, протокол, схема подключения и требования проекта.",
+            "q": "Подойдёт ли панель к моему ПЛК?"
+          },
+          {
+            "a": "Нет. Коммерческие условия согласовываются при подготовке предложения.",
+            "q": "Подтверждены ли наличие и сроки?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и укажите полное обозначение, количество, место доставки и данные оборудования.",
+            "q": "Как отправить запрос Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Промышленная HMI с резистивным сенсорным вводом, Ethernet и последовательными интерфейсами; исполнение Wi-Fi и аппаратную ревизию необходимо согласовать.",
+      "overview": "The WECON PI3102ig‑C (WIFI) is an industrial touchscreen HMI for operator-interface projects. Its product family provides resistive touch, Ethernet and serial communication options. For a replacement or new installation, confirm the exact wireless version, controller driver, project compatibility and cabinet fit before placing an order.",
+      "sell_price": 176.39,
+      "overview_ru": "WECON PI3102ig‑C (WIFI) — промышленная сенсорная панель оператора для проектов автоматизации. При подборе важны не только дисплей и разъёмы, но и точное исполнение, драйвер контроллера, исходный проект и монтажные условия. Документация семейства описывает резистивный ввод, Ethernet и последовательные интерфейсы; совместимость конкретной поставки следует проверить до оформления заказа.",
+      "price_source": "erp:manual",
+      "meta_description": "Explore the WECON PI3102ig‑C (WIFI) HMI. Review interfaces, mounting requirements and variant identification before requesting a quote.",
+      "meta_description_ru": "Подбор WECON PI3102ig‑C (WIFI): интерфейсы, монтаж и проверка исполнения. Отправьте фото шильдика и данные контроллера для согласования.",
+      "sell_price_currency": "USD",
+      "release": "WP20261207003"
+    },
+    {
       "cat": "drives",
       "faq": [
         {
@@ -14675,6 +14780,7 @@
           }
         ]
       },
+      "release": "WP20261207002",
       "spec_ru": "Norgren 0880313: по исходному описанию реле давления серии 18D; перед подбором уточните присоединение и электрическое исполнение.",
       "overview": "Norgren 0880313 is identified in the supplied product information as an 18D pressure switch. This page supports identification and selection review for pressure-monitoring requirements. Confirm the actual connection, switching settings and electrical configuration before approving a purchase or replacement; the model number alone is not sufficient evidence of compatibility.",
       "sell_price": 192.37,
@@ -14682,8 +14788,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review Norgren 0880313 identification, connection checks and replacement requirements. Send nameplate photos and operating details for a configuration-specific quote.",
       "meta_description_ru": "Подбор Norgren 0880313: идентификация, проверка присоединения и условий замены. Отправьте фото шильдика и рабочие параметры для уточнения исполнения.",
-      "sell_price_currency": "USD",
-      "release": "WP20261207002"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
