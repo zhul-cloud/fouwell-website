@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-09T10:33:44.255210437Z",
-  "release": "WP20261209003",
+  "generatedAt": "2026-12-09T10:34:17.125737158Z",
+  "release": "WP20261209004",
   "products": [
     {
       "cat": "controllers",
@@ -10572,6 +10572,7 @@
           }
         ]
       },
+      "release": "WP20261209003",
       "spec_ru": "Манометр STIKO, внутренний номер S/N.024366; модель изготовителя, диапазон, точность и присоединение требуют проверки.",
       "overview": "The STIKO pressure gauge listed under internal reference S/N.024366 is an identification-led enquiry item, not a confirmed manufacturer configuration. It is intended for buyers checking an instrument or preparing a replacement request. Provide dial, label and connection photographs so the exact specification and application suitability can be assessed before ordering.",
       "sell_price": 120,
@@ -10579,8 +10580,7 @@
       "price_source": "internal",
       "meta_description": "STIKO pressure gauge enquiry for internal reference S/N.024366. Submit dial and label photos to verify range, connection, mounting and application suitability.",
       "meta_description_ru": "Запрос по манометру STIKO с внутренним номером S/N.024366. Для проверки исполнения пришлите фото шкалы, маркировки, присоединения и данные об условиях работы.",
-      "sell_price_currency": "USD",
-      "release": "WP20261209003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -15249,6 +15249,111 @@
       "meta_description": "Review OMRON H3DK-A2ET supply voltage, timing requirements and contact configuration. Send the nameplate and wiring diagram for a quotation.",
       "meta_description_ru": "Реле времени OMRON H3DK-A2ET: питание 380–440 В AC. Перед заказом сверьте шкалу времени, схему контактов и маркировку установленного прибора.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "OMRON documentation identifies it as an isolated-type universal input unit. Confirm that the offered physical unit matches that documentation.",
+          "q": "What is CJ1W-AD04U?"
+        },
+        {
+          "a": "A mismatch between the purchasing record and the nameplate can invalidate selection assumptions and lead to an incorrect order.",
+          "q": "Why is manufacturer verification necessary?"
+        },
+        {
+          "a": "Provide each channel's sensor or signal type, operating range and wiring arrangement.",
+          "q": "Which signal details are needed?"
+        },
+        {
+          "a": "Not automatically. Review the controller, settings, terminal block, data allocation and program requirements.",
+          "q": "Is a related model a direct replacement?"
+        },
+        {
+          "a": "Request written condition, included parts, quantity, price, lead time, warranty and shipping terms.",
+          "q": "What purchasing terms require confirmation?"
+        },
+        {
+          "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include the model, photographs, configuration and required quantity.",
+          "q": "How do I request a review from Fouwell?"
+        }
+      ],
+      "slug": "mitsubishi-electric-cj1w-ad04u",
+      "spec": "CJ1W-AD04U universal input unit; verify manufacturer identity, controller configuration and input requirements before ordering.",
+      "brand": "Mitsubishi Electric",
+      "model": "CJ1W-AD04U",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9106.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9106.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9105.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9104.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9103.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9102.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9099.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/11770.mp4",
+          "title": "Mitsubishi Electric CJ1W-AD04U"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "В документации OMRON это изолированный модуль универсального ввода; принадлежность предлагаемого экземпляра проверяется по шильдику.",
+            "q": "Как определяется модель CJ1W-AD04U?"
+          },
+          {
+            "a": "Сначала согласуйте производителя по фотографиям и документам. Не переносите характеристики OMRON на изделие с неподтверждённой идентичностью.",
+            "q": "Что делать, если в заявке указан Mitsubishi Electric?"
+          },
+          {
+            "a": "Укажите тип, диапазон и схему подключения каждого входа, а также модель контроллера.",
+            "q": "Какие параметры сигналов нужны для подбора?"
+          },
+          {
+            "a": "Только после проверки функций, подключения, настроек, распределения данных и программы.",
+            "q": "Можно ли заменить модуль похожим устройством серии?"
+          },
+          {
+            "a": "Состояние, комплектность, количество, цену, срок, доставку и гарантийные условия следует подтвердить письменно.",
+            "q": "Какие условия поставки необходимо согласовать?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и приложите обозначение модели, фотографии, конфигурацию и требуемое количество.",
+            "q": "Как направить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "CJ1W-AD04U — модуль универсального ввода; перед заказом необходимо проверить изготовителя, конфигурацию контроллера и требования к входам.",
+      "overview": "CJ1W-AD04U is documented by OMRON as an isolated-type universal input unit for controller-based signal acquisition. This guide helps buyers prepare a configuration review and quotation request. Confirm the actual unit's manufacturer, nameplate, input settings and terminal block before ordering, particularly when purchasing records contain inconsistent branding.",
+      "sell_price": 201.11,
+      "overview_ru": "В документации OMRON модель CJ1W-AD04U обозначена как изолированный модуль универсального ввода для сбора сигналов в системе управления. Для подбора нужны не только обозначение модели, но и данные контроллера, входных цепей и клеммного блока. Если в заявке указан другой изготовитель, сначала устраните расхождение по шильдику и документам поставки.",
+      "price_source": "erp:reference",
+      "meta_description": "Review CJ1W-AD04U input-module selection: confirm the nameplate, controller, input configuration and terminal block before requesting a quotation.",
+      "meta_description_ru": "Проверка CJ1W-AD04U перед закупкой: изготовитель на шильдике, модель контроллера, входные сигналы, настройки и комплектность клеммного блока.",
+      "sell_price_currency": "USD",
+      "release": "WP20261209004"
     },
     {
       "cat": "spares",

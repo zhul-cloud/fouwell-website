@@ -7797,6 +7797,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "OMRON documentation identifies it as an isolated-type universal input unit. Confirm that the offered physical unit matches that documentation.",
+        "q": "What is CJ1W-AD04U?"
+      },
+      {
+        "a": "A mismatch between the purchasing record and the nameplate can invalidate selection assumptions and lead to an incorrect order.",
+        "q": "Why is manufacturer verification necessary?"
+      },
+      {
+        "a": "Provide each channel's sensor or signal type, operating range and wiring arrangement.",
+        "q": "Which signal details are needed?"
+      },
+      {
+        "a": "Not automatically. Review the controller, settings, terminal block, data allocation and program requirements.",
+        "q": "Is a related model a direct replacement?"
+      },
+      {
+        "a": "Request written condition, included parts, quantity, price, lead time, warranty and shipping terms.",
+        "q": "What purchasing terms require confirmation?"
+      },
+      {
+        "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include the model, photographs, configuration and required quantity.",
+        "q": "How do I request a review from Fouwell?"
+      }
+    ],
+    "spec": "CJ1W-AD04U universal input unit; verify manufacturer identity, controller configuration and input requirements before ordering.",
+    "brand": "Mitsubishi Electric",
+    "model": "CJ1W-AD04U",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/9106.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "CJ1W-AD04U is documented by OMRON as an isolated-type universal input unit for controller-based signal acquisition. This guide helps buyers prepare a configuration review and quotation request. Confirm the actual unit's manufacturer, nameplate, input settings and terminal block before ordering, particularly when purchasing records contain inconsistent branding.",
+    "sell_price": 201.11,
+    "overview_ru": "В документации OMRON модель CJ1W-AD04U обозначена как изолированный модуль универсального ввода для сбора сигналов в системе управления. Для подбора нужны не только обозначение модели, но и данные контроллера, входных цепей и клеммного блока. Если в заявке указан другой изготовитель, сначала устраните расхождение по шильдику и документам поставки.",
+    "price_source": "erp:reference",
+    "meta_description": "Review CJ1W-AD04U input-module selection: confirm the nameplate, controller, input configuration and terminal block before requesting a quotation.",
+    "meta_description_ru": "Проверка CJ1W-AD04U перед закупкой: изготовитель на шильдике, модель контроллера, входные сигналы, настройки и комплектность клеммного блока.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
