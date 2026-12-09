@@ -95,7 +95,7 @@ const PRODUCT_VIDEOS = {
   "PS6X.2SWYDBXATKMKHAXXXXXXX": [{"src":"/assets/videos/PS6X.2SWYDBXATKMKHAXXXXXXX.mp4","title":"Foam Proof Radar"}],
   "R88D-KN08H-ECT": [{"src":"/assets/videos/R88D-KN08H-ECT.mp4","title":"One Cable Every Axis"}],
   "R88M-KE75030H": [{"src":"/assets/videos/R88M-KE75030H.mp4","title":"Not Every Servo Can Take AWashdown"}],
-  "S/N.024366": [{"src":"/assets/videos/S/N.024366.mp4","title":"pressure-gauge-check"}],
+  "S/N.024366": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11268.mp4","title":"STIKO S/N.024366"}],
   "S11-M3": [{"src":"/assets/videos/S11-M3.mp4","title":"Two Sensors Same Serial Check"}],
   "S8VK-C12024/ED2": [{"src":"/assets/videos/S8VK-C12024/ED2.mp4","title":"Full Model Check"}],
   "SGMAH-04ADA-TF13": [{"src":"/assets/videos/SGMAH-04ADA-TF13.mp4","title":"The Line Still Runs Sigma II"}],

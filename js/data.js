@@ -5929,18 +5929,44 @@ const PRODUCTS = [
   },
   {
     "cat": "sensors",
-    "spec": "STIKO 指针式压力表，Fouwell 内部型号 S/N.024366；用户确认全新原装、现货，售价 USD 120。厂家完整订货号、量程、过程连接、介质兼容性和安装方式待核实，替换采购前请先核对。",
+    "faq": [
+      {
+        "a": "It is the supplied internal reference for a STIKO pressure gauge. The manufacturer model has not been established.",
+        "q": "What is STIKO S/N.024366?"
+      },
+      {
+        "a": "No instrument-specific data sheet has been identified for this internal reference. A manufacturer model match is needed first.",
+        "q": "Is a verified technical data sheet available?"
+      },
+      {
+        "a": "Send readable dial and label images plus views of the process connection and mounting arrangement.",
+        "q": "What photographs should I send?"
+      },
+      {
+        "a": "Not on the reference alone. Verify the complete specification and installation requirements before selection.",
+        "q": "Can I use it as a direct replacement?"
+      },
+      {
+        "a": "No. Request current condition, availability, delivery and warranty terms in the quotation.",
+        "q": "Are condition and delivery confirmed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit S/N.024366, identification photographs, operating conditions, quantity and destination.",
+        "q": "How do I request a quotation from Fouwell?"
+      }
+    ],
+    "spec": "STIKO pressure gauge, internal reference S/N.024366; manufacturer model, pressure range, accuracy and process connection require verification.",
     "brand": "STIKO",
     "model": "S/N.024366",
-    "photo": "S/N.024366.jpg",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11274.jpg",
     "series": "",
     "status": "instock",
-    "overview": "STIKO pressure gauge listed under Fouwell internal ID S/N.024366. Seller confirms new original condition and in-stock availability at USD 120. The manufacturer order code, range and process connection are unconfirmed. Verify the full instrument code, required range, connection, process medium and mounting before ordering it as a replacement.",
+    "overview": "The STIKO pressure gauge listed under internal reference S/N.024366 is an identification-led enquiry item, not a confirmed manufacturer configuration. It is intended for buyers checking an instrument or preparing a replacement request. Provide dial, label and connection photographs so the exact specification and application suitability can be assessed before ordering.",
     "sell_price": 120,
-    "overview_ru": "Манометр STIKO предлагается под внутренним артикулом Fouwell S/N.024366. Продавец подтверждает новое оригинальное изделие и наличие по цене 120 USD. Код заказа производителя, диапазон и присоединение не подтверждены. Перед заменой проверьте полный код прибора, диапазон, присоединение, рабочую среду и монтаж.",
+    "overview_ru": "Манометр STIKO указан в учётной записи под внутренним номером S/N.024366. Этот номер не подтверждает модель изготовителя или конкретное исполнение. Страница предназначена для подготовки запроса и проверки возможной замены. До заказа необходимо сопоставить фотографии шкалы, маркировки, присоединения и крепления с требованиями установки и условиями эксплуатации.",
     "price_source": "internal",
-    "meta_description": "STIKO pressure gauge, Fouwell internal ID S/N.024366. New original, in stock, USD 120. Confirm the manufacturer's order code, range and process connection before ordering.",
-    "meta_description_ru": "Манометр STIKO, внутренний артикул Fouwell S/N.024366. Новое оригинальное изделие в наличии, 120 USD. Перед заказом уточните код производителя, диапазон и присоединение.",
+    "meta_description": "STIKO pressure gauge enquiry for internal reference S/N.024366. Submit dial and label photos to verify range, connection, mounting and application suitability.",
+    "meta_description_ru": "Запрос по манометру STIKO с внутренним номером S/N.024366. Для проверки исполнения пришлите фото шкалы, маркировки, присоединения и данные об условиях работы.",
     "sell_price_currency": "USD"
   },
   {

@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-09T06:12:41.901428418Z",
-  "release": "WP20261209001",
+  "generatedAt": "2026-12-09T10:33:44.255210437Z",
+  "release": "WP20261209003",
   "products": [
     {
       "cat": "controllers",
@@ -10479,34 +10479,60 @@
     },
     {
       "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is the supplied internal reference for a STIKO pressure gauge. The manufacturer model has not been established.",
+          "q": "What is STIKO S/N.024366?"
+        },
+        {
+          "a": "No instrument-specific data sheet has been identified for this internal reference. A manufacturer model match is needed first.",
+          "q": "Is a verified technical data sheet available?"
+        },
+        {
+          "a": "Send readable dial and label images plus views of the process connection and mounting arrangement.",
+          "q": "What photographs should I send?"
+        },
+        {
+          "a": "Not on the reference alone. Verify the complete specification and installation requirements before selection.",
+          "q": "Can I use it as a direct replacement?"
+        },
+        {
+          "a": "No. Request current condition, availability, delivery and warranty terms in the quotation.",
+          "q": "Are condition and delivery confirmed?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit S/N.024366, identification photographs, operating conditions, quantity and destination.",
+          "q": "How do I request a quotation from Fouwell?"
+        }
+      ],
       "slug": "stiko-s-n-024366",
-      "spec": "STIKO 指针式压力表，Fouwell 内部型号 S/N.024366；用户确认全新原装、现货，售价 USD 120。厂家完整订货号、量程、过程连接、介质兼容性和安装方式待核实，替换采购前请先核对。",
+      "spec": "STIKO pressure gauge, internal reference S/N.024366; manufacturer model, pressure range, accuracy and process connection require verification.",
       "brand": "STIKO",
       "model": "S/N.024366",
-      "photo": "S/N.024366.jpg",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11274.jpg",
       "photos": [
         {
-          "src": "/assets/products/S/N.024366/photos/S-N.024366_01.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11274.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/S/N.024366/photos/S-N.024366_02.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11273.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/S/N.024366/photos/S-N.024366_03.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11272.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/S/N.024366/photos/S-N.024366_04.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11271.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/S/N.024366/photos/S-N.024366_05.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11270.jpg",
           "tag": "Photo"
         },
         {
-          "src": "/assets/products/S/N.024366/photos/S-N.024366_06.jpg",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11269.jpg",
           "tag": "Photo"
         }
       ],
@@ -10514,19 +10540,47 @@
       "status": "instock",
       "videos": [
         {
-          "src": "/assets/videos/S/N.024366.mp4",
-          "title": "pressure-gauge-check"
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/stiko-s-n-024366/11268.mp4",
+          "title": "STIKO S/N.024366"
         }
       ],
-      "release": "WP20261129010",
-      "spec_ru": "Стрелочный манометр STIKO под внутренним артикулом Fouwell S/N.024366; продавец подтверждает новое оригинальное изделие и наличие по цене 120 USD. Полный код заказа производителя, диапазон, присоединение, совместимость со средой и способ монтажа необходимо уточнить.",
-      "overview": "STIKO pressure gauge listed under Fouwell internal ID S/N.024366. Seller confirms new original condition and in-stock availability at USD 120. The manufacturer order code, range and process connection are unconfirmed. Verify the full instrument code, required range, connection, process medium and mounting before ordering it as a replacement.",
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "В предоставленной записи это внутренний номер манометра STIKO; соответствие заводской модели не подтверждено.",
+            "q": "Что означает S/N.024366?"
+          },
+          {
+            "a": "Нет. Для проверки нужны читаемая шкала и документы конкретного прибора.",
+            "q": "Известны ли диапазон и класс точности?"
+          },
+          {
+            "a": "Предоставьте фотографии и размеры присоединения, а также имеющийся чертёж или паспорт. Не следует определять резьбу только по внешнему сходству.",
+            "q": "Как определить присоединительную резьбу?"
+          },
+          {
+            "a": "Только после сопоставления полного исполнения, монтажных размеров, рабочей среды и условий эксплуатации; готовая совместимость не заявлена.",
+            "q": "Можно ли заменить им установленный манометр?"
+          },
+          {
+            "a": "Нет. Их, как и срок поставки и гарантийные условия, необходимо уточнять в предложении.",
+            "q": "Подтверждены ли наличие и состояние?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и отправьте внутренний номер S/N.024366, фотографии, условия работы, количество и место поставки.",
+            "q": "Как направить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Манометр STIKO, внутренний номер S/N.024366; модель изготовителя, диапазон, точность и присоединение требуют проверки.",
+      "overview": "The STIKO pressure gauge listed under internal reference S/N.024366 is an identification-led enquiry item, not a confirmed manufacturer configuration. It is intended for buyers checking an instrument or preparing a replacement request. Provide dial, label and connection photographs so the exact specification and application suitability can be assessed before ordering.",
       "sell_price": 120,
-      "overview_ru": "Манометр STIKO предлагается под внутренним артикулом Fouwell S/N.024366. Продавец подтверждает новое оригинальное изделие и наличие по цене 120 USD. Код заказа производителя, диапазон и присоединение не подтверждены. Перед заменой проверьте полный код прибора, диапазон, присоединение, рабочую среду и монтаж.",
+      "overview_ru": "Манометр STIKO указан в учётной записи под внутренним номером S/N.024366. Этот номер не подтверждает модель изготовителя или конкретное исполнение. Страница предназначена для подготовки запроса и проверки возможной замены. До заказа необходимо сопоставить фотографии шкалы, маркировки, присоединения и крепления с требованиями установки и условиями эксплуатации.",
       "price_source": "internal",
-      "meta_description": "STIKO pressure gauge, Fouwell internal ID S/N.024366. New original, in stock, USD 120. Confirm the manufacturer's order code, range and process connection before ordering.",
-      "meta_description_ru": "Манометр STIKO, внутренний артикул Fouwell S/N.024366. Новое оригинальное изделие в наличии, 120 USD. Перед заказом уточните код производителя, диапазон и присоединение.",
-      "sell_price_currency": "USD"
+      "meta_description": "STIKO pressure gauge enquiry for internal reference S/N.024366. Submit dial and label photos to verify range, connection, mounting and application suitability.",
+      "meta_description_ru": "Запрос по манометру STIKO с внутренним номером S/N.024366. Для проверки исполнения пришлите фото шкалы, маркировки, присоединения и данные об условиях работы.",
+      "sell_price_currency": "USD",
+      "release": "WP20261209003"
     },
     {
       "cat": "spares",
@@ -15186,6 +15240,7 @@
           }
         ]
       },
+      "release": "WP20261209001",
       "spec_ru": "OMRON H3DK-A2ET: реле с задержкой включения, питание 380–440 В AC; по исходным данным — 50/60 Гц и монтаж на DIN-рейку. Шкалы времени и контакты требуют проверки.",
       "overview": "The OMRON H3DK-A2ET is specified as an ON-delay timer for 380–440 VAC supplies. It is an enquiry target for buyers reviewing timing-control requirements or an existing unit. Before selection, compare the nameplate, timing scales, contact arrangement and wiring diagram; a matching series name does not establish replacement suitability.",
       "sell_price": 67.33,
@@ -15193,8 +15248,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review OMRON H3DK-A2ET supply voltage, timing requirements and contact configuration. Send the nameplate and wiring diagram for a quotation.",
       "meta_description_ru": "Реле времени OMRON H3DK-A2ET: питание 380–440 В AC. Перед заказом сверьте шкалу времени, схему контактов и маркировку установленного прибора.",
-      "sell_price_currency": "USD",
-      "release": "WP20261209001"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
