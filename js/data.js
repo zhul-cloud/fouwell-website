@@ -7730,6 +7730,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is an OMRON timer specified in the supplied product information as an ON-delay model.",
+        "q": "What is H3DK-A2ET?"
+      },
+      {
+        "a": "OMRON lists H3DK-A2ET AC380-440, corresponding to the requested 380–440 VAC version.",
+        "q": "Which voltage version is listed officially?"
+      },
+      {
+        "a": "No. The supplied range is 0.1 s–1200 h; confirm the actual unit's scales and accurate model documentation.",
+        "q": "Is the stated timing range verified for every unit?"
+      },
+      {
+        "a": "Check the full model, supply, delay function, timing scales, terminal assignments, contact duty and installation dimensions.",
+        "q": "What must be checked for replacement?"
+      },
+      {
+        "a": "No. Availability, condition, lead time and warranty terms are subject to the specific quotation.",
+        "q": "Does the page confirm stock or warranty?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the full model, quantity, destination, nameplate photos and circuit requirements.",
+        "q": "How do I enquire with Fouwell?"
+      }
+    ],
+    "spec": "OMRON H3DK-A2ET ON-delay timer, 380–440 VAC; supplied specification states 50/60 Hz and DIN rail mounting. Confirm timing scales and contact details before selection.",
+    "brand": "OMRON",
+    "model": "H3DK-A2ET",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-h3dk-h3dk-a2et/11582.jpg",
+    "series": "H3DK",
+    "status": "instock",
+    "overview": "The OMRON H3DK-A2ET is specified as an ON-delay timer for 380–440 VAC supplies. It is an enquiry target for buyers reviewing timing-control requirements or an existing unit. Before selection, compare the nameplate, timing scales, contact arrangement and wiring diagram; a matching series name does not establish replacement suitability.",
+    "sell_price": 67.33,
+    "overview_ru": "OMRON H3DK-A2ET — реле времени с задержкой включения для питания 380–440 В переменного тока, согласно исходным данным. При подборе запасного прибора важно сравнить не только обозначение серии, но и полную маркировку, шкалы времени, схему контактов и условия нагрузки. Окончательное решение принимается после проверки документации конкретной модели и установленного прибора.",
+    "price_source": "erp:quote",
+    "meta_description": "Review OMRON H3DK-A2ET supply voltage, timing requirements and contact configuration. Send the nameplate and wiring diagram for a quotation.",
+    "meta_description_ru": "Реле времени OMRON H3DK-A2ET: питание 380–440 В AC. Перед заказом сверьте шкалу времени, схему контактов и маркировку установленного прибора.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
