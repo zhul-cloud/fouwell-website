@@ -7967,6 +7967,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "The Mitsubishi Electric FR-E740-5.5K-CHT inverter in the FR-E700 series.",
+        "q": "What product does this page cover?"
+      },
+      {
+        "a": "No. Verify it against the offered unit and review the full electrical and operating requirements.",
+        "q": "Is the 5.5 kW reference sufficient for ordering?"
+      },
+      {
+        "a": "Yes. Retain the complete suffix when matching the product and selecting its documentation.",
+        "q": "Does CHT matter?"
+      },
+      {
+        "a": "No. Replacement approval requires comparison of ratings, wiring, mounting and control functions.",
+        "q": "Can this listing confirm a direct replacement?"
+      },
+      {
+        "a": "Offered-unit condition, availability, delivery time, price and warranty terms.",
+        "q": "What purchasing terms need confirmation?"
+      },
+      {
+        "a": "Open [Fouwell's website](https://www.fouwell.com/) and provide the model, quantity, destination and nameplate details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Mitsubishi Electric FR-E700 inverter, model FR-E740-5.5K-CHT; 5.5 kW purchasing reference, subject to supplied-unit nameplate verification.",
+    "brand": "Mitsubishi Electric",
+    "model": "FR- E740-5.5K-CHT",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e700-fr-e740-5-5k-cht/9112.jpg",
+    "series": "FR-E700",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FR-E740-5.5K-CHT is an FR-E700 series inverter requested with a 5.5 kW power reference. It is a model-specific sourcing option for buyers reviewing an existing installation. Confirm the complete nameplate, motor requirements and control arrangement before ordering; matching power alone does not establish replacement compatibility.",
+    "sell_price": 346.26,
+    "overview_ru": "Mitsubishi Electric FR-E740-5.5K-CHT — преобразователь частоты серии FR-E700. В заявке указана мощность 5,5 кВт; перед покупкой её необходимо сверить с шильдиком предлагаемого устройства. Для подбора к существующей установке нужны данные двигателя, питания и управления. Совпадение мощности само по себе не подтверждает взаимозаменяемость: требуется проверка электрических параметров, подключения и монтажа.",
+    "price_source": "erp:quote",
+    "meta_description": "Identify the Mitsubishi Electric FR-E740-5.5K-CHT 5.5 kW inverter. Review the full model suffix and send motor and nameplate details for a quotation.",
+    "meta_description_ru": "FR-E740-5.5K-CHT серии FR-E700: запрос на 5,5 кВт. Перед заказом проверьте шильдик, параметры двигателя и требования к управлению. Запросите предложение.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
