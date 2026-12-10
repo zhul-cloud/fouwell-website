@@ -8287,6 +8287,62 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "The manufacturer specifies conductors and dielectrics. A particular material and geometry still require suitability assessment.([ia.omron.com](https://www.ia.omron.com/products/family/470/specification.html))",
+        "q": "What does this sensor detect?"
+      },
+      {
+        "a": "State the rated 12–24 VDC supply separately from the 10–30 VDC operating range.([fa.omron.co.jp](https://www.fa.omron.co.jp/product/item/E2K-C25MF1_2M/en/))",
+        "q": "What supply should I specify?"
+      },
+      {
+        "a": "Do not assume the standard-target distance applies. Provide the target material, dimensions, mounting and required gap for evaluation.([ia.omron.com](https://www.ia.omron.com/data_pdf/cat/e2k-c_ds_e_6_5_csm457.pdf))",
+        "q": "Does the sensing distance apply to my plastic target?"
+      },
+      {
+        "a": "Compare the complete label, PNP/NO output, supply, wiring, cable and mounting conditions. Similar suffixes are not automatic equivalents.([ia.omron.com](https://www.ia.omron.com/products/family/470/lineup.html))",
+        "q": "How should I evaluate a replacement?"
+      },
+      {
+        "a": "No. Obtain confirmation for the specific offer before ordering.",
+        "q": "Are stock, condition and warranty confirmed on this page?"
+      },
+      {
+        "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/). Include the complete model, quantity, destination and any mandatory technical or documentation requirements.",
+        "q": "How do I ask Fouwell for a quotation?"
+      }
+    ],
+    "spec": "Capacitive proximity sensor, PNP NO, DC 3-wire; 12–24 VDC rated supply, 25 mm sensing distance with the standard target, 3–25 mm adjustment range; standard 2 m cable.",
+    "brand": "OMRON",
+    "model": "E2K-C25MF1",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25mf1/9203.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The OMRON E2K-C25MF1 is a capacitive proximity sensor for detecting conductors and dielectrics. It uses a PNP normally open output. Buyers should match the electrical interface, target material, sensing gap and cable configuration before selecting it for a machine or maintenance requirement.([automation.omron.com](https://automation.omron.com/en/us/products/family/E2K-C/e2k-c25mf1))",
+    "sell_price": 5.61,
+    "overview_ru": "OMRON E2K-C25MF1 — ёмкостный датчик приближения с выходом PNP NO для обнаружения проводников и диэлектриков. При подборе запасной части необходимо проверить не только маркировку, но и вход контроллера, материал объекта, рабочий зазор и длину кабеля. Пригодность для конкретной установки подтверждается с учётом условий монтажа и испытаний с реальным объектом.([automation.omron.com](https://automation.omron.com/en/us/products/family/E2K-C/e2k-c25mf1))",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "E2K-C25MF1 2M",
+        "note": "官方列出的标准 2 m 配置，与输入基础型号对应；这不是对未见实物的批次确认。S01、S04"
+      },
+      {
+        "from": "E2K-C25MF2 2M",
+        "note": "同系列 PNP 常闭 NC 型，与目标型号的常开 NO 逻辑不同；不作为直接替代品。S04"
+      },
+      {
+        "from": "E2K-C25ME1 2M",
+        "note": "同系列 NPN 常开 NO 型，与目标型号 PNP 输出不同；未经控制器与接线核对不能替代。S04"
+      }
+    ],
+    "meta_description": "OMRON E2K-C25MF1 capacitive sensor with PNP NO output. Check sensing conditions and request a quote.",
+    "meta_description_ru": "OMRON E2K-C25MF1: PNP NO, 12–24 VDC, 25 мм. Подбор по материалу объекта и условиям монтажа.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

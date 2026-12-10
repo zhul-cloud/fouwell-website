@@ -154,4 +154,5 @@ const PRODUCT_VIDEOS = {
   "22A-D2P3N104": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/11923.mp4","title":"Allen-Bradley 22A-D2P3N104"}],
   "Z966": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/11911.mp4","title":"Pepperl+Fuchs Z966"}],
   "DTK4896C12": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/11913.mp4","title":"Delta DTK4896C12"}],
+  "E2K-C25MF1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25mf1/11915.mp4","title":"OMRON E2K-C25MF1"}],
 };
