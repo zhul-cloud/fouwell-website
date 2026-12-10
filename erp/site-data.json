@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:57:50.728179899Z",
-  "release": "WP20261210012",
+  "generatedAt": "2026-12-10T08:58:22.094143879Z",
+  "release": "WP20261210013",
   "products": [
     {
       "cat": "controllers",
@@ -15868,12 +15868,12 @@
           }
         ]
       },
-      "release": "WP20261210005",
       "spec_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0; питание, контакты и выдержку времени следует сверить с паспортом точного исполнения.",
       "overview": "Siemens 3SK1121-1CB41-1AA0 is a safety relay for assessment within a machine or installation's safety-related control system. Use the full order number when sourcing this special version. Before selection, compare the applicable documentation with your circuit, installation conditions and required approvals; a similar model number does not establish interchangeability.",
       "overview_ru": "При закупке Siemens 3SK1121-1CB41-1AA0 важно сохранить полный заказной номер: это реле безопасности специального исполнения. Перед включением в спецификацию сравните документацию с электрической схемой, условиями установки и требованиями проекта. Совпадение семейства или сокращённого обозначения не подтверждает взаимозаменяемость. Для подбора замены потребуется проверка точного исполнения.",
       "meta_description": "Siemens 3SK1121-1CB41-1AA0 safety relay. Review the full order number and selection requirements before inquiry.",
-      "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом."
+      "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом.",
+      "release": "WP20261210013"
     },
     {
       "cat": "controllers",
@@ -16642,6 +16642,7 @@
           }
         ]
       },
+      "release": "WP20261210012",
       "spec_ru": "Электронный модуль дискретных входов SIMATIC ET 200S: 8 входов, номинальное напряжение 24 В DC, ширина 15 мм; артикул 6ES7131-4BF00-0AA0.",
       "overview": "The Siemens 6ES71314BF000AA0 is an ET 200S digital input electronic module for a compatible distributed I/O station. Identified by manufacturer part number 6ES7131-4BF00-0AA0, it provides eight inputs rated at 24 V DC. It is not a PLC CPU; check terminal and interface requirements before ordering. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
       "sell_price": 12.82,
@@ -16655,8 +16656,7 @@
       ],
       "meta_description": "Siemens 6ES71314BF000AA0: ET 200S, 8DI, 24 V DC, 15 mm. Confirm terminal module and interface compatibility.",
       "meta_description_ru": "Siemens 6ES71314BF000AA0: 8 входов, 24 В DC, ширина 15 мм. Проверьте совместимость перед заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261210012"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
