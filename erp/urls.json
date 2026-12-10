@@ -540,6 +540,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/pepperlfuchs/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/pepperlfuchs/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/pilz/",
   "lang": "en",
   "type": "brand"
@@ -2596,6 +2606,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/allen-bradley-powerflex-4-22a-d2p3n104/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/pepperlfuchs-z966/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/pepperlfuchs-z966/",
   "lang": "ru",
   "type": "product"
  },

@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:55:37.796915567Z",
-  "release": "WP20261210008",
+  "generatedAt": "2026-12-10T08:56:10.181435326Z",
+  "release": "WP20261210009",
   "products": [
     {
       "cat": "controllers",
@@ -16186,6 +16186,7 @@
           }
         ]
       },
+      "release": "WP20261210008",
       "spec_ru": "PowerFlex 4: 0,75 кВт (1 HP), трёхфазное питание класса 480 В AC, выходной ток 2,3 А, типоразмер A, IP20, RS485.",
       "overview": "The Allen-Bradley 22A-D2P3N104 is a PowerFlex 4 AC drive rated at 0.75 kW / 1 HP with 2.3 A output current. It is a candidate for compatible motor-speed-control requirements using 480 V-class three-phase input. Check the motor, installation and control requirements before selecting an exact-model spare or considering an engineering replacement. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
       "sell_price": 352.67,
@@ -16199,8 +16200,118 @@
       ],
       "meta_description": "PowerFlex 4 AC drive, 0.75 kW (1 HP), 480V three-phase input, 2.3 A output. Check the full model and request a quote.",
       "meta_description_ru": "PowerFlex 4: 0,75 кВт, 1 HP, 480 В, 3 фазы, 2,3 А.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "Its documented function is to limit excessive energy transfer from a safe area into a hazardous area.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+          "q": "What is the Pepperl+Fuchs Z966 used for?"
+        },
+        {
+          "a": "The manufacturer states that this design can be used for AC and DC voltage signals. The actual circuit must still satisfy the documented operating and safety conditions.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+          "q": "Does AC version mean DC signals are excluded?"
+        },
+        {
+          "a": "No. Review the complete circuit, working conditions and applicable approval parameters, not just one current value.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/116/1160118e.pdf))",
+          "q": "Can I select it using fuse rating alone?"
+        },
+        {
+          "a": "No direct substitution is established here. Compare the exact models and approval documents before accepting a change.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/072182_eng.pdf))",
+          "q": "Can a similar suffix be substituted without review?"
+        },
+        {
+          "a": "Request the nameplate, condition photographs, testing information where required, and the commercial terms applicable to the offered unit.",
+          "q": "What unit information should I request?"
+        },
+        {
+          "a": "Visit [the Fouwell homepage](https://www.fouwell.com/) and submit Z966, quantity, destination and supporting label or circuit documents.",
+          "q": "How do I request a quote from Fouwell?"
+        }
+      ],
+      "slug": "pepperlfuchs-z966",
+      "spec": "Z966 zener barrier, 2-channel AC version, 50 mA fuse, maximum series resistance 166 Ω, 35 mm DIN rail mounting.",
+      "brand": "Pepperl+Fuchs",
+      "model": "Z966",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9068.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9068.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9067.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9066.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9065.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9064.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9063.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/11911.mp4",
+          "title": "Pepperl+Fuchs Z966"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это стабилитронный барьер искрозащиты Pepperl+Fuchs. Его не следует описывать как гальванический изолятор без соответствующего подтверждения.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+            "q": "Что представляет собой Z966?"
+          },
+          {
+            "a": "Изготовитель отдельно задаёт условия для цепи питания и измерительной цепи; для последней необходимо сохранять условие 10 мкА.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+            "q": "Почему указаны разные рабочие напряжения?"
+          },
+          {
+            "a": "Нет. В документации это номинал предохранителя, а не такое обещание выходных характеристик.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+            "q": "Можно ли считать 50 мА допустимым постоянным выходным током?"
+          },
+          {
+            "a": "Автоматическая взаимозаменяемость не подтверждена. Требуется сравнить характеристики, документы и схему установки.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/072182_eng.pdf))",
+            "q": "Можно ли сразу заменить Z966 на Z966.F?"
+          },
+          {
+            "a": "Подготовьте полную маркировку, количество, схему существующей цепи и требования к состоянию и проверке изделия.",
+            "q": "Какие сведения нужны для закупки запасной части?"
+          },
+          {
+            "a": "Откройте [главную страницу Fouwell](https://www.fouwell.com/) и передайте модель Z966, количество, место назначения и имеющиеся документы.",
+            "q": "Как отправить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Z966: двухканальный стабилитронный барьер, версия AC, предохранитель 50 мА, максимальное последовательное сопротивление 166 Ом.",
+      "overview": "The Pepperl+Fuchs Z966 is a two-channel zener barrier for limiting excessive energy transfer from safe-area equipment into hazardous-area circuits. This AC-version device requires selection against the complete circuit and applicable approval documents. Confirm the exact model, grounding arrangement and offered unit details before making a replacement decision.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+      "sell_price": 88.17,
+      "overview_ru": "Pepperl+Fuchs Z966 — двухканальный стабилитронный барьер искрозащиты версии AC. Он ограничивает передачу недопустимо высокой энергии из безопасной зоны во взрывоопасную. При подборе проверяют не только обозначение, но и документацию всей цепи, заземление и условия действующих для установки разрешительных документов. До заказа необходимо подтвердить исполнение и сведения о предлагаемом экземпляре.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "Z966.F",
+          "note": "不作为已确认替代品。其官方数据表列串联电阻最大 169 Ω、熔断器 63 mA，并带可更换后备熔断器；与 Z966 的最大 166 Ω、50 mA 不同。替换须重新核对证书、回路及端子。S01、S02。"
+        }
+      ],
+      "meta_description": "Check Pepperl+Fuchs Z966 specifications, wiring and selection requirements. Request a quote from Fouwell.",
+      "meta_description_ru": "Pepperl+Fuchs Z966: характеристики, схема подключения и проверка условий применения. Отправьте запрос цены в Fouwell.",
       "sell_price_currency": "USD",
-      "release": "WP20261210008"
+      "release": "WP20261210009"
     },
     {
       "cat": "spares",

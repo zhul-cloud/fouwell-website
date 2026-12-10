@@ -8187,6 +8187,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "Its documented function is to limit excessive energy transfer from a safe area into a hazardous area.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+        "q": "What is the Pepperl+Fuchs Z966 used for?"
+      },
+      {
+        "a": "The manufacturer states that this design can be used for AC and DC voltage signals. The actual circuit must still satisfy the documented operating and safety conditions.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+        "q": "Does AC version mean DC signals are excluded?"
+      },
+      {
+        "a": "No. Review the complete circuit, working conditions and applicable approval parameters, not just one current value.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/116/1160118e.pdf))",
+        "q": "Can I select it using fuse rating alone?"
+      },
+      {
+        "a": "No direct substitution is established here. Compare the exact models and approval documents before accepting a change.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/072182_eng.pdf))",
+        "q": "Can a similar suffix be substituted without review?"
+      },
+      {
+        "a": "Request the nameplate, condition photographs, testing information where required, and the commercial terms applicable to the offered unit.",
+        "q": "What unit information should I request?"
+      },
+      {
+        "a": "Visit [the Fouwell homepage](https://www.fouwell.com/) and submit Z966, quantity, destination and supporting label or circuit documents.",
+        "q": "How do I request a quote from Fouwell?"
+      }
+    ],
+    "spec": "Z966 zener barrier, 2-channel AC version, 50 mA fuse, maximum series resistance 166 Ω, 35 mm DIN rail mounting.",
+    "brand": "Pepperl+Fuchs",
+    "model": "Z966",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/9068.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Pepperl+Fuchs Z966 is a two-channel zener barrier for limiting excessive energy transfer from safe-area equipment into hazardous-area circuits. This AC-version device requires selection against the complete circuit and applicable approval documents. Confirm the exact model, grounding arrangement and offered unit details before making a replacement decision.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+    "sell_price": 88.17,
+    "overview_ru": "Pepperl+Fuchs Z966 — двухканальный стабилитронный барьер искрозащиты версии AC. Он ограничивает передачу недопустимо высокой энергии из безопасной зоны во взрывоопасную. При подборе проверяют не только обозначение, но и документацию всей цепи, заземление и условия действующих для установки разрешительных документов. До заказа необходимо подтвердить исполнение и сведения о предлагаемом экземпляре.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "Z966.F",
+        "note": "不作为已确认替代品。其官方数据表列串联电阻最大 169 Ω、熔断器 63 mA，并带可更换后备熔断器；与 Z966 的最大 166 Ω、50 mA 不同。替换须重新核对证书、回路及端子。S01、S02。"
+      }
+    ],
+    "meta_description": "Check Pepperl+Fuchs Z966 specifications, wiring and selection requirements. Request a quote from Fouwell.",
+    "meta_description_ru": "Pepperl+Fuchs Z966: характеристики, схема подключения и проверка условий применения. Отправьте запрос цены в Fouwell.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

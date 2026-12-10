@@ -152,4 +152,5 @@ const PRODUCT_VIDEOS = {
   "6ES7138-4FB04-0AB0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/11925.mp4","title":"Siemens 6ES7138-4FB04-0AB0"}],
   "DG150U-5": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/11921.mp4","title":"Kromschroder DG150U-5"}],
   "22A-D2P3N104": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/11923.mp4","title":"Allen-Bradley 22A-D2P3N104"}],
+  "Z966": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/11911.mp4","title":"Pepperl+Fuchs Z966"}],
 };
