@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:54:29.488509375Z",
-  "release": "WP20261210006",
+  "generatedAt": "2026-12-10T08:54:59.835126802Z",
+  "release": "WP20261210007",
   "products": [
     {
       "cat": "controllers",
@@ -15970,6 +15970,7 @@
           }
         ]
       },
+      "release": "WP20261210006",
       "spec_ru": "Модуль ET 200S PROFIsafe: 4 отказобезопасных выхода P/M, 24 В DC, номинально 2 А на канал; действуют ограничения суммарного тока.",
       "overview": "The Siemens 6ES7138-4FB04-0AB0 is a PROFIsafe fail-safe digital output module for SIMATIC ET 200S. It provides four P/M switching outputs for suitable loads in a configured safety system. Buyers should verify the installed part number, terminal module, load requirements and temperature-dependent total-current limits before selecting a replacement.([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/437/12490437/att_878865/v1/et200s_f_operating_manual_en-US_en-US.pdf#page=186))",
       "sell_price": 80.15,
@@ -15983,8 +15984,112 @@
       ],
       "meta_description": "Siemens 6ES7138-4FB04-0AB0: ET 200S PROFIsafe output module. Check load current, wiring and configuration before ordering.",
       "meta_description_ru": "Siemens 6ES7138-4FB04-0AB0: модуль ET 200S PROFIsafe с 4 выходами P/M.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is a Kromschroder DG-series pressure switch for suitable gas and air pressure-monitoring duties.",
+          "q": "What is the DG150U-5?"
+        },
+        {
+          "a": "No. Its adjustment range is 30–150 mbar. The 600 mbar figure is the maximum inlet pressure.",
+          "q": "Can it be adjusted to 600 mbar?"
+        },
+        {
+          "a": "The -5 code denotes a four-pin plug without a socket. Confirm the mating connector and any separately required accessories.",
+          "q": "What should I check about the connector?"
+        },
+        {
+          "a": "No. Compare the full designation, pressure function, port arrangement and contact load as well.",
+          "q": "Does the same pressure range prove replacement compatibility?"
+        },
+        {
+          "a": "Confirm the actual item condition, configuration, quantity, availability, delivery, warranty and price in the quotation.",
+          "q": "What purchasing details need confirmation?"
+        },
+        {
+          "a": "Open the [Fouwell homepage](https://www.fouwell.com/) and submit DG150U-5 with your quantity, label photographs and operating requirements.",
+          "q": "How do I enquire through Fouwell?"
+        }
+      ],
+      "slug": "kromschroder-dg150u-5",
+      "spec": "DG150U-5 pressure switch; 30–150 mbar adjustment; maximum inlet pressure 600 mbar; 4-pin plug without socket; IP54.",
+      "brand": "Kromschroder",
+      "model": "DG150U-5",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9185.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9185.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9184.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9183.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9182.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9181.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9180.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/11921.mp4",
+          "title": "Kromschroder DG150U-5"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это полное обозначение реле давления Kromschroder серии DG; суффикс подключения необходимо сохранять в заявке.",
+            "q": "Что означает обозначение DG150U-5?"
+          },
+          {
+            "a": "Нет. Диапазон настройки — 30–150 мбар. Значение 600 мбар относится к максимальному входному давлению.",
+            "q": "Можно ли установить уставку 600 мбар?"
+          },
+          {
+            "a": "Код -5 предусматривает четырёхконтактный штекер без ответной части. Дополнительные принадлежности согласовывают отдельно.",
+            "q": "Входит ли ответная часть разъёма?"
+          },
+          {
+            "a": "Автоматическая взаимозаменяемость не подтверждена. Требуется сравнить полную маркировку, функцию, подключения и электрическую нагрузку.",
+            "q": "Подойдёт ли оно вместо другого DG150?"
+          },
+          {
+            "a": "Уточните состояние, точную комплектацию, количество, наличие, срок поставки, гарантию и цену конкретного предложения.",
+            "q": "Какие условия покупки нужно согласовать?"
+          },
+          {
+            "a": "Перейдите на [главную страницу Fouwell](https://www.fouwell.com/) и укажите DG150U-5, количество, приложите фотографии маркировки и описание условий работы.",
+            "q": "Как отправить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "DG150U-5: диапазон настройки 30–150 мбар, максимальное входное давление 600 мбар, 4-контактный штекер без ответной части, IP54.",
+      "overview": "The Kromschroder DG150U-5 is an adjustable gas pressure switch for pressure-monitoring duties in industrial gas and air systems. Its setting range is 30–150 mbar; 600 mbar is the maximum inlet pressure, not the setpoint range. The -5 version uses a four-pin plug without a socket.",
+      "sell_price": 24.05,
+      "overview_ru": "Kromschroder DG150U-5 — реле для контроля давления газа и воздуха в пределах условий, установленных производителем. Диапазон настройки составляет 30–150 мбар, а 600 мбар обозначает максимальное входное давление, не уставку срабатывания. Исполнение -5 имеет четырёхконтактный штекер без ответной части; перед заказом необходимо проверить подключение и требуемую комплектность.",
+      "price_source": "erp:quote",
+      "meta_description": "Kromschroder DG150U-5 gas pressure switch: 30-150 mbar adjustment, 600 mbar maximum inlet pressure. Check the 4-pin plug and socket requirements.",
+      "meta_description_ru": "Реле давления DG150U-5: настройка 30–150 мбар, максимум на входе 600 мбар. Проверьте разъём и комплектность.",
       "sell_price_currency": "USD",
-      "release": "WP20261210006"
+      "release": "WP20261210007"
     },
     {
       "cat": "spares",

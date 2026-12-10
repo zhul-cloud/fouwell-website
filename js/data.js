@@ -8096,6 +8096,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is a Kromschroder DG-series pressure switch for suitable gas and air pressure-monitoring duties.",
+        "q": "What is the DG150U-5?"
+      },
+      {
+        "a": "No. Its adjustment range is 30–150 mbar. The 600 mbar figure is the maximum inlet pressure.",
+        "q": "Can it be adjusted to 600 mbar?"
+      },
+      {
+        "a": "The -5 code denotes a four-pin plug without a socket. Confirm the mating connector and any separately required accessories.",
+        "q": "What should I check about the connector?"
+      },
+      {
+        "a": "No. Compare the full designation, pressure function, port arrangement and contact load as well.",
+        "q": "Does the same pressure range prove replacement compatibility?"
+      },
+      {
+        "a": "Confirm the actual item condition, configuration, quantity, availability, delivery, warranty and price in the quotation.",
+        "q": "What purchasing details need confirmation?"
+      },
+      {
+        "a": "Open the [Fouwell homepage](https://www.fouwell.com/) and submit DG150U-5 with your quantity, label photographs and operating requirements.",
+        "q": "How do I enquire through Fouwell?"
+      }
+    ],
+    "spec": "DG150U-5 pressure switch; 30–150 mbar adjustment; maximum inlet pressure 600 mbar; 4-pin plug without socket; IP54.",
+    "brand": "Kromschroder",
+    "model": "DG150U-5",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kromschroder-dg150u-5/9185.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Kromschroder DG150U-5 is an adjustable gas pressure switch for pressure-monitoring duties in industrial gas and air systems. Its setting range is 30–150 mbar; 600 mbar is the maximum inlet pressure, not the setpoint range. The -5 version uses a four-pin plug without a socket.",
+    "sell_price": 24.05,
+    "overview_ru": "Kromschroder DG150U-5 — реле для контроля давления газа и воздуха в пределах условий, установленных производителем. Диапазон настройки составляет 30–150 мбар, а 600 мбар обозначает максимальное входное давление, не уставку срабатывания. Исполнение -5 имеет четырёхконтактный штекер без ответной части; перед заказом необходимо проверить подключение и требуемую комплектность.",
+    "price_source": "erp:quote",
+    "meta_description": "Kromschroder DG150U-5 gas pressure switch: 30-150 mbar adjustment, 600 mbar maximum inlet pressure. Check the 4-pin plug and socket requirements.",
+    "meta_description_ru": "Реле давления DG150U-5: настройка 30–150 мбар, максимум на входе 600 мбар. Проверьте разъём и комплектность.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

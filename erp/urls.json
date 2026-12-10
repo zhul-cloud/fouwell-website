@@ -390,6 +390,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/kromschroder/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/kromschroder/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/ls-electric/",
   "lang": "en",
   "type": "brand"
@@ -2566,6 +2576,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/siemens-6es7138-4fb04-0ab0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/kromschroder-dg150u-5/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/kromschroder-dg150u-5/",
   "lang": "ru",
   "type": "product"
  },
