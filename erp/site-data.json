@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T02:11:40.980156691Z",
-  "release": "WP20261210002",
+  "generatedAt": "2026-12-10T02:16:00.568394360Z",
+  "release": "WP20261210003",
   "products": [
     {
       "cat": "controllers",
@@ -15337,6 +15337,7 @@
           }
         ]
       },
+      "release": "WP20261210002",
       "spec_ru": "В запросе указан модуль ввода-вывода CJ1W-0D232; производитель, точное обозначение и электрические характеристики требуют подтверждения.",
       "overview": "CJ1W-0D232 is the reference supplied in this I/O module request, not a verified manufacturer-and-model combination. Before sourcing a unit for an existing control system, confirm the brand and every character on the nameplate. Use the confirmed identity to review documentation, wiring requirements and replacement suitability.",
       "sell_price": 340,
@@ -15344,8 +15345,7 @@
       "price_source": "erp:manual",
       "meta_description": "CJ1W-0D232 identity check: confirm the nameplate, brand and exact part number before requesting specifications or a quotation.",
       "meta_description_ru": "Уточните производителя и точное обозначение CJ1W-0D232 по шильдику. Не переносите характеристики похожей модели без проверки идентичности.",
-      "sell_price_currency": "USD",
-      "release": "WP20261210002"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -15556,6 +15556,117 @@
       "meta_description": "Review Siemens 6ES7331-7KF02-0AB0 specifications, channel-group selection and connector requirements. Send your configuration for a quotation.",
       "meta_description_ru": "Siemens 6ES7331-7KF02-0AB0: параметры SM 331, группы каналов и проверка комплектации. Перед запросом цены уточните схему подключения и настройки.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "It is the complete Keyence special-order model reference used on this page.",
+          "q": "What does EV-112USO(2065) identify?"
+        },
+        {
+          "a": "Compare the entire marking, mounting type and connection arrangement, not just the M12 size.",
+          "q": "What should I compare first?"
+        },
+        {
+          "a": "No. The official configuration is two-wire N.O.; verify the wiring diagram before connecting it.",
+          "q": "Is a three-wire circuit assumed?"
+        },
+        {
+          "a": "No. Provide the equipment requirements and existing sensor details for a selection assessment.",
+          "q": "Is machine compatibility guaranteed?"
+        },
+        {
+          "a": "No. Request current condition, availability, pricing, delivery and warranty terms in the quotation.",
+          "q": "Are price and delivery fixed?"
+        },
+        {
+          "a": "Use the inquiry entry on the [Fouwell website](https://www.fouwell.com/) and include EV-112USO(2065), quantity and destination.",
+          "q": "How do I request a quote?"
+        }
+      ],
+      "slug": "keyence-ev-112uso2065",
+      "spec": "EV-series two-wire N.O. proximity sensor, M12 non-shielded, 12–24 VDC, with a 500 mm cable; verify mounting and load compatibility.",
+      "brand": "Keyence",
+      "model": "EV-112USO(2065)",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9130.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9130.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9129.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9128.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9127.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9126.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9125.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/11762.mp4",
+          "title": "Keyence EV-112USO(2065)"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Указывайте полную модель Keyence EV-112USO(2065), включая суффикс и номер в скобках.",
+            "q": "Какое обозначение указывать в заявке?"
+          },
+          {
+            "a": "Нет. Необходимо также проверить монтаж, подключение и параметры электрической цепи.",
+            "q": "Можно ли выбирать только по размеру M12?"
+          },
+          {
+            "a": "Двухпроводный, с нормально открытым режимом. Перед подключением получите соответствующую схему.",
+            "q": "Какой тип подключения указан производителем?"
+          },
+          {
+            "a": "Нет. Совпадения базового обозначения недостаточно для подтверждения взаимозаменяемости.",
+            "q": "Подтверждена ли прямая замена EV-112U?"
+          },
+          {
+            "a": "Состояние изделия, наличие, стоимость, сроки и гарантию необходимо подтвердить в коммерческом предложении.",
+            "q": "Какие условия поставки следует уточнить?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и укажите полную модель, количество, место доставки и данные оборудования.",
+            "q": "Как отправить запрос поставщику?"
+          }
+        ]
+      },
+      "spec_ru": "Датчик серии EV: двухпроводное подключение, НО, M12, неэкранированное исполнение, питание 12–24 VDC, кабель 500 мм; совместимость необходимо проверить.",
+      "overview": "Keyence EV-112USO(2065) is an EV-series proximity sensor identified as an EV-112U special-order model. It is intended for ferrous-metal detection, subject to target and installation requirements. Buyers should compare the complete label, mounting style, connection arrangement and load conditions before approving it for a machine or replacement request.",
+      "sell_price": 57.71,
+      "overview_ru": "Keyence EV-112USO(2065) — датчик приближения серии EV, обозначенный производителем как специальное исполнение EV-112U. Он предназначен для обнаружения ферромагнитных металлических объектов с учётом условий установки. При закупке для ремонта необходимо сверить полную маркировку, монтаж, подключение и параметры нагрузки. Совпадение базового обозначения или размера корпуса само по себе не подтверждает взаимозаменяемость.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "EV-112U",
+          "note": "官方将目标型号命名为 EV-112U Specially Ordered；这不是直接互换声明，须核对完整后缀、线缆、接插件、安装及电气条件"
+        }
+      ],
+      "meta_description": "Review the Keyence EV-112USO(2065) identity and selection requirements. Send your label photo, load details and required quantity to Fouwell.",
+      "meta_description_ru": "Подбор Keyence EV-112USO(2065): проверка маркировки, нагрузки и условий установки. Отправьте Fouwell фото датчика и требуемое количество.",
+      "sell_price_currency": "USD",
+      "release": "WP20261210003"
     },
     {
       "cat": "spares",

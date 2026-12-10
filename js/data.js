@@ -7920,6 +7920,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is the complete Keyence special-order model reference used on this page.",
+        "q": "What does EV-112USO(2065) identify?"
+      },
+      {
+        "a": "Compare the entire marking, mounting type and connection arrangement, not just the M12 size.",
+        "q": "What should I compare first?"
+      },
+      {
+        "a": "No. The official configuration is two-wire N.O.; verify the wiring diagram before connecting it.",
+        "q": "Is a three-wire circuit assumed?"
+      },
+      {
+        "a": "No. Provide the equipment requirements and existing sensor details for a selection assessment.",
+        "q": "Is machine compatibility guaranteed?"
+      },
+      {
+        "a": "No. Request current condition, availability, pricing, delivery and warranty terms in the quotation.",
+        "q": "Are price and delivery fixed?"
+      },
+      {
+        "a": "Use the inquiry entry on the [Fouwell website](https://www.fouwell.com/) and include EV-112USO(2065), quantity and destination.",
+        "q": "How do I request a quote?"
+      }
+    ],
+    "spec": "EV-series two-wire N.O. proximity sensor, M12 non-shielded, 12–24 VDC, with a 500 mm cable; verify mounting and load compatibility.",
+    "brand": "Keyence",
+    "model": "EV-112USO(2065)",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/9130.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Keyence EV-112USO(2065) is an EV-series proximity sensor identified as an EV-112U special-order model. It is intended for ferrous-metal detection, subject to target and installation requirements. Buyers should compare the complete label, mounting style, connection arrangement and load conditions before approving it for a machine or replacement request.",
+    "sell_price": 57.71,
+    "overview_ru": "Keyence EV-112USO(2065) — датчик приближения серии EV, обозначенный производителем как специальное исполнение EV-112U. Он предназначен для обнаружения ферромагнитных металлических объектов с учётом условий установки. При закупке для ремонта необходимо сверить полную маркировку, монтаж, подключение и параметры нагрузки. Совпадение базового обозначения или размера корпуса само по себе не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "EV-112U",
+        "note": "官方将目标型号命名为 EV-112U Specially Ordered；这不是直接互换声明，须核对完整后缀、线缆、接插件、安装及电气条件"
+      }
+    ],
+    "meta_description": "Review the Keyence EV-112USO(2065) identity and selection requirements. Send your label photo, load details and required quantity to Fouwell.",
+    "meta_description_ru": "Подбор Keyence EV-112USO(2065): проверка маркировки, нагрузки и условий установки. Отправьте Fouwell фото датчика и требуемое количество.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

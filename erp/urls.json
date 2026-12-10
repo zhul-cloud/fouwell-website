@@ -370,6 +370,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/keyence/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/keyence/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/kinco/",
   "lang": "en",
   "type": "brand"
@@ -2516,6 +2526,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/siemens-6es7-331-7kf02-0ab0/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/keyence-ev-112uso2065/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/keyence-ev-112uso2065/",
   "lang": "ru",
   "type": "product"
  },
