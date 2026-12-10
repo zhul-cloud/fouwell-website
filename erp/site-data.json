@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:58:22.094143879Z",
-  "release": "WP20261210013",
+  "generatedAt": "2026-12-10T08:58:56.896282381Z",
+  "release": "WP20261210014",
   "products": [
     {
       "cat": "controllers",
@@ -3275,6 +3275,12 @@
       ],
       "series": "XGT",
       "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/11434.mp4",
+          "title": "LS Electric XGF-PD4H"
+        }
+      ],
       "deep_ru": {
         "faq": [
           {
@@ -3303,7 +3309,6 @@
           }
         ]
       },
-      "release": "WP20261205006",
       "spec_ru": "LS Electric XGT, 4-осевой модуль позиционирования XGF-PD4H, импульсный выход с линейным драйвером, максимальная частота выходных импульсов 4 Mpps, максимальная частота входных импульсов энкодера 500 kpps, максимальная длина подключения 10 м",
       "linkedin": "XGF-PD4H.png",
       "overview": "The LS Electric XGF-PD4H is a four-axis positioning module for XGT PLC configurations. It provides line driver pulse output up to 4 Mpps for compatible drive interfaces. Use this page to identify the module and prepare a selection inquiry; confirm the CPU, firmware, wiring and required accessories before ordering.",
@@ -3319,7 +3324,8 @@
       "price_source": "ebay_ref",
       "meta_description": "Review the LS Electric XGF-PD4H: four axes, line driver pulse output up to 4 Mpps. Check CPU versions, drive interface and wiring before requesting a quote.",
       "meta_description_ru": "XGF-PD4H серии XGT: 4 оси, выход Line Driver до 4 Mpps. Проверьте версию CPU, интерфейс привода и подключение перед заказом.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261210014"
     },
     {
       "cat": "drives",
@@ -15868,12 +15874,12 @@
           }
         ]
       },
+      "release": "WP20261210013",
       "spec_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0; питание, контакты и выдержку времени следует сверить с паспортом точного исполнения.",
       "overview": "Siemens 3SK1121-1CB41-1AA0 is a safety relay for assessment within a machine or installation's safety-related control system. Use the full order number when sourcing this special version. Before selection, compare the applicable documentation with your circuit, installation conditions and required approvals; a similar model number does not establish interchangeability.",
       "overview_ru": "При закупке Siemens 3SK1121-1CB41-1AA0 важно сохранить полный заказной номер: это реле безопасности специального исполнения. Перед включением в спецификацию сравните документацию с электрической схемой, условиями установки и требованиями проекта. Совпадение семейства или сокращённого обозначения не подтверждает взаимозаменяемость. Для подбора замены потребуется проверка точного исполнения.",
       "meta_description": "Siemens 3SK1121-1CB41-1AA0 safety relay. Review the full order number and selection requirements before inquiry.",
-      "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом.",
-      "release": "WP20261210013"
+      "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом."
     },
     {
       "cat": "controllers",
