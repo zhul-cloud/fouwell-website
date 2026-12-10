@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:54:59.835126802Z",
-  "release": "WP20261210007",
+  "generatedAt": "2026-12-10T08:55:37.796915567Z",
+  "release": "WP20261210008",
   "products": [
     {
       "cat": "controllers",
@@ -16081,6 +16081,7 @@
           }
         ]
       },
+      "release": "WP20261210007",
       "spec_ru": "DG150U-5: диапазон настройки 30–150 мбар, максимальное входное давление 600 мбар, 4-контактный штекер без ответной части, IP54.",
       "overview": "The Kromschroder DG150U-5 is an adjustable gas pressure switch for pressure-monitoring duties in industrial gas and air systems. Its setting range is 30–150 mbar; 600 mbar is the maximum inlet pressure, not the setpoint range. The -5 version uses a four-pin plug without a socket.",
       "sell_price": 24.05,
@@ -16088,8 +16089,118 @@
       "price_source": "erp:quote",
       "meta_description": "Kromschroder DG150U-5 gas pressure switch: 30-150 mbar adjustment, 600 mbar maximum inlet pressure. Check the 4-pin plug and socket requirements.",
       "meta_description_ru": "Реле давления DG150U-5: настройка 30–150 мбар, максимум на входе 600 мбар. Проверьте разъём и комплектность.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "An Allen-Bradley PowerFlex 4 adjustable frequency AC drive in the 0.75 kW / 1 HP rating. ([rockwellautomation.com](https://www.rockwellautomation.com/en-us/products/details.22a-D2p3N104.html))",
+          "q": "What does 22A-D2P3N104 identify?"
+        },
+        {
+          "a": "They describe different sides of the drive: 2.3 A rated output current and 3.2 A input current. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+          "q": "Why are both 2.3 A and 3.2 A listed?"
+        },
+        {
+          "a": "No. The confirmed configuration is RS485; do not infer Ethernet or EtherNet/IP from a connector shape. ([configurator.rockwellautomation.com](https://configurator.rockwellautomation.com/api/Product/22A-D2P3N104/cutsheet))",
+          "q": "Is its RJ45-style serial connection proof of Ethernet capability?"
+        },
+        {
+          "a": "No. The listed 80 W × 152 H × 136 D mm values describe the standard A-frame IP20 drive body. Packaging dimensions require separate confirmation. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/um/22a-um001_-en-e.pdf))",
+          "q": "Are the dimensions shipping-box dimensions?"
+        },
+        {
+          "a": "No. Ask for the offered unit's condition, evidence, availability and delivery terms before ordering.",
+          "q": "Is a new unit or a fixed lead time guaranteed?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the catalog number, quantity, nameplate photo, motor details and delivery destination.",
+          "q": "How do I inquire through Fouwell?"
+        }
+      ],
+      "slug": "allen-bradley-powerflex-4-22a-d2p3n104",
+      "spec": "PowerFlex 4 AC drive, 0.75 kW (1 HP), 480 V AC-class three-phase input, 2.3 A output, Frame A, IP20, RS485.",
+      "brand": "Allen-Bradley",
+      "model": "22A-D2P3N104",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9179.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9179.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9178.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9176.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9175.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9174.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9173.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "PowerFlex 4",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/11923.mp4",
+          "title": "Allen-Bradley 22A-D2P3N104"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это частотный преобразователь Allen-Bradley PowerFlex 4 мощностью 0,75 кВт / 1 HP. ([rockwellautomation.com](https://www.rockwellautomation.com/en-us/products/details.22a-D2p3N104.html))",
+            "q": "Что представляет собой 22A-D2P3N104?"
+          },
+          {
+            "a": "Для этой конфигурации указано трёхфазное питание класса 480 В AC; в строке технических данных приведён диапазон 340–528 В AC. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+            "q": "Какое питание требуется?"
+          },
+          {
+            "a": "Нет. Это номинальный выходной ток. Указанный в технических данных входной ток составляет 3,2 А. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+            "q": "Ток 2,3 А относится ко входу?"
+          },
+          {
+            "a": "Нет. Необходимо сверить питание, ток двигателя, управление, связь, монтаж и параметры оборудования.",
+            "q": "Можно ли заменить привод только по мощности?"
+          },
+          {
+            "a": "Нет. Запросите сведения о конкретном предлагаемом экземпляре и согласуйте условия до оформления заказа.",
+            "q": "Подтверждены ли наличие и состояние изделия?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полный номер модели, количество, фото шильдика и место доставки. Укажите, нужен ли точный каталожный номер или оценка инженерной замены.",
+            "q": "Как отправить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "PowerFlex 4: 0,75 кВт (1 HP), трёхфазное питание класса 480 В AC, выходной ток 2,3 А, типоразмер A, IP20, RS485.",
+      "overview": "The Allen-Bradley 22A-D2P3N104 is a PowerFlex 4 AC drive rated at 0.75 kW / 1 HP with 2.3 A output current. It is a candidate for compatible motor-speed-control requirements using 480 V-class three-phase input. Check the motor, installation and control requirements before selecting an exact-model spare or considering an engineering replacement. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+      "sell_price": 352.67,
+      "overview_ru": "Allen-Bradley 22A-D2P3N104 — частотный преобразователь серии PowerFlex 4 мощностью 0,75 кВт (1 HP) с выходным током 2,3 А. Исполнение рассчитано на трёхфазное питание класса 480 В AC. Для подбора запасного привода необходимо сверить шильдик, параметры двигателя, схему управления и монтажные условия. Возможность инженерной замены оценивается отдельно. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "22A-D2P3N104",
+          "note": "官方型号页列出 25A-D2P3N104，替代类别为 Engineering Replacement（工程替代）。该关系不等于免改线、免改参数或机械直接互换；实施前须完成电气、控制、通信和安装核对。来源：S01。([rockwellautomation.com](https://www.rockwellautomation.com/en-us/products/details.22a-D2p3N104.html))"
+        }
+      ],
+      "meta_description": "PowerFlex 4 AC drive, 0.75 kW (1 HP), 480V three-phase input, 2.3 A output. Check the full model and request a quote.",
+      "meta_description_ru": "PowerFlex 4: 0,75 кВт, 1 HP, 480 В, 3 фазы, 2,3 А.",
       "sell_price_currency": "USD",
-      "release": "WP20261210007"
+      "release": "WP20261210008"
     },
     {
       "cat": "spares",

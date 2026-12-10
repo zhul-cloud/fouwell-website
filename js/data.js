@@ -8139,6 +8139,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "An Allen-Bradley PowerFlex 4 adjustable frequency AC drive in the 0.75 kW / 1 HP rating. ([rockwellautomation.com](https://www.rockwellautomation.com/en-us/products/details.22a-D2p3N104.html))",
+        "q": "What does 22A-D2P3N104 identify?"
+      },
+      {
+        "a": "They describe different sides of the drive: 2.3 A rated output current and 3.2 A input current. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+        "q": "Why are both 2.3 A and 3.2 A listed?"
+      },
+      {
+        "a": "No. The confirmed configuration is RS485; do not infer Ethernet or EtherNet/IP from a connector shape. ([configurator.rockwellautomation.com](https://configurator.rockwellautomation.com/api/Product/22A-D2P3N104/cutsheet))",
+        "q": "Is its RJ45-style serial connection proof of Ethernet capability?"
+      },
+      {
+        "a": "No. The listed 80 W × 152 H × 136 D mm values describe the standard A-frame IP20 drive body. Packaging dimensions require separate confirmation. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/um/22a-um001_-en-e.pdf))",
+        "q": "Are the dimensions shipping-box dimensions?"
+      },
+      {
+        "a": "No. Ask for the offered unit's condition, evidence, availability and delivery terms before ordering.",
+        "q": "Is a new unit or a fixed lead time guaranteed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the catalog number, quantity, nameplate photo, motor details and delivery destination.",
+        "q": "How do I inquire through Fouwell?"
+      }
+    ],
+    "spec": "PowerFlex 4 AC drive, 0.75 kW (1 HP), 480 V AC-class three-phase input, 2.3 A output, Frame A, IP20, RS485.",
+    "brand": "Allen-Bradley",
+    "model": "22A-D2P3N104",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/allen-bradley-powerflex-4-22a-d2p3n104/9179.jpg",
+    "series": "PowerFlex 4",
+    "status": "instock",
+    "overview": "The Allen-Bradley 22A-D2P3N104 is a PowerFlex 4 AC drive rated at 0.75 kW / 1 HP with 2.3 A output current. It is a candidate for compatible motor-speed-control requirements using 480 V-class three-phase input. Check the motor, installation and control requirements before selecting an exact-model spare or considering an engineering replacement. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+    "sell_price": 352.67,
+    "overview_ru": "Allen-Bradley 22A-D2P3N104 — частотный преобразователь серии PowerFlex 4 мощностью 0,75 кВт (1 HP) с выходным током 2,3 А. Исполнение рассчитано на трёхфазное питание класса 480 В AC. Для подбора запасного привода необходимо сверить шильдик, параметры двигателя, схему управления и монтажные условия. Возможность инженерной замены оценивается отдельно. ([literature.rockwellautomation.com](https://literature.rockwellautomation.com/idc/groups/literature/documents/td/22-td001_-en-p.pdf))",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "22A-D2P3N104",
+        "note": "官方型号页列出 25A-D2P3N104，替代类别为 Engineering Replacement（工程替代）。该关系不等于免改线、免改参数或机械直接互换；实施前须完成电气、控制、通信和安装核对。来源：S01。([rockwellautomation.com](https://www.rockwellautomation.com/en-us/products/details.22a-D2p3N104.html))"
+      }
+    ],
+    "meta_description": "PowerFlex 4 AC drive, 0.75 kW (1 HP), 480V three-phase input, 2.3 A output. Check the full model and request a quote.",
+    "meta_description_ru": "PowerFlex 4: 0,75 кВт, 1 HP, 480 В, 3 фазы, 2,3 А.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
