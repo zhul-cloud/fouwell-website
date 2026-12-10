@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-09T10:34:17.125737158Z",
-  "release": "WP20261209004",
+  "generatedAt": "2026-12-10T02:06:20.384293944Z",
+  "release": "WP20261210001",
   "products": [
     {
       "cat": "controllers",
@@ -15345,6 +15345,7 @@
           }
         ]
       },
+      "release": "WP20261209004",
       "spec_ru": "CJ1W-AD04U — модуль универсального ввода; перед заказом необходимо проверить изготовителя, конфигурацию контроллера и требования к входам.",
       "overview": "CJ1W-AD04U is documented by OMRON as an isolated-type universal input unit for controller-based signal acquisition. This guide helps buyers prepare a configuration review and quotation request. Confirm the actual unit's manufacturer, nameplate, input settings and terminal block before ordering, particularly when purchasing records contain inconsistent branding.",
       "sell_price": 201.11,
@@ -15352,8 +15353,112 @@
       "price_source": "erp:reference",
       "meta_description": "Review CJ1W-AD04U input-module selection: confirm the nameplate, controller, input configuration and terminal block before requesting a quotation.",
       "meta_description_ru": "Проверка CJ1W-AD04U перед закупкой: изготовитель на шильдике, модель контроллера, входные сигналы, настройки и комплектность клеммного блока.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "No. It is an analog input module, not a CPU or a complete control system.",
+          "q": "Is this a complete PLC?"
+        },
+        {
+          "a": "It is 6ES7331-7KF02-0AB0; the spaced input designation is 6ES7 331-7KF02-0AB0.",
+          "q": "What is the manufacturer part number?"
+        },
+        {
+          "a": "The verified data sheet marks the 0 to +10 V range as unsupported. Do not assume that range is selectable; review the documented ranges and your engineering requirements.",
+          "q": "Can I use it as a native 0–10 V input module?"
+        },
+        {
+          "a": "No automatic interchangeability is established. Compare the complete order number, configuration and wiring.",
+          "q": "Can another SM 331 replace it directly?"
+        },
+        {
+          "a": "Confirm condition, available quantity, test evidence, accessories, delivery terms and warranty before placing an order.",
+          "q": "What purchasing details need confirmation?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete order number, quantity, destination and installed-configuration details.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "siemens-6es7-331-7kf02-0ab0",
+      "spec": "SIMATIC S7-300 SM 331 analog input module, 8 AI, 4 inputs for resistance measurement, 24 V DC load supply, required 20-pin front connector.",
+      "brand": "Siemens",
+      "model": "6ES7 331-7KF02-0AB0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9160.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9160.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9159.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9158.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9157.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9156.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9155.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/11929.mp4",
+          "title": "Siemens 6ES7 331-7KF02-0AB0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Нет. Это модуль аналогового ввода, а не CPU и не готовая система управления.",
+            "q": "Это процессорный модуль ПЛК?"
+          },
+          {
+            "a": "Используйте полный номер Siemens 6ES7331-7KF02-0AB0, сохраняя все символы суффикса.",
+            "q": "Как правильно указать артикул?"
+          },
+          {
+            "a": "Нет. В технических данных для измерения сопротивления указаны четыре входа.",
+            "q": "Можно ли измерять сопротивление по восьми входам?"
+          },
+          {
+            "a": "В проверенном техническом листе диапазон 0…+10 В обозначен как неподдерживаемый. Подбор следует выполнять по фактически указанным диапазонам.",
+            "q": "Можно ли выбрать штатный диапазон 0–10 В?"
+          },
+          {
+            "a": "Предоставьте маркировку установленного изделия, конфигурацию проекта, типы сигналов, настройки групп и схему подключения. Отдельно согласуйте состояние и комплектность.",
+            "q": "Что требуется для проверки замены?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полный артикул, количество, страну доставки и требования к поставке.",
+            "q": "Как направить запрос цены?"
+          }
+        ]
+      },
+      "spec_ru": "SIMATIC S7-300 SM 331: 8 аналоговых входов, 4 входа при измерении сопротивления, питание нагрузки 24 В DC, требуется фронтальный соединитель на 20 контактов.",
+      "overview": "The Siemens 6ES7331-7KF02-0AB0 is an SM 331 analog input module in the SIMATIC S7-300 family. It is a candidate for compatible analog signal acquisition and maintenance replacement tasks. Before ordering, compare the installed module, measuring mode, channel-group configuration and required front connector with your project.",
+      "sell_price": 56.11,
+      "overview_ru": "Siemens 6ES7331-7KF02-0AB0 — модуль аналогового ввода SM 331 семейства SIMATIC S7-300. Его можно рассматривать для совместимых измерительных задач и замены установленного модуля после технической проверки. До заказа необходимо сопоставить полный артикул, схему подключения датчиков, настройки парных каналов и требуемую комплектацию. Совпадение названия серии само по себе не подтверждает взаимозаменяемость.",
+      "price_source": "erp:quote",
+      "meta_description": "Review Siemens 6ES7331-7KF02-0AB0 specifications, channel-group selection and connector requirements. Send your configuration for a quotation.",
+      "meta_description_ru": "Siemens 6ES7331-7KF02-0AB0: параметры SM 331, группы каналов и проверка комплектации. Перед запросом цены уточните схему подключения и настройки.",
       "sell_price_currency": "USD",
-      "release": "WP20261209004"
+      "release": "WP20261210001"
     },
     {
       "cat": "spares",

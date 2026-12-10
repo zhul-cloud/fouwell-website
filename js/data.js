@@ -7839,6 +7839,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "No. It is an analog input module, not a CPU or a complete control system.",
+        "q": "Is this a complete PLC?"
+      },
+      {
+        "a": "It is 6ES7331-7KF02-0AB0; the spaced input designation is 6ES7 331-7KF02-0AB0.",
+        "q": "What is the manufacturer part number?"
+      },
+      {
+        "a": "The verified data sheet marks the 0 to +10 V range as unsupported. Do not assume that range is selectable; review the documented ranges and your engineering requirements.",
+        "q": "Can I use it as a native 0–10 V input module?"
+      },
+      {
+        "a": "No automatic interchangeability is established. Compare the complete order number, configuration and wiring.",
+        "q": "Can another SM 331 replace it directly?"
+      },
+      {
+        "a": "Confirm condition, available quantity, test evidence, accessories, delivery terms and warranty before placing an order.",
+        "q": "What purchasing details need confirmation?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete order number, quantity, destination and installed-configuration details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SIMATIC S7-300 SM 331 analog input module, 8 AI, 4 inputs for resistance measurement, 24 V DC load supply, required 20-pin front connector.",
+    "brand": "Siemens",
+    "model": "6ES7 331-7KF02-0AB0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/9160.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Siemens 6ES7331-7KF02-0AB0 is an SM 331 analog input module in the SIMATIC S7-300 family. It is a candidate for compatible analog signal acquisition and maintenance replacement tasks. Before ordering, compare the installed module, measuring mode, channel-group configuration and required front connector with your project.",
+    "sell_price": 56.11,
+    "overview_ru": "Siemens 6ES7331-7KF02-0AB0 — модуль аналогового ввода SM 331 семейства SIMATIC S7-300. Его можно рассматривать для совместимых измерительных задач и замены установленного модуля после технической проверки. До заказа необходимо сопоставить полный артикул, схему подключения датчиков, настройки парных каналов и требуемую комплектацию. Совпадение названия серии само по себе не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Siemens 6ES7331-7KF02-0AB0 specifications, channel-group selection and connector requirements. Send your configuration for a quotation.",
+    "meta_description_ru": "Siemens 6ES7331-7KF02-0AB0: параметры SM 331, группы каналов и проверка комплектации. Перед запросом цены уточните схему подключения и настройки.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
