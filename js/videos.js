@@ -155,4 +155,5 @@ const PRODUCT_VIDEOS = {
   "Z966": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pepperlfuchs-z966/11911.mp4","title":"Pepperl+Fuchs Z966"}],
   "DTK4896C12": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/11913.mp4","title":"Delta DTK4896C12"}],
   "E2K-C25MF1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25mf1/11915.mp4","title":"OMRON E2K-C25MF1"}],
+  "6ES71314BF000AA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/11919.mp4","title":"Siemens 6ES71314BF000AA0"}],
 };

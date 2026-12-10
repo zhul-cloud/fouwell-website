@@ -8342,6 +8342,54 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It is an ET 200S digital input electronic module. It should not be selected as a standalone CPU. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
+        "q": "Is 6ES71314BF000AA0 a CPU or an input module?"
+      },
+      {
+        "a": "The manufacturer format is 6ES7131-4BF00-0AA0. Use the full number when comparing documents and labels.",
+        "q": "Why does the manual show a differently formatted number?"
+      },
+      {
+        "a": "Check the terminal module, interface order number, firmware requirements and sensor wiring against the manual.",
+        "q": "What should I check besides voltage and channel count?"
+      },
+      {
+        "a": "No replacement equivalence is established on this page. Request a documented engineering comparison before accepting an alternative.",
+        "q": "Is another suffix an approved replacement?"
+      },
+      {
+        "a": "No. Confirm the proposed item and commercial conditions in the quotation.",
+        "q": "Are stock, condition and delivery guaranteed by this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete part number, required quantity, station details and delivery destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SIMATIC ET 200S digital input electronic module, 8DI, 24 V DC nominal input, 15 mm width; manufacturer part number 6ES7131-4BF00-0AA0.",
+    "brand": "Siemens",
+    "model": "6ES71314BF000AA0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9191.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Siemens 6ES71314BF000AA0 is an ET 200S digital input electronic module for a compatible distributed I/O station. Identified by manufacturer part number 6ES7131-4BF00-0AA0, it provides eight inputs rated at 24 V DC. It is not a PLC CPU; check terminal and interface requirements before ordering. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
+    "sell_price": 12.82,
+    "overview_ru": "Siemens 6ES71314BF000AA0 — электронный модуль дискретных входов системы ET 200S, а не центральный процессор ПЛК. Артикул изготовителя: 6ES7131-4BF00-0AA0. Модуль имеет восемь входов с номинальным напряжением 24 В DC. Перед закупкой необходимо сверить терминальный модуль, интерфейсный модуль и требования к версии прошивки с документацией установленной станции. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "6ES7131-4BF00-0AA0",
+        "note": "以下均为配套端子模块，不是替代输入模块：弹簧端子 TM-E15C26-A1（6ES7193-4CA50-0AA0）、TM-E15C24-01（6ES7193-4CB30-0AA0）；螺钉端子 TM-E15S26-A1（6ES7193-4CA40-0AA0）、TM-E15S24-01（6ES7193-4CB20-0AA0）；Fast Connect 端子 TM-E15N26-A1（6ES7193-4CA80-0AA0）、TM-E15N24-01（6ES7193-4CB70-0AA0）。依据 S01 第 8 页；不能据此推断其他后缀可直接替换。"
+      }
+    ],
+    "meta_description": "Siemens 6ES71314BF000AA0: ET 200S, 8DI, 24 V DC, 15 mm. Confirm terminal module and interface compatibility.",
+    "meta_description_ru": "Siemens 6ES71314BF000AA0: 8 входов, 24 В DC, ширина 15 мм. Проверьте совместимость перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

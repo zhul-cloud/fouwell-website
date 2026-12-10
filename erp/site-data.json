@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:57:15.441047560Z",
-  "release": "WP20261210011",
+  "generatedAt": "2026-12-10T08:57:50.728179899Z",
+  "release": "WP20261210012",
   "products": [
     {
       "cat": "controllers",
@@ -16523,6 +16523,7 @@
           }
         ]
       },
+      "release": "WP20261210011",
       "spec_ru": "Ёмкостный датчик, PNP NO, 3-проводное подключение; номинальное питание 12–24 VDC; расстояние 25 мм для стандартного объекта, регулировка 3–25 мм; стандартный кабель 2 м.",
       "overview": "The OMRON E2K-C25MF1 is a capacitive proximity sensor for detecting conductors and dielectrics. It uses a PNP normally open output. Buyers should match the electrical interface, target material, sensing gap and cable configuration before selecting it for a machine or maintenance requirement.([automation.omron.com](https://automation.omron.com/en/us/products/family/E2K-C/e2k-c25mf1))",
       "sell_price": 5.61,
@@ -16544,8 +16545,118 @@
       ],
       "meta_description": "OMRON E2K-C25MF1 capacitive sensor with PNP NO output. Check sensing conditions and request a quote.",
       "meta_description_ru": "OMRON E2K-C25MF1: PNP NO, 12–24 VDC, 25 мм. Подбор по материалу объекта и условиям монтажа.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "It is an ET 200S digital input electronic module. It should not be selected as a standalone CPU. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
+          "q": "Is 6ES71314BF000AA0 a CPU or an input module?"
+        },
+        {
+          "a": "The manufacturer format is 6ES7131-4BF00-0AA0. Use the full number when comparing documents and labels.",
+          "q": "Why does the manual show a differently formatted number?"
+        },
+        {
+          "a": "Check the terminal module, interface order number, firmware requirements and sensor wiring against the manual.",
+          "q": "What should I check besides voltage and channel count?"
+        },
+        {
+          "a": "No replacement equivalence is established on this page. Request a documented engineering comparison before accepting an alternative.",
+          "q": "Is another suffix an approved replacement?"
+        },
+        {
+          "a": "No. Confirm the proposed item and commercial conditions in the quotation.",
+          "q": "Are stock, condition and delivery guaranteed by this page?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete part number, required quantity, station details and delivery destination.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "siemens-6es71314bf000aa0",
+      "spec": "SIMATIC ET 200S digital input electronic module, 8DI, 24 V DC nominal input, 15 mm width; manufacturer part number 6ES7131-4BF00-0AA0.",
+      "brand": "Siemens",
+      "model": "6ES71314BF000AA0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9191.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9191.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9190.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9189.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9188.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9187.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/9186.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es71314bf000aa0/11919.mp4",
+          "title": "Siemens 6ES71314BF000AA0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Нет. Это электронный модуль дискретных входов ET 200S. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
+            "q": "Это центральный процессор ПЛК?"
+          },
+          {
+            "a": "Укажите 6ES7131-4BF00-0AA0 полностью; обозначение в ERP — 6ES71314BF000AA0.",
+            "q": "Какой артикул указывать в заявке?"
+          },
+          {
+            "a": "Нет. Необходимо также проверить терминальный и интерфейсный модули, прошивку и схему подключения.",
+            "q": "Достаточно ли совпадения напряжения и числа входов?"
+          },
+          {
+            "a": "Только после документированной проверки совместимости; автоматическая взаимозаменяемость не заявлена.",
+            "q": "Можно ли принять модуль с другим суффиксом?"
+          },
+          {
+            "a": "Нет. Эти условия, а также комплектность и срок поставки подтверждаются отдельно в предложении.",
+            "q": "Подтверждает ли страница наличие и состояние товара?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полный артикул, количество, данные станции и место доставки.",
+            "q": "Как запросить коммерческое предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Электронный модуль дискретных входов SIMATIC ET 200S: 8 входов, номинальное напряжение 24 В DC, ширина 15 мм; артикул 6ES7131-4BF00-0AA0.",
+      "overview": "The Siemens 6ES71314BF000AA0 is an ET 200S digital input electronic module for a compatible distributed I/O station. Identified by manufacturer part number 6ES7131-4BF00-0AA0, it provides eight inputs rated at 24 V DC. It is not a PLC CPU; check terminal and interface requirements before ordering. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
+      "sell_price": 12.82,
+      "overview_ru": "Siemens 6ES71314BF000AA0 — электронный модуль дискретных входов системы ET 200S, а не центральный процессор ПЛК. Артикул изготовителя: 6ES7131-4BF00-0AA0. Модуль имеет восемь входов с номинальным напряжением 24 В DC. Перед закупкой необходимо сверить терминальный модуль, интерфейсный модуль и требования к версии прошивки с документацией установленной станции. ([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/564/25511564/att_107651/v1/et200s_8di_dc24v_manual_en-US_en-US.pdf#page=1))",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "6ES7131-4BF00-0AA0",
+          "note": "以下均为配套端子模块，不是替代输入模块：弹簧端子 TM-E15C26-A1（6ES7193-4CA50-0AA0）、TM-E15C24-01（6ES7193-4CB30-0AA0）；螺钉端子 TM-E15S26-A1（6ES7193-4CA40-0AA0）、TM-E15S24-01（6ES7193-4CB20-0AA0）；Fast Connect 端子 TM-E15N26-A1（6ES7193-4CA80-0AA0）、TM-E15N24-01（6ES7193-4CB70-0AA0）。依据 S01 第 8 页；不能据此推断其他后缀可直接替换。"
+        }
+      ],
+      "meta_description": "Siemens 6ES71314BF000AA0: ET 200S, 8DI, 24 V DC, 15 mm. Confirm terminal module and interface compatibility.",
+      "meta_description_ru": "Siemens 6ES71314BF000AA0: 8 входов, 24 В DC, ширина 15 мм. Проверьте совместимость перед заказом.",
       "sell_price_currency": "USD",
-      "release": "WP20261210011"
+      "release": "WP20261210012"
     },
     {
       "cat": "spares",
