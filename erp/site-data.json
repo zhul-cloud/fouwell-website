@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T07:15:34.288253953Z",
-  "release": "WP20261210004",
+  "generatedAt": "2026-12-10T08:53:49.382790271Z",
+  "release": "WP20261210005",
   "products": [
     {
       "cat": "controllers",
@@ -15763,6 +15763,7 @@
           }
         ]
       },
+      "release": "WP20261210004",
       "spec_ru": "Преобразователь частоты Mitsubishi Electric FR-E700, модель FR-E740-5.5K-CHT; заявка на 5,5 кВт, параметры поставляемого устройства необходимо сверить по шильдику.",
       "overview": "The Mitsubishi Electric FR-E740-5.5K-CHT is an FR-E700 series inverter requested with a 5.5 kW power reference. It is a model-specific sourcing option for buyers reviewing an existing installation. Confirm the complete nameplate, motor requirements and control arrangement before ordering; matching power alone does not establish replacement compatibility.",
       "sell_price": 346.26,
@@ -15770,8 +15771,109 @@
       "price_source": "erp:quote",
       "meta_description": "Identify the Mitsubishi Electric FR-E740-5.5K-CHT 5.5 kW inverter. Review the full model suffix and send motor and nameplate details for a quotation.",
       "meta_description_ru": "FR-E740-5.5K-CHT серии FR-E700: запрос на 5,5 кВт. Перед заказом проверьте шильдик, параметры двигателя и требования к управлению. Запросите предложение.",
-      "sell_price_currency": "USD",
-      "release": "WP20261210004"
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "It is a Siemens safety relay explicitly identified in the manufacturer's special-version documentation.",
+          "q": "What is Siemens 3SK1121-1CB41-1AA0?"
+        },
+        {
+          "a": "It distinguishes the complete requested version. Do not remove it when comparing documents or placing an order.",
+          "q": "Why is the -1AA0 suffix important?"
+        },
+        {
+          "a": "No. Verify those values using the exact-version data sheet before selection; ordinary-model values have not been adopted here.",
+          "q": "Does this page establish the supply and timing values?"
+        },
+        {
+          "a": "Not on the basis of the family name. Compare exact part numbers, wiring, functionality, installation and approval requirements first.",
+          "q": "Can I replace another 3SK1 relay directly?"
+        },
+        {
+          "a": "The March 2022 special-version manual states that these versions lack UL/CSA approval. Obtain current exact-model evidence if your project requires them.",
+          "q": "What approval restriction should I check?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and use the inquiry entry with the complete model, quantity, destination and technical requirements.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "siemens-3sk1121-1cb41-1aa0",
+      "spec": "Siemens 3SK1121-1CB41-1AA0 safety relay; verify supply, contact configuration and timing against the exact-version data sheet.",
+      "brand": "Siemens",
+      "model": "3SK1121-1CB41-1AA0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9166.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9166.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9165.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9164.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9163.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9162.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9161.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/11927.mp4",
+          "title": "Siemens 3SK1121-1CB41-1AA0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Реле безопасности Siemens с полным номером 3SK1121-1CB41-1AA0.",
+            "q": "Какое изделие указано на странице?"
+          },
+          {
+            "a": "Нет. Полное обозначение необходимо для проверки исполнения и документов.",
+            "q": "Можно ли убрать суффикс при заказе?"
+          },
+          {
+            "a": "Для полного номера эти параметры необходимо проверить по соответствующему паспорту; значения модели без суффикса здесь не приняты автоматически.",
+            "q": "Подтверждены ли напряжение питания и выдержка времени?"
+          },
+          {
+            "a": "Это требует проверки схемы, функций, нагрузки, установки и требований к одобрениям. Общая серия не доказывает взаимозаменяемость.",
+            "q": "Подойдёт ли оно вместо другого реле 3SK1?"
+          },
+          {
+            "a": "Руководство специальных исполнений от марта 2022 года указывает отсутствие этих одобрений. При обязательном требовании запросите актуальные документы на точную модель.",
+            "q": "Что учитывать по UL/CSA?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полное обозначение, количество, место доставки и технические требования через форму запроса.",
+            "q": "Как направить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0; питание, контакты и выдержку времени следует сверить с паспортом точного исполнения.",
+      "overview": "Siemens 3SK1121-1CB41-1AA0 is a safety relay for assessment within a machine or installation's safety-related control system. Use the full order number when sourcing this special version. Before selection, compare the applicable documentation with your circuit, installation conditions and required approvals; a similar model number does not establish interchangeability.",
+      "overview_ru": "При закупке Siemens 3SK1121-1CB41-1AA0 важно сохранить полный заказной номер: это реле безопасности специального исполнения. Перед включением в спецификацию сравните документацию с электрической схемой, условиями установки и требованиями проекта. Совпадение семейства или сокращённого обозначения не подтверждает взаимозаменяемость. Для подбора замены потребуется проверка точного исполнения.",
+      "meta_description": "Siemens 3SK1121-1CB41-1AA0 safety relay. Review the full order number and selection requirements before inquiry.",
+      "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом.",
+      "release": "WP20261210005"
     },
     {
       "cat": "spares",

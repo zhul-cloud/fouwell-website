@@ -8010,6 +8010,45 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is a Siemens safety relay explicitly identified in the manufacturer's special-version documentation.",
+        "q": "What is Siemens 3SK1121-1CB41-1AA0?"
+      },
+      {
+        "a": "It distinguishes the complete requested version. Do not remove it when comparing documents or placing an order.",
+        "q": "Why is the -1AA0 suffix important?"
+      },
+      {
+        "a": "No. Verify those values using the exact-version data sheet before selection; ordinary-model values have not been adopted here.",
+        "q": "Does this page establish the supply and timing values?"
+      },
+      {
+        "a": "Not on the basis of the family name. Compare exact part numbers, wiring, functionality, installation and approval requirements first.",
+        "q": "Can I replace another 3SK1 relay directly?"
+      },
+      {
+        "a": "The March 2022 special-version manual states that these versions lack UL/CSA approval. Obtain current exact-model evidence if your project requires them.",
+        "q": "What approval restriction should I check?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and use the inquiry entry with the complete model, quantity, destination and technical requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Siemens 3SK1121-1CB41-1AA0 safety relay; verify supply, contact configuration and timing against the exact-version data sheet.",
+    "brand": "Siemens",
+    "model": "3SK1121-1CB41-1AA0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/9166.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 3SK1121-1CB41-1AA0 is a safety relay for assessment within a machine or installation's safety-related control system. Use the full order number when sourcing this special version. Before selection, compare the applicable documentation with your circuit, installation conditions and required approvals; a similar model number does not establish interchangeability.",
+    "overview_ru": "При закупке Siemens 3SK1121-1CB41-1AA0 важно сохранить полный заказной номер: это реле безопасности специального исполнения. Перед включением в спецификацию сравните документацию с электрической схемой, условиями установки и требованиями проекта. Совпадение семейства или сокращённого обозначения не подтверждает взаимозаменяемость. Для подбора замены потребуется проверка точного исполнения.",
+    "meta_description": "Siemens 3SK1121-1CB41-1AA0 safety relay. Review the full order number and selection requirements before inquiry.",
+    "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом."
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
