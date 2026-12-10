@@ -145,4 +145,5 @@ const PRODUCT_VIDEOS = {
   "H3DK-A2ET": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-h3dk-h3dk-a2et/11780.mp4","title":"OMRON H3DK-A2ET"}],
   "CJ1W-AD04U": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-ad04u/11770.mp4","title":"Mitsubishi Electric CJ1W-AD04U"}],
   "6ES7 331-7KF02-0AB0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7-331-7kf02-0ab0/11929.mp4","title":"Siemens 6ES7 331-7KF02-0AB0"}],
+  "CJ1W-0D232": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/11766.mp4","title":"Mitsubishi Electric CJ1W-0D232"}],
 };

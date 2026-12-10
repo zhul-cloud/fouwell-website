@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T02:06:20.384293944Z",
-  "release": "WP20261210001",
+  "generatedAt": "2026-12-10T02:11:40.980156691Z",
+  "release": "WP20261210002",
   "products": [
     {
       "cat": "controllers",
@@ -15254,6 +15254,103 @@
       "cat": "controllers",
       "faq": [
         {
+          "a": "It is the requester-supplied I/O module reference; the exact product identity remains unverified.",
+          "q": "What is CJ1W-0D232 in this request?"
+        },
+        {
+          "a": "A changed character can point to different documentation. Confirm the physical label rather than normalizing the reference automatically.",
+          "q": "Why does 0 versus O matter?"
+        },
+        {
+          "a": "This research did not establish that manufacturer-and-model combination. Further identification evidence is required.",
+          "q": "Is this a verified Mitsubishi Electric model?"
+        },
+        {
+          "a": "Not reliably. Provide the nameplate, controller model and wiring information first.",
+          "q": "Can specifications or replacements be recommended now?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the exact reference, photographs, quantity and destination.",
+          "q": "How do I contact Fouwell about this request?"
+        }
+      ],
+      "slug": "mitsubishi-electric-cj1w-0d232",
+      "spec": "Requested I/O module reference CJ1W-0D232; manufacturer, exact identity and electrical specifications require confirmation.",
+      "brand": "Mitsubishi Electric",
+      "model": "CJ1W-0D232",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9118.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9118.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9117.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9116.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9115.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9114.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9113.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/11766.mp4",
+          "title": "Mitsubishi Electric CJ1W-0D232"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это обозначение, предоставленное заказчиком для модуля ввода-вывода; точная идентичность изделия пока не подтверждена.",
+            "q": "Что означает CJ1W-0D232 в этой заявке?"
+          },
+          {
+            "a": "Да. Сверьте символ по шильдику и официальной документации, не заменяя его автоматически.",
+            "q": "Нужно ли различать 0 и O?"
+          },
+          {
+            "a": "Соответствие этого бренда указанному обозначению не установлено.",
+            "q": "Подтвержден ли бренд Mitsubishi Electric?"
+          },
+          {
+            "a": "Нет. Сначала нужны точный артикул, модель контроллера и данные подключения.",
+            "q": "Можно ли сразу подобрать замену?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и приложите фотографии маркировки, количество и место доставки.",
+            "q": "Как отправить запрос Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "В запросе указан модуль ввода-вывода CJ1W-0D232; производитель, точное обозначение и электрические характеристики требуют подтверждения.",
+      "overview": "CJ1W-0D232 is the reference supplied in this I/O module request, not a verified manufacturer-and-model combination. Before sourcing a unit for an existing control system, confirm the brand and every character on the nameplate. Use the confirmed identity to review documentation, wiring requirements and replacement suitability.",
+      "sell_price": 340,
+      "overview_ru": "В заявке на модуль ввода-вывода указано обозначение CJ1W-0D232 и бренд Mitsubishi Electric. Такое сочетание пока не подтверждено. Перед заказом для существующей системы управления необходимо сверить производителя и каждый символ на шильдике, особенно цифру 0 и букву O. Только после этого можно выбирать документацию и оценивать возможность замены установленного модуля.",
+      "price_source": "erp:manual",
+      "meta_description": "CJ1W-0D232 identity check: confirm the nameplate, brand and exact part number before requesting specifications or a quotation.",
+      "meta_description_ru": "Уточните производителя и точное обозначение CJ1W-0D232 по шильдику. Не переносите характеристики похожей модели без проверки идентичности.",
+      "sell_price_currency": "USD",
+      "release": "WP20261210002"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
           "a": "OMRON documentation identifies it as an isolated-type universal input unit. Confirm that the offered physical unit matches that documentation.",
           "q": "What is CJ1W-AD04U?"
         },
@@ -15450,6 +15547,7 @@
           }
         ]
       },
+      "release": "WP20261210001",
       "spec_ru": "SIMATIC S7-300 SM 331: 8 аналоговых входов, 4 входа при измерении сопротивления, питание нагрузки 24 В DC, требуется фронтальный соединитель на 20 контактов.",
       "overview": "The Siemens 6ES7331-7KF02-0AB0 is an SM 331 analog input module in the SIMATIC S7-300 family. It is a candidate for compatible analog signal acquisition and maintenance replacement tasks. Before ordering, compare the installed module, measuring mode, channel-group configuration and required front connector with your project.",
       "sell_price": 56.11,
@@ -15457,8 +15555,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review Siemens 6ES7331-7KF02-0AB0 specifications, channel-group selection and connector requirements. Send your configuration for a quotation.",
       "meta_description_ru": "Siemens 6ES7331-7KF02-0AB0: параметры SM 331, группы каналов и проверка комплектации. Перед запросом цены уточните схему подключения и настройки.",
-      "sell_price_currency": "USD",
-      "release": "WP20261210001"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",

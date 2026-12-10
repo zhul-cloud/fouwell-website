@@ -7800,6 +7800,44 @@ const PRODUCTS = [
     "cat": "controllers",
     "faq": [
       {
+        "a": "It is the requester-supplied I/O module reference; the exact product identity remains unverified.",
+        "q": "What is CJ1W-0D232 in this request?"
+      },
+      {
+        "a": "A changed character can point to different documentation. Confirm the physical label rather than normalizing the reference automatically.",
+        "q": "Why does 0 versus O matter?"
+      },
+      {
+        "a": "This research did not establish that manufacturer-and-model combination. Further identification evidence is required.",
+        "q": "Is this a verified Mitsubishi Electric model?"
+      },
+      {
+        "a": "Not reliably. Provide the nameplate, controller model and wiring information first.",
+        "q": "Can specifications or replacements be recommended now?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the exact reference, photographs, quantity and destination.",
+        "q": "How do I contact Fouwell about this request?"
+      }
+    ],
+    "spec": "Requested I/O module reference CJ1W-0D232; manufacturer, exact identity and electrical specifications require confirmation.",
+    "brand": "Mitsubishi Electric",
+    "model": "CJ1W-0D232",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-cj1w-0d232/9118.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "CJ1W-0D232 is the reference supplied in this I/O module request, not a verified manufacturer-and-model combination. Before sourcing a unit for an existing control system, confirm the brand and every character on the nameplate. Use the confirmed identity to review documentation, wiring requirements and replacement suitability.",
+    "sell_price": 340,
+    "overview_ru": "В заявке на модуль ввода-вывода указано обозначение CJ1W-0D232 и бренд Mitsubishi Electric. Такое сочетание пока не подтверждено. Перед заказом для существующей системы управления необходимо сверить производителя и каждый символ на шильдике, особенно цифру 0 и букву O. Только после этого можно выбирать документацию и оценивать возможность замены установленного модуля.",
+    "price_source": "erp:manual",
+    "meta_description": "CJ1W-0D232 identity check: confirm the nameplate, brand and exact part number before requesting specifications or a quotation.",
+    "meta_description_ru": "Уточните производителя и точное обозначение CJ1W-0D232 по шильдику. Не переносите характеристики похожей модели без проверки идентичности.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "controllers",
+    "faq": [
+      {
         "a": "OMRON documentation identifies it as an isolated-type universal input unit. Confirm that the offered physical unit matches that documentation.",
         "q": "What is CJ1W-AD04U?"
       },
