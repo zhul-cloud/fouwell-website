@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:53:49.382790271Z",
-  "release": "WP20261210005",
+  "generatedAt": "2026-12-10T08:54:29.488509375Z",
+  "release": "WP20261210006",
   "products": [
     {
       "cat": "controllers",
@@ -15868,12 +15868,123 @@
           }
         ]
       },
+      "release": "WP20261210005",
       "spec_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0; питание, контакты и выдержку времени следует сверить с паспортом точного исполнения.",
       "overview": "Siemens 3SK1121-1CB41-1AA0 is a safety relay for assessment within a machine or installation's safety-related control system. Use the full order number when sourcing this special version. Before selection, compare the applicable documentation with your circuit, installation conditions and required approvals; a similar model number does not establish interchangeability.",
       "overview_ru": "При закупке Siemens 3SK1121-1CB41-1AA0 важно сохранить полный заказной номер: это реле безопасности специального исполнения. Перед включением в спецификацию сравните документацию с электрической схемой, условиями установки и требованиями проекта. Совпадение семейства или сокращённого обозначения не подтверждает взаимозаменяемость. Для подбора замены потребуется проверка точного исполнения.",
       "meta_description": "Siemens 3SK1121-1CB41-1AA0 safety relay. Review the full order number and selection requirements before inquiry.",
-      "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом.",
-      "release": "WP20261210005"
+      "meta_description_ru": "Реле безопасности Siemens 3SK1121-1CB41-1AA0. Проверка исполнения перед заказом."
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "It is an ET 200S PROFIsafe fail-safe digital output electronic module with four P/M switching outputs.",
+          "q": "What is Siemens 6ES7138-4FB04-0AB0?"
+        },
+        {
+          "a": "Check the rated 2 A per channel and the separate module total-current limits for your temperature and installation orientation.",
+          "q": "Which current limits should I compare with my load?"
+        },
+        {
+          "a": "No. The cited Siemens manual specifies that parallel connection of two outputs is not possible.([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/437/12490437/att_878865/v1/et200s_f_operating_manual_en-US_en-US.pdf))",
+          "q": "Can I parallel two outputs for a larger load?"
+        },
+        {
+          "a": "No. The 30 × 81 × 52 mm values describe the module body in width × height × depth order.",
+          "q": "Are the dimensions shipping dimensions?"
+        },
+        {
+          "a": "No. Review the existing hardware, firmware, terminal module, power module, wiring and safety configuration before authorizing replacement.",
+          "q": "Is replacement compatibility guaranteed by the order number alone?"
+        },
+        {
+          "a": "Open the [Fouwell homepage](https://www.fouwell.com/) and submit 6ES7138-4FB04-0AB0, the quantity, destination and relevant label or configuration details.",
+          "q": "How do I ask Fouwell for a quotation?"
+        }
+      ],
+      "slug": "siemens-6es7138-4fb04-0ab0",
+      "spec": "ET 200S PROFIsafe module, 4 P/M switching fail-safe outputs, 24 V DC, rated 2 A per channel; total-current derating applies.",
+      "brand": "Siemens",
+      "model": "6ES7138-4FB04-0AB0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/9172.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/9172.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/9171.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/9170.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/9169.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/9168.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/9167.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/11925.mp4",
+          "title": "Siemens 6ES7138-4FB04-0AB0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это электронный модуль отказобезопасных дискретных выходов PROFIsafe для SIMATIC ET 200S с четырьмя выходами P/M.",
+            "q": "Что представляет собой 6ES7138-4FB04-0AB0?"
+          },
+          {
+            "a": "Нет. Номинальные 2 А относятся к отдельному каналу; для модуля действуют отдельные суммарные ограничения, приведённые выше.",
+            "q": "Можно ли считать допустимым общий ток 8 А?"
+          },
+          {
+            "a": "Это размеры корпуса в порядке ширина × высота × глубина, а не размеры транспортной упаковки.",
+            "q": "Что означает размер 30 × 81 × 52 мм?"
+          },
+          {
+            "a": "Нет. Необходимо проверить точный артикул, версии, клеммный модуль, модуль питания, подключение и конфигурацию безопасности.",
+            "q": "Подтверждена ли замена похожего модуля без изменения проекта?"
+          },
+          {
+            "a": "Нет. Эти сведения, а также комплектация, срок поставки и гарантия подтверждаются в коммерческом предложении.",
+            "q": "Гарантирует ли описание наличие и определённое состояние?"
+          },
+          {
+            "a": "Перейдите на [главную страницу Fouwell](https://www.fouwell.com/) и отправьте полный артикул, количество, адрес доставки и данные установленного оборудования.",
+            "q": "Как запросить предложение у Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Модуль ET 200S PROFIsafe: 4 отказобезопасных выхода P/M, 24 В DC, номинально 2 А на канал; действуют ограничения суммарного тока.",
+      "overview": "The Siemens 6ES7138-4FB04-0AB0 is a PROFIsafe fail-safe digital output module for SIMATIC ET 200S. It provides four P/M switching outputs for suitable loads in a configured safety system. Buyers should verify the installed part number, terminal module, load requirements and temperature-dependent total-current limits before selecting a replacement.([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/437/12490437/att_878865/v1/et200s_f_operating_manual_en-US_en-US.pdf#page=186))",
+      "sell_price": 80.15,
+      "overview_ru": "Siemens 6ES7138-4FB04-0AB0 — электронный модуль отказобезопасных дискретных выходов PROFIsafe для системы SIMATIC ET 200S. Он имеет четыре выхода с коммутацией P/M. При подборе запасной части необходимо сверить полный артикул, клеммный модуль, параметры нагрузки, ориентацию установки и температуру. Номинал отдельного канала не заменяет проверку допустимого суммарного тока модуля.([cache.industry.siemens.com](https://cache.industry.siemens.com/dl/files/437/12490437/att_878865/v1/et200s_f_operating_manual_en-US_en-US.pdf#page=186))",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "TM-E30S44-01、TM-E30C44-01、TM-E30S46-A1、TM-E30C46-A1",
+          "note": "S01第190页列为本输出模块支持的端子模块；这些是配套端子模块，不是6ES7138-4FB04-0AB0的替代输出模块。应按具体接线及AUX需求选择。"
+        }
+      ],
+      "meta_description": "Siemens 6ES7138-4FB04-0AB0: ET 200S PROFIsafe output module. Check load current, wiring and configuration before ordering.",
+      "meta_description_ru": "Siemens 6ES7138-4FB04-0AB0: модуль ET 200S PROFIsafe с 4 выходами P/M.",
+      "sell_price_currency": "USD",
+      "release": "WP20261210006"
     },
     {
       "cat": "spares",

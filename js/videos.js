@@ -149,4 +149,5 @@ const PRODUCT_VIDEOS = {
   "EV-112USO(2065)": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/keyence-ev-112uso2065/11762.mp4","title":"Keyence EV-112USO(2065)"}],
   "FR- E740-5.5K-CHT": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e700-fr-e740-5-5k-cht/11768.mp4","title":"Mitsubishi Electric FR- E740-5.5K-CHT"}],
   "3SK1121-1CB41-1AA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3sk1121-1cb41-1aa0/11927.mp4","title":"Siemens 3SK1121-1CB41-1AA0"}],
+  "6ES7138-4FB04-0AB0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7138-4fb04-0ab0/11925.mp4","title":"Siemens 6ES7138-4FB04-0AB0"}],
 };
