@@ -6614,9 +6614,9 @@ const PRODUCTS = [
     "series": "",
     "status": "instock",
     "overview": "DV300-2015-T is the requested model designation for a general purpose variable frequency drive. This page supports exact-model sourcing and replacement enquiries. Before selecting a unit, compare its nameplate, supply requirements, motor data, control connections and mounting details with the intended installation. Compatibility and commercial terms require confirmation.",
-    "sell_price": 72,
+    "sell_price": 81.76,
     "overview_ru": "DV300-2015-T — обозначение запрашиваемого преобразователя частоты общего назначения. Страница предназначена для поиска изделия по полному коду и подготовки запроса на замену. Для подбора необходимо сопоставить шильдик предлагаемого устройства, параметры питания и двигателя, управляющие подключения и монтажные размеры. Совместимость с конкретным оборудованием, состояние изделия и условия поставки подтверждаются до заказа.",
-    "price_source": "erp:reference",
+    "price_source": "erp:quote",
     "meta_description": "Request DV300-2015-T drive information. Compare the full model suffix, supply requirements, motor data and installation details before ordering.",
     "meta_description_ru": "Запросите DV300-2015-T: проверка полного обозначения, питания, данных двигателя и монтажа перед подбором и заказом.",
     "sell_price_currency": "USD"

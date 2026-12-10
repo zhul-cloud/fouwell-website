@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:59:28.694306376Z",
-  "release": "WP20261210015",
+  "generatedAt": "2026-12-10T09:00:00.066469091Z",
+  "release": "WP20261210016",
   "products": [
     {
       "cat": "controllers",
@@ -12329,15 +12329,15 @@
           }
         ]
       },
-      "release": "WP20261203007",
       "spec_ru": "Others DV300-2015-T преобразователь частоты общего назначения, номинальная мощность 1,5 кВт, ток 7 А, вход и выход 220 В переменного тока, входная частота 50/60 Гц; перед установкой проверьте параметры и схему подключения по шильдику",
       "overview": "DV300-2015-T is the requested model designation for a general purpose variable frequency drive. This page supports exact-model sourcing and replacement enquiries. Before selecting a unit, compare its nameplate, supply requirements, motor data, control connections and mounting details with the intended installation. Compatibility and commercial terms require confirmation.",
-      "sell_price": 72,
+      "sell_price": 81.76,
       "overview_ru": "DV300-2015-T — обозначение запрашиваемого преобразователя частоты общего назначения. Страница предназначена для поиска изделия по полному коду и подготовки запроса на замену. Для подбора необходимо сопоставить шильдик предлагаемого устройства, параметры питания и двигателя, управляющие подключения и монтажные размеры. Совместимость с конкретным оборудованием, состояние изделия и условия поставки подтверждаются до заказа.",
-      "price_source": "erp:reference",
+      "price_source": "erp:quote",
       "meta_description": "Request DV300-2015-T drive information. Compare the full model suffix, supply requirements, motor data and installation details before ordering.",
       "meta_description_ru": "Запросите DV300-2015-T: проверка полного обозначения, питания, данных двигателя и монтажа перед подбором и заказом.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261210016"
     },
     {
       "cat": "servo",
@@ -14013,6 +14013,7 @@
           }
         ]
       },
+      "release": "WP20261210015",
       "spec_ru": "WECON LX3V-4AD — четырёхканальный модуль аналогового ввода для систем LX3V; перед заказом проверьте ПЛК, подключение, настройки каналов и аппаратную версию.",
       "overview": "The WECON LX3V-4AD is an analog input expansion module for a suitable LX3V PLC system. It receives external analog signals for use in the controller program. Before selecting a unit for integration or replacement, verify the main-unit model, signal requirements, terminal connections and hardware version.",
       "sell_price": 156.64,
@@ -14020,8 +14021,7 @@
       "price_source": "erp:reference",
       "meta_description": "Explore the WECON LX3V-4AD analog input module. Check channel configuration, PLC compatibility and documentation before requesting a quote.",
       "meta_description_ru": "Модуль WECON LX3V-4AD: аналоговый ввод для ПЛК. Проверьте конфигурацию каналов, совместимость и документацию перед запросом предложения.",
-      "sell_price_currency": "USD",
-      "release": "WP20261210015"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
