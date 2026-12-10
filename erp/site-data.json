@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T08:56:10.181435326Z",
-  "release": "WP20261210009",
+  "generatedAt": "2026-12-10T08:56:41.267713593Z",
+  "release": "WP20261210010",
   "products": [
     {
       "cat": "controllers",
@@ -16297,6 +16297,7 @@
           }
         ]
       },
+      "release": "WP20261210009",
       "spec_ru": "Z966: двухканальный стабилитронный барьер, версия AC, предохранитель 50 мА, максимальное последовательное сопротивление 166 Ом.",
       "overview": "The Pepperl+Fuchs Z966 is a two-channel zener barrier for limiting excessive energy transfer from safe-area equipment into hazardous-area circuits. This AC-version device requires selection against the complete circuit and applicable approval documents. Confirm the exact model, grounding arrangement and offered unit details before making a replacement decision.([files.pepperl-fuchs.com](https://files.pepperl-fuchs.com/webcat/navi/productInfo/pds/071801_eng.pdf))",
       "sell_price": 88.17,
@@ -16310,8 +16311,122 @@
       ],
       "meta_description": "Check Pepperl+Fuchs Z966 specifications, wiring and selection requirements. Request a quote from Fouwell.",
       "meta_description_ru": "Pepperl+Fuchs Z966: характеристики, схема подключения и проверка условий применения. Отправьте запрос цены в Fouwell.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "Their main output interfaces differ: C denotes current output, while R denotes relay output. This prevents assuming direct interchangeability.",
+          "q": "What is the key difference between DTK4896C12 and DTK4896R12?"
+        },
+        {
+          "a": "No. It describes the front panel. The cited 4896 cutout is 44.5 x 91.5 mm; check the applicable drawing before installation.",
+          "q": "Does 48 x 96 mm describe the cutout?"
+        },
+        {
+          "a": "Here it identifies the main control output. Sensor selection must be checked separately against the manual.",
+          "q": "Is 4-20 mA the temperature input?"
+        },
+        {
+          "a": "Send the sensor type, process range, supply, wiring diagram, output receiving-device details and communication settings.",
+          "q": "Which site details help with a compatibility review?"
+        },
+        {
+          "a": "No. Availability, condition, accessories, delivery and warranty terms are confirmed for the specific offer.",
+          "q": "Can I rely on this page for immediate stock or a fixed warranty?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and use the enquiry entry with the complete model, required quantity and destination.",
+          "q": "How do I request a Fouwell quotation?"
+        }
+      ],
+      "slug": "delta-dtk4896c12",
+      "spec": "DTK-series temperature controller, 48 x 96 mm front panel, 4-20 mA main output, RS485, two alarm outputs; 100-240 VAC +/-10%, 50/60 Hz.",
+      "brand": "Delta",
+      "model": "DTK4896C12",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9062.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9062.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9061.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9060.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9059.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9058.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9057.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/11913.mp4",
+          "title": "Delta DTK4896C12"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "C соответствует основному токовому выходу 4–20 мА, 1 — связи RS485, 2 — двум выходам сигнализации.",
+            "q": "Что означает C12 в обозначении?"
+          },
+          {
+            "a": "Автоматически — нет. Необходимо проверить принимающий интерфейс, схему подключения и требования оборудования.",
+            "q": "Можно ли заменить релейную модель R12 этой моделью?"
+          },
+          {
+            "a": "100–240 В переменного тока ±10%, 50/60 Гц. Перед установкой проверьте шильдик предлагаемого прибора.",
+            "q": "Какое питание указано в документации?"
+          },
+          {
+            "a": "Нужны тип датчика, схема его подключения и требуемый температурный диапазон. Настройки входа должны соответствовать фактическому датчику.",
+            "q": "Какие данные нужны для выбора датчика?"
+          },
+          {
+            "a": "На этой странице такие обязательства не устанавливаются; условия уточняются для конкретного предложения.",
+            "q": "Подтверждены ли наличие и гарантия?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и отправьте запрос с полным обозначением DTK4896C12, количеством и местом доставки.",
+            "q": "Как запросить предложение Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Регулятор серии DTK: лицевая панель 48 × 96 мм, основной выход 4–20 мА, RS485, два выхода сигнализации; питание 100–240 В AC ±10%, 50/60 Гц.",
+      "overview": "The Delta DTK4896C12 is a panel-mount temperature controller for equipment requiring a current-output temperature-control interface. It combines a 48 x 96 mm front panel, 4-20 mA main output, RS485 and two alarm outputs. Evaluate the sensor, supply, receiving interface and installation dimensions before selecting it for a new or replacement application.([es.co.th](https://www.es.co.th/Documents/DTK-R1.PDF))",
+      "sell_price": 29.66,
+      "overview_ru": "Delta DTK4896C12 — панельный регулятор температуры для оборудования с токовым управляющим интерфейсом. В этой конфигурации предусмотрены основной выход 4–20 мА, связь RS485 и два выхода сигнализации. Размер лицевой панели составляет 48 × 96 мм. При подборе для новой установки или замены необходимо проверить датчик, питание, принимающее устройство, монтажный вырез и схему подключения.([es.co.th](https://www.es.co.th/Documents/DTK-R1.PDF))",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "DTK4896R12",
+          "note": "同系列、相同面板尺寸及通信/报警选项，但 R 为继电器主输出，C 为 4–20 mA 主输出；不能据此认定直接互换。需重新核对被控设备接口和接线。S01"
+        },
+        {
+          "from": "DTK4896V12",
+          "note": "同系列、相同面板尺寸及通信/报警选项，但 V 为电压脉冲主输出，与 C 型电流输出不同；没有直接替代确认。S01"
+        }
+      ],
+      "meta_description": "48 x 96 mm PID temperature controller with 4-20 mA output, RS485 and two alarm outputs. Confirm sensor and supply before ordering.",
+      "meta_description_ru": "Delta DTK4896C12: 48 × 96 мм, 4–20 мА, RS485, 2 выхода сигнализации.",
       "sell_price_currency": "USD",
-      "release": "WP20261210009"
+      "release": "WP20261210010"
     },
     {
       "cat": "spares",

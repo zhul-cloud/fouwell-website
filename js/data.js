@@ -8234,6 +8234,58 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "Their main output interfaces differ: C denotes current output, while R denotes relay output. This prevents assuming direct interchangeability.",
+        "q": "What is the key difference between DTK4896C12 and DTK4896R12?"
+      },
+      {
+        "a": "No. It describes the front panel. The cited 4896 cutout is 44.5 x 91.5 mm; check the applicable drawing before installation.",
+        "q": "Does 48 x 96 mm describe the cutout?"
+      },
+      {
+        "a": "Here it identifies the main control output. Sensor selection must be checked separately against the manual.",
+        "q": "Is 4-20 mA the temperature input?"
+      },
+      {
+        "a": "Send the sensor type, process range, supply, wiring diagram, output receiving-device details and communication settings.",
+        "q": "Which site details help with a compatibility review?"
+      },
+      {
+        "a": "No. Availability, condition, accessories, delivery and warranty terms are confirmed for the specific offer.",
+        "q": "Can I rely on this page for immediate stock or a fixed warranty?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and use the enquiry entry with the complete model, required quantity and destination.",
+        "q": "How do I request a Fouwell quotation?"
+      }
+    ],
+    "spec": "DTK-series temperature controller, 48 x 96 mm front panel, 4-20 mA main output, RS485, two alarm outputs; 100-240 VAC +/-10%, 50/60 Hz.",
+    "brand": "Delta",
+    "model": "DTK4896C12",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-dtk4896c12/9062.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Delta DTK4896C12 is a panel-mount temperature controller for equipment requiring a current-output temperature-control interface. It combines a 48 x 96 mm front panel, 4-20 mA main output, RS485 and two alarm outputs. Evaluate the sensor, supply, receiving interface and installation dimensions before selecting it for a new or replacement application.([es.co.th](https://www.es.co.th/Documents/DTK-R1.PDF))",
+    "sell_price": 29.66,
+    "overview_ru": "Delta DTK4896C12 — панельный регулятор температуры для оборудования с токовым управляющим интерфейсом. В этой конфигурации предусмотрены основной выход 4–20 мА, связь RS485 и два выхода сигнализации. Размер лицевой панели составляет 48 × 96 мм. При подборе для новой установки или замены необходимо проверить датчик, питание, принимающее устройство, монтажный вырез и схему подключения.([es.co.th](https://www.es.co.th/Documents/DTK-R1.PDF))",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "DTK4896R12",
+        "note": "同系列、相同面板尺寸及通信/报警选项，但 R 为继电器主输出，C 为 4–20 mA 主输出；不能据此认定直接互换。需重新核对被控设备接口和接线。S01"
+      },
+      {
+        "from": "DTK4896V12",
+        "note": "同系列、相同面板尺寸及通信/报警选项，但 V 为电压脉冲主输出，与 C 型电流输出不同；没有直接替代确认。S01"
+      }
+    ],
+    "meta_description": "48 x 96 mm PID temperature controller with 4-20 mA output, RS485 and two alarm outputs. Confirm sensor and supply before ordering.",
+    "meta_description_ru": "Delta DTK4896C12: 48 × 96 мм, 4–20 мА, RS485, 2 выхода сигнализации.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
