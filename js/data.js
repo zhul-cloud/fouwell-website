@@ -8439,6 +8439,44 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "The complete SMC ordering code SY3140-5FU-Q, not an unspecified valve assembly.",
+        "q": "What is this page identifying?"
+      },
+      {
+        "a": "24 VDC; the installed interface still needs checking.",
+        "q": "What supply rating is recorded?"
+      },
+      {
+        "a": "No. Obtain the full base code and compare the configuration.",
+        "q": "Can I select it from the series name alone?"
+      },
+      {
+        "a": "Resolve the manual override description and check the required installation accessories.",
+        "q": "What needs special confirmation?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the ordering code, quantity, destination and assembly details.",
+        "q": "How do I start an inquiry?"
+      }
+    ],
+    "spec": "SMC SY3140-5FU-Q solenoid valve, 24 VDC; verify the base interface and manual override configuration before selection.",
+    "brand": "SMC",
+    "model": "SY3140-5FU-Q",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9074.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The SMC SY3140-5FU-Q is a solenoid valve identified for a documented pneumatic manifold configuration. This page helps buyers prepare an accurate selection or replacement inquiry. Match the complete ordering code, check the installed base and wiring, and confirm application conditions before approving a purchase.",
+    "sell_price": 108,
+    "overview_ru": "SMC SY3140-5FU-Q — электромагнитный клапан для оценки в составе соответствующего пневматического распределительного блока. При закупке важно сверять полный артикул, а не только напряжение питания. Подготовьте обозначение основания, данные электрического подключения и условия работы: это позволит предметно проверить предлагаемое исполнение до согласования заказа и уточнить необходимую комплектацию поставки.",
+    "price_source": "erp:manual",
+    "meta_description": "Review the SMC SY3140-5FU-Q valve identity and 24 VDC rating. Check the manifold interface and complete suffix before requesting a quotation.",
+    "meta_description_ru": "Подбор SMC SY3140-5FU-Q: проверьте полный артикул, основание и электрический интерфейс. Для запроса цены подготовьте количество и данные установленного узла.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

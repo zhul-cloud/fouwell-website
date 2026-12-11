@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-11T02:24:07.217546279Z",
-  "release": "WP20261211001",
+  "generatedAt": "2026-12-11T06:03:28.366743281Z",
+  "release": "WP20261211002",
   "products": [
     {
       "cat": "controllers",
@@ -16759,6 +16759,7 @@
           }
         ]
       },
+      "release": "WP20261211001",
       "spec_ru": "Модуль SINAMICS V20 Smart Access с Wi-Fi для наладки; не для постоянного подключения. Для управления преобразователем требуется прошивка V20 версии 3.93 или выше; конфигурацию необходимо проверить.",
       "overview": "The Siemens 6SL3255-0VA00-5AA0 is a SINAMICS V20 Smart Access module for wireless, browser-based commissioning. It supports setup and service tasks on a suitable V20 converter. Before purchase, check the converter firmware, module revision, and intended use: this accessory is not designed to remain connected permanently.",
       "sell_price": 101.45,
@@ -16772,8 +16773,104 @@
       ],
       "meta_description": "Siemens 6SL3255-0VA00-5AA0 V20 Smart Access module. Check converter firmware, commissioning use and selection details before requesting a quote.",
       "meta_description_ru": "Модуль Siemens 6SL3255-0VA00-5AA0 для SINAMICS V20. Подбор по версии прошивки и задаче наладки.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "The complete SMC ordering code SY3140-5FU-Q, not an unspecified valve assembly.",
+          "q": "What is this page identifying?"
+        },
+        {
+          "a": "24 VDC; the installed interface still needs checking.",
+          "q": "What supply rating is recorded?"
+        },
+        {
+          "a": "No. Obtain the full base code and compare the configuration.",
+          "q": "Can I select it from the series name alone?"
+        },
+        {
+          "a": "Resolve the manual override description and check the required installation accessories.",
+          "q": "What needs special confirmation?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the ordering code, quantity, destination and assembly details.",
+          "q": "How do I start an inquiry?"
+        }
+      ],
+      "slug": "smc-sy3140-5fu-q",
+      "spec": "SMC SY3140-5FU-Q solenoid valve, 24 VDC; verify the base interface and manual override configuration before selection.",
+      "brand": "SMC",
+      "model": "SY3140-5FU-Q",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9074.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9074.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9073.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9072.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9071.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9070.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/9069.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/11986.mp4",
+          "title": "SMC SY3140-5FU-Q"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Полный SY3140-5FU-Q, включая конечный суффикс.",
+            "q": "Какой артикул указывать в заявке?"
+          },
+          {
+            "a": "24 VDC; схему подключения следует проверить отдельно.",
+            "q": "Какое напряжение подтверждено?"
+          },
+          {
+            "a": "Нет. Нужны полное обозначение основания и проверка интерфейса.",
+            "q": "Достаточно ли совпадения серии?"
+          },
+          {
+            "a": "Перечень уплотнений и дополнительных деталей, а также исполнение ручного управления.",
+            "q": "Что уточнить по комплектации?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и передайте артикул, количество, место доставки и данные установленного узла.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Электромагнитный клапан SMC SY3140-5FU-Q, 24 VDC; перед подбором уточните интерфейс основания и исполнение ручного управления.",
+      "overview": "The SMC SY3140-5FU-Q is a solenoid valve identified for a documented pneumatic manifold configuration. This page helps buyers prepare an accurate selection or replacement inquiry. Match the complete ordering code, check the installed base and wiring, and confirm application conditions before approving a purchase.",
+      "sell_price": 108,
+      "overview_ru": "SMC SY3140-5FU-Q — электромагнитный клапан для оценки в составе соответствующего пневматического распределительного блока. При закупке важно сверять полный артикул, а не только напряжение питания. Подготовьте обозначение основания, данные электрического подключения и условия работы: это позволит предметно проверить предлагаемое исполнение до согласования заказа и уточнить необходимую комплектацию поставки.",
+      "price_source": "erp:manual",
+      "meta_description": "Review the SMC SY3140-5FU-Q valve identity and 24 VDC rating. Check the manifold interface and complete suffix before requesting a quotation.",
+      "meta_description_ru": "Подбор SMC SY3140-5FU-Q: проверьте полный артикул, основание и электрический интерфейс. Для запроса цены подготовьте количество и данные установленного узла.",
       "sell_price_currency": "USD",
-      "release": "WP20261211001"
+      "release": "WP20261211002"
     },
     {
       "cat": "spares",
