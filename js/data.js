@@ -8477,6 +8477,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is an external-pilot solenoid configuration in the VNA two-port process-valve family.",
+        "q": "What is SMC VNA211A-15A 5GB?"
+      },
+      {
+        "a": "Product listings use VNA211A-15A-5GB. Confirm the exact designation from the supplied unit's nameplate.",
+        "q": "Is the space in the model a confirmed order-code separator?"
+      },
+      {
+        "a": "No. Its position matters: B within GB identifies the manual override, while a separate bracket suffix is a different option.",
+        "q": "Does the B suffix always mean a bracket?"
+      },
+      {
+        "a": "Check the medium, temperature, main-line pressure, pilot supply, electrical configuration and installation fit against the catalog.",
+        "q": "What should be checked for application suitability?"
+      },
+      {
+        "a": "No. A documented configuration comparison is required; no direct replacement has been confirmed here.",
+        "q": "Is a similar model automatically interchangeable?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the full model, label photograph, quantity and destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SMC VNA two-port process valve; external pilot solenoid, normally closed, Rc 1/2, 24 VDC, NBR seals.",
+    "brand": "SMC",
+    "model": "VNA211A-15A 5GB",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vna211a-15a-5gb/9098.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "SMC VNA211A-15A 5GB is a two-port process valve for compressed-air and air-hydro circuit evaluation. Selection depends on the complete order code, medium, pilot-air supply and installation details. Use the installed nameplate to confirm the configuration before requesting a replacement or procurement quotation. It is not intended for water service.",
+    "sell_price": 88.17,
+    "overview_ru": "SMC VNA211A-15A 5GB — двухходовой клапан для управления контурами сжатого воздуха и пневмогидравлическими системами. Перед закупкой необходимо сверить полное обозначение на шильдике, рабочую среду, параметры пилотного воздуха и монтажные условия. Клапан не является позиционером. Применение с водой не допускается; окончательную пригодность для конкретного контура следует подтвердить по документации производителя.",
+    "price_source": "erp:quote",
+    "meta_description": "Review SMC VNA211A-15A 5GB identification, configuration checks and procurement requirements. Send a full label photo and operating conditions for quotation.",
+    "meta_description_ru": "Проверка обозначения SMC VNA211A-15A 5GB перед закупкой: исполнение, условия применения и данные для запроса цены. Подготовьте фото шильдика и параметры контура.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

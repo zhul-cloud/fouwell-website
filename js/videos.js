@@ -159,4 +159,5 @@ const PRODUCT_VIDEOS = {
   "XGF-PD4H": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-xgt-xgf-pd4h/11434.mp4","title":"LS Electric XGF-PD4H"}],
   "6SL3255-0VA00-5AA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/11917.mp4","title":"Siemens 6SL3255-0VA00-5AA0"}],
   "SY3140-5FU-Q": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-sy3140-5fu-q/11986.mp4","title":"SMC SY3140-5FU-Q"}],
+  "VNA211A-15A 5GB": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vna211a-15a-5gb/11772.mp4","title":"SMC VNA211A-15A 5GB"}],
 };
