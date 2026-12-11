@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-10T09:00:00.066469091Z",
-  "release": "WP20261210016",
+  "generatedAt": "2026-12-11T02:24:07.217546279Z",
+  "release": "WP20261211001",
   "products": [
     {
       "cat": "controllers",
@@ -12329,6 +12329,7 @@
           }
         ]
       },
+      "release": "WP20261210016",
       "spec_ru": "Others DV300-2015-T преобразователь частоты общего назначения, номинальная мощность 1,5 кВт, ток 7 А, вход и выход 220 В переменного тока, входная частота 50/60 Гц; перед установкой проверьте параметры и схему подключения по шильдику",
       "overview": "DV300-2015-T is the requested model designation for a general purpose variable frequency drive. This page supports exact-model sourcing and replacement enquiries. Before selecting a unit, compare its nameplate, supply requirements, motor data, control connections and mounting details with the intended installation. Compatibility and commercial terms require confirmation.",
       "sell_price": 81.76,
@@ -12336,8 +12337,7 @@
       "price_source": "erp:quote",
       "meta_description": "Request DV300-2015-T drive information. Compare the full model suffix, supply requirements, motor data and installation details before ordering.",
       "meta_description_ru": "Запросите DV300-2015-T: проверка полного обозначения, питания, данных двигателя и монтажа перед подбором и заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261210016"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -16663,6 +16663,117 @@
       "meta_description": "Siemens 6ES71314BF000AA0: ET 200S, 8DI, 24 V DC, 15 mm. Confirm terminal module and interface compatibility.",
       "meta_description_ru": "Siemens 6ES71314BF000AA0: 8 входов, 24 В DC, ширина 15 мм. Проверьте совместимость перед заказом.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "No. It is the V20 Smart Access Web server module, accessed from a supported wireless device and browser.",
+          "q": "Is this an operator display?"
+        },
+        {
+          "a": "Those functions are documented. Review the applicable procedure and the suitability of the backup for the target converter before restoring settings.",
+          "q": "Can it perform parameter backup and restore?"
+        },
+        {
+          "a": "The 3.93-or-later condition applies to the V20 converter when using Smart Access for control; it is not a statement that every supplied module has a particular firmware installed.",
+          "q": "What does the firmware requirement apply to?"
+        },
+        {
+          "a": "No. The manufacturer limits the module to commissioning use.",
+          "q": "Is permanent attachment allowed?"
+        },
+        {
+          "a": "No. Request unit-specific confirmation of availability, condition, warranty, delivery, and supplied items.",
+          "q": "Are stock and warranty confirmed on this page?"
+        },
+        {
+          "a": "Visit [the Fouwell homepage](https://www.fouwell.com/) and provide 6SL3255-0VA00-5AA0, quantity, destination, converter details, and documentation requirements.",
+          "q": "How do I send Fouwell an inquiry?"
+        }
+      ],
+      "slug": "siemens-6sl3255-0va00-5aa0",
+      "spec": "SINAMICS V20 Smart Access Wi-Fi web server module; commissioning only. Converter control requires V20 firmware 3.93 or later, subject to configuration verification.",
+      "brand": "Siemens",
+      "model": "6SL3255-0VA00-5AA0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9197.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9197.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9196.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9195.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9194.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9193.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9192.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/11917.mp4",
+          "title": "Siemens 6SL3255-0VA00-5AA0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это модуль Siemens SINAMICS V20 Smart Access с беспроводным Web-доступом для наладки.",
+            "q": "Что обозначает артикул 6SL3255-0VA00-5AA0?"
+          },
+          {
+            "a": "Указанный артикул относится к дополнительному модулю. Состав конкретного предложения необходимо подтвердить отдельно.",
+            "q": "Входит ли преобразователь частоты в поставку?"
+          },
+          {
+            "a": "В проверенном руководстве 12/2024 указана версия преобразователя 3.93 или выше. Версии преобразователя и модуля следует проверить совместно.",
+            "q": "Какая прошивка нужна для управления V20?"
+          },
+          {
+            "a": "Нет. Siemens ограничивает его использование задачами наладки.",
+            "q": "Можно ли оставить модуль подключённым постоянно?"
+          },
+          {
+            "a": "Нет. Перед установкой или снятием требуется отключить питание преобразователя и перевести выключатель модуля в OFF, соблюдая все меры безопасности из руководства.",
+            "q": "Можно ли установить модуль под напряжением?"
+          },
+          {
+            "a": "Откройте [главную страницу Fouwell](https://www.fouwell.com/) и отправьте полный артикул, количество, страну доставки, данные V20 и требования к документам.",
+            "q": "Как запросить предложение у Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Модуль SINAMICS V20 Smart Access с Wi-Fi для наладки; не для постоянного подключения. Для управления преобразователем требуется прошивка V20 версии 3.93 или выше; конфигурацию необходимо проверить.",
+      "overview": "The Siemens 6SL3255-0VA00-5AA0 is a SINAMICS V20 Smart Access module for wireless, browser-based commissioning. It supports setup and service tasks on a suitable V20 converter. Before purchase, check the converter firmware, module revision, and intended use: this accessory is not designed to remain connected permanently.",
+      "sell_price": 101.45,
+      "overview_ru": "Siemens 6SL3255-0VA00-5AA0 — модуль SINAMICS V20 Smart Access для беспроводного доступа к преобразователю через браузер при наладке. Это дополнительный модуль, а не сам преобразователь частоты. При подборе проверьте версию прошивки V20 и исполнение модуля. Постоянное подключение не допускается; условия поставки и комплектность согласовываются для конкретного предложения.",
+      "price_source": "erp:reference",
+      "compatibility": [
+        {
+          "from": "SINAMICS V20 变频器",
+          "note": "属于该系列的配套 Smart Access 选件；控制功能按 12/2024 手册要求变频器固件 3.93 或更高版本。仍须核对实际设备与模块版本；此项为配套关系，不是变频器替代关系。S02。"
+        }
+      ],
+      "meta_description": "Siemens 6SL3255-0VA00-5AA0 V20 Smart Access module. Check converter firmware, commissioning use and selection details before requesting a quote.",
+      "meta_description_ru": "Модуль Siemens 6SL3255-0VA00-5AA0 для SINAMICS V20. Подбор по версии прошивки и задаче наладки.",
+      "sell_price_currency": "USD",
+      "release": "WP20261211001"
     },
     {
       "cat": "spares",

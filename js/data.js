@@ -8390,6 +8390,54 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "No. It is the V20 Smart Access Web server module, accessed from a supported wireless device and browser.",
+        "q": "Is this an operator display?"
+      },
+      {
+        "a": "Those functions are documented. Review the applicable procedure and the suitability of the backup for the target converter before restoring settings.",
+        "q": "Can it perform parameter backup and restore?"
+      },
+      {
+        "a": "The 3.93-or-later condition applies to the V20 converter when using Smart Access for control; it is not a statement that every supplied module has a particular firmware installed.",
+        "q": "What does the firmware requirement apply to?"
+      },
+      {
+        "a": "No. The manufacturer limits the module to commissioning use.",
+        "q": "Is permanent attachment allowed?"
+      },
+      {
+        "a": "No. Request unit-specific confirmation of availability, condition, warranty, delivery, and supplied items.",
+        "q": "Are stock and warranty confirmed on this page?"
+      },
+      {
+        "a": "Visit [the Fouwell homepage](https://www.fouwell.com/) and provide 6SL3255-0VA00-5AA0, quantity, destination, converter details, and documentation requirements.",
+        "q": "How do I send Fouwell an inquiry?"
+      }
+    ],
+    "spec": "SINAMICS V20 Smart Access Wi-Fi web server module; commissioning only. Converter control requires V20 firmware 3.93 or later, subject to configuration verification.",
+    "brand": "Siemens",
+    "model": "6SL3255-0VA00-5AA0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6sl3255-0va00-5aa0/9197.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Siemens 6SL3255-0VA00-5AA0 is a SINAMICS V20 Smart Access module for wireless, browser-based commissioning. It supports setup and service tasks on a suitable V20 converter. Before purchase, check the converter firmware, module revision, and intended use: this accessory is not designed to remain connected permanently.",
+    "sell_price": 101.45,
+    "overview_ru": "Siemens 6SL3255-0VA00-5AA0 — модуль SINAMICS V20 Smart Access для беспроводного доступа к преобразователю через браузер при наладке. Это дополнительный модуль, а не сам преобразователь частоты. При подборе проверьте версию прошивки V20 и исполнение модуля. Постоянное подключение не допускается; условия поставки и комплектность согласовываются для конкретного предложения.",
+    "price_source": "erp:reference",
+    "compatibility": [
+      {
+        "from": "SINAMICS V20 变频器",
+        "note": "属于该系列的配套 Smart Access 选件；控制功能按 12/2024 手册要求变频器固件 3.93 或更高版本。仍须核对实际设备与模块版本；此项为配套关系，不是变频器替代关系。S02。"
+      }
+    ],
+    "meta_description": "Siemens 6SL3255-0VA00-5AA0 V20 Smart Access module. Check converter firmware, commissioning use and selection details before requesting a quote.",
+    "meta_description_ru": "Модуль Siemens 6SL3255-0VA00-5AA0 для SINAMICS V20. Подбор по версии прошивки и задаче наладки.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
