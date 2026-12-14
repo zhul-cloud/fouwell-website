@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-11T06:23:31.220640586Z",
-  "release": "WP20261211003",
+  "generatedAt": "2026-12-14T01:39:55.389337808Z",
+  "release": "WP20261214001",
   "products": [
     {
       "cat": "controllers",
@@ -16967,6 +16967,7 @@
           }
         ]
       },
+      "release": "WP20261211003",
       "spec_ru": "Двухходовой клапан SMC VNA: внешнее пилотное управление, нормально закрытое исполнение, Rc 1/2, 24 В DC, уплотнения NBR.",
       "overview": "SMC VNA211A-15A 5GB is a two-port process valve for compressed-air and air-hydro circuit evaluation. Selection depends on the complete order code, medium, pilot-air supply and installation details. Use the installed nameplate to confirm the configuration before requesting a replacement or procurement quotation. It is not intended for water service.",
       "sell_price": 88.17,
@@ -16974,8 +16975,112 @@
       "price_source": "erp:quote",
       "meta_description": "Review SMC VNA211A-15A 5GB identification, configuration checks and procurement requirements. Send a full label photo and operating conditions for quotation.",
       "meta_description_ru": "Проверка обозначения SMC VNA211A-15A 5GB перед закупкой: исполнение, условия применения и данные для запроса цены. Подготовьте фото шильдика и параметры контура.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "It is the manufacturer part number corresponding to CPE18-M1H-5L-1/4; include both in the inquiry.",
+          "q": "Is 163142 the same identifier as the full model?"
+        },
+        {
+          "a": "No. The verified internal-pilot operating range starts at 2.5 bar.",
+          "q": "Does the pressure range mean it can operate from zero pressure?"
+        },
+        {
+          "a": "No. Function, voltage, pilot arrangement, routing and mounting must also match the circuit.",
+          "q": "Can I choose by thread size alone?"
+        },
+        {
+          "a": "No. The 220 g entry is product weight; packaged weight requires a separate check.",
+          "q": "Does the catalog weight include shipping packaging?"
+        },
+        {
+          "a": "No. Request written confirmation of the offered package and commercial conditions.",
+          "q": "Are availability and accessories guaranteed by this page?"
+        },
+        {
+          "a": "Visit the [Fouwell homepage](https://www.fouwell.com/) and submit the model, quantity, destination and selection requirements.",
+          "q": "How do I inquire through Fouwell?"
+        }
+      ],
+      "slug": "festo-cpe18-m1h-5l-1-4",
+      "spec": "CPE18 pneumatic solenoid valve, part 163142; 5/2-way single solenoid, 24 V DC, G1/4, internal pilot air, 2.5–10 bar.",
+      "brand": "Festo",
+      "model": "CPE18-M1H-5L-1/4",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9124.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9124.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9123.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9122.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9121.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9120.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9119.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/11764.mp4",
+          "title": "Festo CPE18-M1H-5L-1/4"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Для CPE18-M1H-5L-1/4 подтверждён артикул Festo 163142.",
+            "q": "Какой артикул соответствует этой модели?"
+          },
+          {
+            "a": "Нет. Она не определяет напряжение катушки, схему распределения и исполнение интерфейсов.",
+            "q": "Можно ли ориентироваться только на надпись о давлении?"
+          },
+          {
+            "a": "Для указанного исполнения подтверждено питание 24 В постоянного тока; параметры цепи необходимо проверить до подключения.",
+            "q": "Подходит ли питание переменным током?"
+          },
+          {
+            "a": "Нет. Требуется сравнение функции, пилотного питания, присоединений, монтажа и электрического исполнения.",
+            "q": "Можно ли заменить его любым клапаном CPE18?"
+          },
+          {
+            "a": "Состав предлагаемого комплекта необходимо подтвердить отдельно, желательно по фотографиям и перечню принадлежностей.",
+            "q": "Входит ли разъём в поставку?"
+          },
+          {
+            "a": "Откройте [главную страницу Fouwell](https://www.fouwell.com/) и укажите полный код, артикул, количество и условия применения.",
+            "q": "Как отправить запрос Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Пневмораспределитель CPE18, артикул 163142: схема 5/2, одна катушка, 24 В DC, G1/4, внутреннее пилотное питание, рабочее давление 2,5–10 бар.",
+      "overview": "Festo CPE18-M1H-5L-1/4 is a pneumatic directional-control solenoid valve identified by part number 163142. It is a selection candidate for circuits requiring its verified configuration. Before ordering a replacement, compare the existing valve's electrical supply, pilot-air arrangement, ports and mounting rather than relying on the series name alone.",
+      "sell_price": 115.08,
+      "overview_ru": "Для подбора пневмораспределителя Festo CPE18-M1H-5L-1/4 используйте полный код и артикул 163142. Это электромагнитный клапан для переключения пневматических линий. При замене важны не только резьба и давление: необходимо сверить питание катушки, схему работы, пилотное питание и монтаж. Применимость к конкретному оборудованию подтверждается после проверки его пневмосхемы и подключения.",
+      "price_source": "erp:reference",
+      "meta_description": "Check Festo CPE18-M1H-5L-1/4 (163142): 5/2-way single solenoid valve, 24 V DC, G1/4. Review pressure and pilot-air requirements before requesting a quote.",
+      "meta_description_ru": "Подбор Festo CPE18-M1H-5L-1/4 (163142): схема 5/2, катушка 24 В DC, резьба G1/4. Сверьте давление, пилотное питание и комплектацию перед заказом.",
       "sell_price_currency": "USD",
-      "release": "WP20261211003"
+      "release": "WP20261214001"
     },
     {
       "cat": "spares",

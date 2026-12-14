@@ -300,6 +300,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/festo/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/festo/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/general/",
   "lang": "en",
   "type": "brand"
@@ -2676,6 +2686,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/smc-vna211a-15a-5gb/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/festo-cpe18-m1h-5l-1-4/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/festo-cpe18-m1h-5l-1-4/",
   "lang": "ru",
   "type": "product"
  },

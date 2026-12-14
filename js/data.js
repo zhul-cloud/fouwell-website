@@ -8519,6 +8519,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is the manufacturer part number corresponding to CPE18-M1H-5L-1/4; include both in the inquiry.",
+        "q": "Is 163142 the same identifier as the full model?"
+      },
+      {
+        "a": "No. The verified internal-pilot operating range starts at 2.5 bar.",
+        "q": "Does the pressure range mean it can operate from zero pressure?"
+      },
+      {
+        "a": "No. Function, voltage, pilot arrangement, routing and mounting must also match the circuit.",
+        "q": "Can I choose by thread size alone?"
+      },
+      {
+        "a": "No. The 220 g entry is product weight; packaged weight requires a separate check.",
+        "q": "Does the catalog weight include shipping packaging?"
+      },
+      {
+        "a": "No. Request written confirmation of the offered package and commercial conditions.",
+        "q": "Are availability and accessories guaranteed by this page?"
+      },
+      {
+        "a": "Visit the [Fouwell homepage](https://www.fouwell.com/) and submit the model, quantity, destination and selection requirements.",
+        "q": "How do I inquire through Fouwell?"
+      }
+    ],
+    "spec": "CPE18 pneumatic solenoid valve, part 163142; 5/2-way single solenoid, 24 V DC, G1/4, internal pilot air, 2.5–10 bar.",
+    "brand": "Festo",
+    "model": "CPE18-M1H-5L-1/4",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/9124.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Festo CPE18-M1H-5L-1/4 is a pneumatic directional-control solenoid valve identified by part number 163142. It is a selection candidate for circuits requiring its verified configuration. Before ordering a replacement, compare the existing valve's electrical supply, pilot-air arrangement, ports and mounting rather than relying on the series name alone.",
+    "sell_price": 115.08,
+    "overview_ru": "Для подбора пневмораспределителя Festo CPE18-M1H-5L-1/4 используйте полный код и артикул 163142. Это электромагнитный клапан для переключения пневматических линий. При замене важны не только резьба и давление: необходимо сверить питание катушки, схему работы, пилотное питание и монтаж. Применимость к конкретному оборудованию подтверждается после проверки его пневмосхемы и подключения.",
+    "price_source": "erp:reference",
+    "meta_description": "Check Festo CPE18-M1H-5L-1/4 (163142): 5/2-way single solenoid valve, 24 V DC, G1/4. Review pressure and pilot-air requirements before requesting a quote.",
+    "meta_description_ru": "Подбор Festo CPE18-M1H-5L-1/4 (163142): схема 5/2, катушка 24 В DC, резьба G1/4. Сверьте давление, пилотное питание и комплектацию перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
