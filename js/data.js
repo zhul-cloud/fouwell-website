@@ -8561,6 +8561,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "The R431003973 service kit, not a complete cylinder assembly.",
+        "q": "What does this page offer information about?"
+      },
+      {
+        "a": "The documented legacy number is P-056556-00005. Compare it with the original label.",
+        "q": "Can I identify it using an old reference?"
+      },
+      {
+        "a": "No. Check the complete host-cylinder number and revision.",
+        "q": "Is an eight-position description enough to select it?"
+      },
+      {
+        "a": "Not as an itemized list here. Request confirmation for the proposed supply.",
+        "q": "Are materials and supplied parts specified?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the part number, nameplate images, required quantity and destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "R431003973 pneumatic cylinder repair kit; legacy reference P-056556-00005. Confirm cylinder revision and supplied components before ordering.",
+    "brand": "Bosch Rexroth",
+    "model": "R431003973",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9142.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Bosch Rexroth R431003973 is a pneumatic cylinder repair kit, not a complete actuator. This page supports maintenance buyers checking an existing service-part requirement. Before ordering, provide the cylinder identification, equipment revision and required components so the proposed supply can be checked against the repair task.",
+    "sell_price": 216.41,
+    "overview_ru": "Bosch Rexroth R431003973 обозначает ремонтный комплект пневмоцилиндра, а не цилиндр в сборе. При подборе для обслуживания важно сверить маркировку установленного узла и состав необходимых деталей. Отправьте фотографию шильдика, сведения об исполнении оборудования и требуемое количество, чтобы проверить соответствие предлагаемого комплекта вашей ремонтной задаче до оформления заказа.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "P-056556-00005",
+        "note": "历史目录列为 R431003973 的旧编号；属于编号对应，不是独立性能升级证明"
+      },
+      {
+        "from": "R431003808",
+        "note": "历史目录将 R431003973 指定为其维修包；不是整缸替代型号，实际版本须复核"
+      }
+    ],
+    "meta_description": "Identify Bosch Rexroth R431003973 before ordering. Check the cylinder number, legacy kit reference and required contents with Fouwell.",
+    "meta_description_ru": "Проверка ремонтного комплекта R431003973: номер цилиндра, комплектность и маркировка. Отправьте данные оборудования для согласования поставки.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-14T01:39:55.389337808Z",
-  "release": "WP20261214001",
+  "generatedAt": "2026-12-14T02:07:26.974268782Z",
+  "release": "WP20261214002",
   "products": [
     {
       "cat": "controllers",
@@ -17072,6 +17072,7 @@
           }
         ]
       },
+      "release": "WP20261214001",
       "spec_ru": "Пневмораспределитель CPE18, артикул 163142: схема 5/2, одна катушка, 24 В DC, G1/4, внутреннее пилотное питание, рабочее давление 2,5–10 бар.",
       "overview": "Festo CPE18-M1H-5L-1/4 is a pneumatic directional-control solenoid valve identified by part number 163142. It is a selection candidate for circuits requiring its verified configuration. Before ordering a replacement, compare the existing valve's electrical supply, pilot-air arrangement, ports and mounting rather than relying on the series name alone.",
       "sell_price": 115.08,
@@ -17079,8 +17080,114 @@
       "price_source": "erp:reference",
       "meta_description": "Check Festo CPE18-M1H-5L-1/4 (163142): 5/2-way single solenoid valve, 24 V DC, G1/4. Review pressure and pilot-air requirements before requesting a quote.",
       "meta_description_ru": "Подбор Festo CPE18-M1H-5L-1/4 (163142): схема 5/2, катушка 24 В DC, резьба G1/4. Сверьте давление, пилотное питание и комплектацию перед заказом.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "The R431003973 service kit, not a complete cylinder assembly.",
+          "q": "What does this page offer information about?"
+        },
+        {
+          "a": "The documented legacy number is P-056556-00005. Compare it with the original label.",
+          "q": "Can I identify it using an old reference?"
+        },
+        {
+          "a": "No. Check the complete host-cylinder number and revision.",
+          "q": "Is an eight-position description enough to select it?"
+        },
+        {
+          "a": "Not as an itemized list here. Request confirmation for the proposed supply.",
+          "q": "Are materials and supplied parts specified?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the part number, nameplate images, required quantity and destination.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "bosch-rexroth-r431003973",
+      "spec": "R431003973 pneumatic cylinder repair kit; legacy reference P-056556-00005. Confirm cylinder revision and supplied components before ordering.",
+      "brand": "Bosch Rexroth",
+      "model": "R431003973",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9142.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9142.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9141.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9140.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9139.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9138.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/9137.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/12054.mp4",
+          "title": "Bosch Rexroth R431003973"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Нет, артикул относится к ремонтному комплекту.",
+            "q": "Это цилиндр в сборе?"
+          },
+          {
+            "a": "P-056556-00005; его следует сверить с исходной маркировкой.",
+            "q": "Какое прежнее обозначение указано в документации?"
+          },
+          {
+            "a": "Такая универсальная совместимость не подтверждена. Нужен точный номер установленного узла.",
+            "q": "Подходит ли комплект для любого восьмипозиционного цилиндра?"
+          },
+          {
+            "a": "Подтвержденного перечня здесь нет. Запросите список фактически поставляемых деталей.",
+            "q": "Известен ли полный состав комплекта?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и отправьте артикул, фотографии маркировки, количество и место доставки.",
+            "q": "Как направить запрос цены?"
+          }
+        ]
+      },
+      "spec_ru": "Ремонтный комплект пневмоцилиндра R431003973; прежнее обозначение P-056556-00005. Исполнение цилиндра и состав поставки необходимо согласовать.",
+      "overview": "Bosch Rexroth R431003973 is a pneumatic cylinder repair kit, not a complete actuator. This page supports maintenance buyers checking an existing service-part requirement. Before ordering, provide the cylinder identification, equipment revision and required components so the proposed supply can be checked against the repair task.",
+      "sell_price": 216.41,
+      "overview_ru": "Bosch Rexroth R431003973 обозначает ремонтный комплект пневмоцилиндра, а не цилиндр в сборе. При подборе для обслуживания важно сверить маркировку установленного узла и состав необходимых деталей. Отправьте фотографию шильдика, сведения об исполнении оборудования и требуемое количество, чтобы проверить соответствие предлагаемого комплекта вашей ремонтной задаче до оформления заказа.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "P-056556-00005",
+          "note": "历史目录列为 R431003973 的旧编号；属于编号对应，不是独立性能升级证明"
+        },
+        {
+          "from": "R431003808",
+          "note": "历史目录将 R431003973 指定为其维修包；不是整缸替代型号，实际版本须复核"
+        }
+      ],
+      "meta_description": "Identify Bosch Rexroth R431003973 before ordering. Check the cylinder number, legacy kit reference and required contents with Fouwell.",
+      "meta_description_ru": "Проверка ремонтного комплекта R431003973: номер цилиндра, комплектность и маркировка. Отправьте данные оборудования для согласования поставки.",
       "sell_price_currency": "USD",
-      "release": "WP20261214001"
+      "release": "WP20261214002"
     },
     {
       "cat": "spares",
