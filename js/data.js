@@ -8476,6 +8476,66 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "No. It is an input extension module used with a supported controller configuration.",
+        "q": "Is this a complete PLC?"
+      },
+      {
+        "a": "Send FX5-16EX/ES with the full suffix and, where available, a readable installed-module label.",
+        "q": "Which identification should I send?"
+      },
+      {
+        "a": "The complete CPU model, installed extensions, power allocation and signal-wiring arrangement.",
+        "q": "What does a compatibility check require?"
+      },
+      {
+        "a": "No. CPU scan and application behavior must be considered separately.",
+        "q": "Can the published module response be used as total system response?"
+      },
+      {
+        "a": "No. Request current commercial terms for your quantity and destination.",
+        "q": "Are price and delivery guaranteed by this page?"
+      },
+      {
+        "a": "Visit [Fouwell's homepage](https://www.fouwell.com/) and provide the complete model, quantity and configuration details.",
+        "q": "How do I enquire through Fouwell?"
+      }
+    ],
+    "spec": "MELSEC iQ-F digital input extension module with 16 sink/source inputs, 24 V DC input signal voltage (+20% / -15%) and M3 screw terminals.",
+    "brand": "Mitsubishi Electric",
+    "model": "FX5-16EX/ES",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx5-16ex-es/11904.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FX5-16EX/ES is a digital input extension module for supported MELSEC control configurations. It is intended for adding discrete signal inputs, not for standalone program execution. Before ordering, verify the CPU model, expansion arrangement, power budget and sensor wiring, including any conversion module required for the connection.",
+    "sell_price": 48.09,
+    "overview_ru": "Mitsubishi Electric FX5-16EX/ES — модуль расширения дискретных входов для совместимых конфигураций MELSEC. Он не заменяет процессорный модуль и не выполняет программу автономно. Для подбора необходимо проверить точную модель CPU, состав расширений, доступную мощность питания и схему подключения датчиков. При заказе для ремонта также следует сверить полное обозначение установленного модуля, включая суффикс /ES.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "FX5UJ、FX5U CPU模块",
+        "note": "官方列为适用CPU范围；仍须按完整CPU型号核对扩展数量、电源预算及系统配置，不是CPU替代件。"
+      },
+      {
+        "from": "FX5UC CPU模块",
+        "note": "官方说明连接时需要FX5-CNV-IFC或FX5-C1PS-5V；不能按无转换模块直接连接处理。"
+      },
+      {
+        "from": "MX控制器MX-F型号",
+        "note": "日本规格页列为适用范围；连接时需要FX5-CNV-IFC或FX5-C1PS-5V，具体系统配置另行核对。"
+      },
+      {
+        "from": "FX2N-16EX-ES/UL",
+        "note": "欧洲目录列在Predecessor字段；这不证明接线、机械、电气或跨系列系统可直接互换，不作为即插即用替代承诺。"
+      }
+    ],
+    "meta_description": "Review the Mitsubishi Electric FX5-16EX/ES input module, wiring requirements and CPU selection notes. Send your configuration to Fouwell for a quote.",
+    "meta_description_ru": "Подбор модуля FX5-16EX/ES: характеристики, подключение и проверка конфигурации MELSEC iQ-F. Отправьте Fouwell модель CPU и количество для запроса цены.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "faq": [
       {
