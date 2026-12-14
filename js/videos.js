@@ -163,4 +163,5 @@ const PRODUCT_VIDEOS = {
   "CPE18-M1H-5L-1/4": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/festo-cpe18-m1h-5l-1-4/11764.mp4","title":"Festo CPE18-M1H-5L-1/4"}],
   "R431003973": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/12054.mp4","title":"Bosch Rexroth R431003973"}],
   "FX5-16EX/ES": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx5-16ex-es/12066.mp4","title":"Mitsubishi Electric FX5-16EX/ES"}],
+  "3RV1421-1JA10": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/12058.mp4","title":"Siemens 3RV1421-1JA10"}],
 };

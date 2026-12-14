@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-14T02:11:52.213008778Z",
-  "release": "WP20261214003",
+  "generatedAt": "2026-12-14T02:12:44.418260564Z",
+  "release": "WP20261214004",
   "products": [
     {
       "cat": "controllers",
@@ -16967,6 +16967,7 @@
           }
         ]
       },
+      "release": "WP20261214003",
       "spec_ru": "Модуль расширения MELSEC iQ-F: 16 дискретных входов sink/source, входное напряжение 24 В DC (+20% / -15%), винтовые клеммы M3.",
       "overview": "The Mitsubishi Electric FX5-16EX/ES is a digital input extension module for supported MELSEC control configurations. It is intended for adding discrete signal inputs, not for standalone program execution. Before ordering, verify the CPU model, expansion arrangement, power budget and sensor wiring, including any conversion module required for the connection.",
       "sell_price": 48.09,
@@ -16992,8 +16993,118 @@
       ],
       "meta_description": "Review the Mitsubishi Electric FX5-16EX/ES input module, wiring requirements and CPU selection notes. Send your configuration to Fouwell for a quote.",
       "meta_description_ru": "Подбор модуля FX5-16EX/ES: характеристики, подключение и проверка конфигурации MELSEC iQ-F. Отправьте Fouwell модель CPU и количество для запроса цены.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "A Siemens circuit breaker documented for transformer protection.",
+          "q": "What is this product?"
+        },
+        {
+          "a": "Use the full model and a readable original-device label, including any additional markings.",
+          "q": "How should I identify the requested unit?"
+        },
+        {
+          "a": "No. Release characteristics and circuit conditions also require assessment.",
+          "q": "Can a current-range match prove suitability?"
+        },
+        {
+          "a": "No. Confirm electrical, mechanical and accessory compatibility first.",
+          "q": "Can I order a successor without further checks?"
+        },
+        {
+          "a": "No. Those details are specific to the unit offered at quotation.",
+          "q": "Does this page confirm stock or condition?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the model, quantity, destination and technical requirements.",
+          "q": "How do I enquire?"
+        }
+      ],
+      "slug": "siemens-3rv1421-1ja10",
+      "spec": "Siemens SIRIUS S0 transformer protection circuit breaker, 3 poles, adjustable overload release 7-10 A, short-circuit release 208 A, CLASS 10, screw terminals.",
+      "brand": "Siemens",
+      "model": "3RV1421-1JA10",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9080.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9080.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9079.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9078.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9077.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9076.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9075.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/12058.mp4",
+          "title": "Siemens 3RV1421-1JA10"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "В документации он указан как выключатель для защиты трансформатора.",
+            "q": "Каково назначение аппарата?"
+          },
+          {
+            "a": "Полный артикул 3RV1421-1JA10 без сокращения суффикса.",
+            "q": "Какой артикул указать в заявке?"
+          },
+          {
+            "a": "Нет. Необходимо проверить характеристики расцепления и условия цепи.",
+            "q": "Достаточно ли совпадения диапазона тока?"
+          },
+          {
+            "a": "Сначала требуется проверка электрической, механической совместимости и дополнительных элементов.",
+            "q": "Можно ли сразу установить преемника?"
+          },
+          {
+            "a": "Нет. Их необходимо согласовать для конкретного предлагаемого изделия.",
+            "q": "Подтверждены ли наличие и состояние?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и укажите артикул, количество, направление доставки и технические требования.",
+            "q": "Как отправить запрос?"
+          }
+        ]
+      },
+      "spec_ru": "Автомат Siemens SIRIUS S0 для защиты трансформатора: 3 полюса, регулировка перегрузки 7–10 А, расцепитель короткого замыкания 208 А, CLASS 10, винтовые клеммы.",
+      "overview": "Siemens 3RV1421-1JA10 is a transformer protection circuit breaker for buyers identifying an existing component or preparing a replacement enquiry. Start with the complete order number, then check the transformer data and circuit conditions. Installation compatibility and the condition of any offered unit must be confirmed before purchase.",
+      "sell_price": 44.89,
+      "overview_ru": "Siemens 3RV1421-1JA10 — автоматический выключатель для защиты трансформатора. При подборе запасной части важно сверить полный артикул, данные трансформатора и параметры цепи, а не только диапазон тока. Для оценки замены подготовьте маркировку установленного аппарата и сведения о дополнительных элементах. Совместимость, состояние предлагаемого изделия и условия поставки необходимо подтвердить до заказа.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "3RV1421-1JA10",
+          "note": "2018 年制造商数据表列 3RV2411-1JA10 为首选后继型号；不等于直接互换，须复核尺寸、端子、附件和保护配合。"
+        }
+      ],
+      "meta_description": "Identify Siemens 3RV1421-1JA10 and prepare a transformer protection enquiry. Review release settings, installation and replacement requirements before ordering.",
+      "meta_description_ru": "Подбор Siemens 3RV1421-1JA10: проверка назначения, параметров расцепителей и условий замены. Укажите данные трансформатора и количество для запроса.",
       "sell_price_currency": "USD",
-      "release": "WP20261214003"
+      "release": "WP20261214004"
     },
     {
       "cat": "spares",

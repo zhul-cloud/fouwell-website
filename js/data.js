@@ -8539,6 +8539,54 @@ const PRODUCTS = [
     "cat": "spares",
     "faq": [
       {
+        "a": "A Siemens circuit breaker documented for transformer protection.",
+        "q": "What is this product?"
+      },
+      {
+        "a": "Use the full model and a readable original-device label, including any additional markings.",
+        "q": "How should I identify the requested unit?"
+      },
+      {
+        "a": "No. Release characteristics and circuit conditions also require assessment.",
+        "q": "Can a current-range match prove suitability?"
+      },
+      {
+        "a": "No. Confirm electrical, mechanical and accessory compatibility first.",
+        "q": "Can I order a successor without further checks?"
+      },
+      {
+        "a": "No. Those details are specific to the unit offered at quotation.",
+        "q": "Does this page confirm stock or condition?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the model, quantity, destination and technical requirements.",
+        "q": "How do I enquire?"
+      }
+    ],
+    "spec": "Siemens SIRIUS S0 transformer protection circuit breaker, 3 poles, adjustable overload release 7-10 A, short-circuit release 208 A, CLASS 10, screw terminals.",
+    "brand": "Siemens",
+    "model": "3RV1421-1JA10",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/9080.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 3RV1421-1JA10 is a transformer protection circuit breaker for buyers identifying an existing component or preparing a replacement enquiry. Start with the complete order number, then check the transformer data and circuit conditions. Installation compatibility and the condition of any offered unit must be confirmed before purchase.",
+    "sell_price": 44.89,
+    "overview_ru": "Siemens 3RV1421-1JA10 — автоматический выключатель для защиты трансформатора. При подборе запасной части важно сверить полный артикул, данные трансформатора и параметры цепи, а не только диапазон тока. Для оценки замены подготовьте маркировку установленного аппарата и сведения о дополнительных элементах. Совместимость, состояние предлагаемого изделия и условия поставки необходимо подтвердить до заказа.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "3RV1421-1JA10",
+        "note": "2018 年制造商数据表列 3RV2411-1JA10 为首选后继型号；不等于直接互换，须复核尺寸、端子、附件和保护配合。"
+      }
+    ],
+    "meta_description": "Identify Siemens 3RV1421-1JA10 and prepare a transformer protection enquiry. Review release settings, installation and replacement requirements before ordering.",
+    "meta_description_ru": "Подбор Siemens 3RV1421-1JA10: проверка назначения, параметров расцепителей и условий замены. Укажите данные трансформатора и количество для запроса.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
+    "faq": [
+      {
         "a": "It is an external-pilot solenoid configuration in the VNA two-port process-valve family.",
         "q": "What is SMC VNA211A-15A 5GB?"
       },
