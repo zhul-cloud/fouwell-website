@@ -164,4 +164,5 @@ const PRODUCT_VIDEOS = {
   "R431003973": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-r431003973/12054.mp4","title":"Bosch Rexroth R431003973"}],
   "FX5-16EX/ES": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx5-16ex-es/12066.mp4","title":"Mitsubishi Electric FX5-16EX/ES"}],
   "3RV1421-1JA10": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1421-1ja10/12058.mp4","title":"Siemens 3RV1421-1JA10"}],
+  "SQM40.281A20": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sqm40-281a20/12056.mp4","title":"Siemens SQM40.281A20"}],
 };

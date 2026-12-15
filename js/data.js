@@ -8717,6 +8717,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "A Siemens electric actuator for burner air dampers and control valves, with manufacturer part number BPZ:SQM40.281A20.",
+        "q": "What does SQM40.281A20 identify?"
+      },
+      {
+        "a": "Yes, the official model table specifies three-position step modulation input.",
+        "q": "Does it use three-position control?"
+      },
+      {
+        "a": "No. Check feedback requirements separately before specifying the actuator.",
+        "q": "Is a feedback potentiometer included?"
+      },
+      {
+        "a": "Compare the full designation, electrical interface, shaft, rotation, feedback, mounting and travel against the existing installation.",
+        "q": "How should I assess replacement suitability?"
+      },
+      {
+        "a": "No. Third-party listings do not establish Fouwell stock, condition or delivery terms.",
+        "q": "Can the published listing establish current availability?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the full model, quantity, destination and installation details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Siemens SQM40.281A20, 230 V AC, 3-position step modulation, shaft No. 1, counterclockwise facing the shaft end, without potentiometer.",
+    "brand": "Siemens",
+    "model": "SQM40.281A20",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sqm40-281a20/11949.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Siemens SQM40.281A20 is an electric actuator for air dampers and control valves on oil and gas burners. This 230 V AC version uses three-position step modulation and is supplied without a potentiometer. Selection requires checking the complete model, shaft connection, rotation and equipment control requirements.",
+    "sell_price": 272.52,
+    "overview_ru": "Siemens SQM40.281A20 — электропривод для воздушных заслонок и регулирующих клапанов газовых и жидкотопливных горелок. Исполнение рассчитано на питание 230 В AC и трёхпозиционное шаговое управление; потенциометр не установлен. При подборе для ремонта важно сверить полный индекс, соединение вала, направление вращения, требуемый ход и электрический интерфейс системы управления.",
+    "price_source": "erp:quote",
+    "meta_description": "Compare Siemens SQM40.281A20 actuator specifications, control input and shaft configuration. Send your nameplate and application details for a quotation.",
+    "meta_description_ru": "Подбор привода Siemens SQM40.281A20: питание, управление, вал и условия номинальных параметров. Отправьте шильдик и требования для запроса цены.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
