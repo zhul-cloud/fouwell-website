@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-15T06:07:08.931435809Z",
-  "release": "WP20261215003",
+  "generatedAt": "2026-12-15T06:07:41.793979797Z",
+  "release": "WP20261215004",
   "products": [
     {
       "cat": "controllers",
@@ -17738,6 +17738,7 @@
           }
         ]
       },
+      "release": "WP20261215003",
       "spec_ru": "Автомат защиты двигателя SIRIUS S0, CLASS 10, диапазон уставки перегрузки 4,5–6,3 А, винтовые клеммы.",
       "overview": "The Siemens 3RV1021-1GA10 is a motor protection circuit breaker for assessment in motor protection circuits. For maintenance purchasing, match the full order number to the installed device, then review the motor nameplate, circuit conditions and attached accessories. Fouwell accepts quotation requests with these details to clarify the required supply scope.",
       "sell_price": 41.68,
@@ -17745,8 +17746,118 @@
       "price_source": "erp:quote",
       "meta_description": "Identify the Siemens 3RV1021-1GA10 motor protection breaker. Review selection checks and send your motor nameplate, installed accessories and required quantity.",
       "meta_description_ru": "Подбор Siemens 3RV1021-1GA10 по шильдику двигателя и установленным принадлежностям. Отправьте полный артикул, параметры цепи и требуемое количество.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "A Siemens SIRIUS motor protection circuit breaker with an S0 frame.",
+          "q": "What is 3RV1021-4AA10?"
+        },
+        {
+          "a": "The documented range is 11-16 A; the setting must be selected for the actual motor and installation.",
+          "q": "Can the overload setting be adjusted?"
+        },
+        {
+          "a": "No. The cited value is specified at AC-3, 400 V.",
+          "q": "Does the 7.5 kW rating apply at every voltage?"
+        },
+        {
+          "a": "No. Check the complete installation and accessory arrangement before approving a replacement.",
+          "q": "Can I order a successor without checking accessories?"
+        },
+        {
+          "a": "Offered-unit identity, condition, quantity, commercial terms and suitability for the circuit.",
+          "q": "What should be confirmed before purchase?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the model, quantity, destination and selection requirements.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "siemens-3rv1021-4aa10",
+      "spec": "Siemens SIRIUS 3RV1021-4AA10 motor protection circuit breaker, S0, 3 poles, CLASS 10, 11-16 A overload adjustment, screw terminals.",
+      "brand": "Siemens",
+      "model": "3RV1021-4AA10",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/9136.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/9136.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/9135.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/9134.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/9133.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/9132.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/9131.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/11760.mp4",
+          "title": "Siemens 3RV1021-4AA10"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это автомат защиты двигателя Siemens SIRIUS, габарит S0.",
+            "q": "Что представляет собой 3RV1021-4AA10?"
+          },
+          {
+            "a": "Для защиты от перегрузки указан диапазон 11–16 А.",
+            "q": "Какой диапазон регулировки указан в документации?"
+          },
+          {
+            "a": "Это значение расцепителя короткого замыкания, а не отключающая способность.",
+            "q": "Что означает значение 208 А?"
+          },
+          {
+            "a": "Нет. Необходимо проверить монтаж, подключение, принадлежности и согласование защит.",
+            "q": "Можно ли заменить его на преемника без проверки?"
+          },
+          {
+            "a": "Полный артикул, требуемое количество, данные двигателя, параметры питания и маркировку дополнительной аппаратуры.",
+            "q": "Какие сведения подготовить для закупки?"
+          },
+          {
+            "a": "Перейдите на сайт [Fouwell](https://www.fouwell.com/) и отправьте артикул, количество, страну поставки и требования к исполнению.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Автомат защиты двигателя Siemens SIRIUS 3RV1021-4AA10: габарит S0, 3 полюса, класс 10, регулировка защиты от перегрузки 11–16 А, винтовые клеммы.",
+      "overview": "The Siemens 3RV1021-4AA10 is a SIRIUS motor protection circuit breaker for motor protection circuits. Its documented configuration includes an S0 frame, three poles and CLASS 10 overload protection. Use the complete model and motor data to assess suitability; availability and the condition of offered units require quotation confirmation.",
+      "sell_price": 63.77,
+      "overview_ru": "Siemens 3RV1021-4AA10 — автоматический выключатель SIRIUS для защиты электродвигателей. В исторической документации указаны габарит S0, три полюса и класс расцепления 10. При подборе запасной части необходимо сверить полный артикул, данные двигателя, условия пуска и установленную аппаратуру. Наличие, состояние предлагаемого изделия и условия поставки подтверждаются отдельно при согласовании предложения с поставщиком.",
+      "price_source": "erp:reference",
+      "compatibility": [
+        {
+          "from": "3RV1021-4AA10",
+          "note": "S01 历史制造商数据表列出优选后继型号 3RV2021-4AA10；该信息不是直接互换证明。替换前由电气工程师核对安装尺寸、附件、接线、保护参数及组合协调。"
+        }
+      ],
+      "meta_description": "Siemens 3RV1021-4AA10 motor protection circuit breaker: 11-16 A, Class 10, S0. Check selection details and request a quotation.",
+      "meta_description_ru": "Siemens 3RV1021-4AA10: автомат защиты двигателя S0, 11–16 А, класс 10. Сверьте параметры цепи и комплектацию перед запросом цены.",
       "sell_price_currency": "USD",
-      "release": "WP20261215003"
+      "release": "WP20261215004"
     },
     {
       "cat": "spares",

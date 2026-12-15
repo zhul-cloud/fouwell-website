@@ -167,4 +167,5 @@ const PRODUCT_VIDEOS = {
   "SQM40.281A20": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sqm40-281a20/12056.mp4","title":"Siemens SQM40.281A20"}],
   "6ES7592-1BM00-0XB0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7592-1bm00-0xb0/12070.mp4","title":"Siemens 6ES7592-1BM00-0XB0"}],
   "3RV1021-1GA10": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-1ga10/11774.mp4","title":"Siemens 3RV1021-1GA10"}],
+  "3RV1021-4AA10": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-4aa10/11760.mp4","title":"Siemens 3RV1021-4AA10"}],
 };
