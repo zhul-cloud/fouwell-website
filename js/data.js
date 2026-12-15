@@ -8901,6 +8901,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is a circuit breaker designed for motor protection; suitability for a specific installation still requires selection checks.",
+        "q": "What is the Siemens 3RV1031-4DA10 used for?"
+      },
+      {
+        "a": "The documented adjustable range is 18-25 A.",
+        "q": "What is its overload setting range?"
+      },
+      {
+        "a": "It identifies the documented trip class. Compare it with the motor starting requirements instead of selecting by current range alone.",
+        "q": "What does Class 10 identify?"
+      },
+      {
+        "a": "No. The documented rating is 11 kW at 400 V under AC-3.",
+        "q": "Is the 11 kW rating universal?"
+      },
+      {
+        "a": "No. It is named as a preferred successor in an archived datasheet; interfaces, accessories and protection coordination must be checked.",
+        "q": "Is 3RV2031-4DA10 an automatic drop-in replacement?"
+      },
+      {
+        "a": "Send the complete model, quantity, destination and device details through the enquiry entry on the [Fouwell website](https://www.fouwell.com/).",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SIRIUS motor protection circuit breaker, size S2, 3 poles, 18-25 A overload adjustment, Class 10, 325 A short-circuit release, screw terminals.",
+    "brand": "Siemens",
+    "model": "3RV1031-4DA10",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1031-4da10/9086.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Siemens 3RV1031-4DA10 is a SIRIUS motor protection circuit breaker with an adjustable overload release. It is intended for motor protection duties assessed against the motor and supply conditions. For an existing installation, match the complete order number and review connections, accessories and protection requirements before ordering.",
+    "sell_price": 104.2,
+    "overview_ru": "Siemens 3RV1031-4DA10 — автоматический выключатель SIRIUS для защиты двигателя с регулируемым расцепителем перегрузки. При подборе запасной части необходимо сверить полный артикул, ток двигателя, напряжение сети и установленные принадлежности. Совпадение диапазона тока само по себе не подтверждает взаимозаменяемость: отдельно проверяются монтаж, подключение и согласование защиты конкретной цепи.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "3RV1031-4DA10",
+        "note": "S01、S02 历史制造商数据表列出优选后继型号 3RV2031-4DA10。该关系仅为后继选型线索，不证明尺寸、附件、接线及保护协调完全兼容，须工程复核。"
+      }
+    ],
+    "meta_description": "Siemens 3RV1031-4DA10: SIRIUS motor protection circuit breaker, 18-25 A, Class 10, size S2. Review selection details and request a quotation.",
+    "meta_description_ru": "Siemens 3RV1031-4DA10: автомат защиты двигателя SIRIUS, 18–25 А, класс 10, типоразмер S2. Параметры выбора и запрос предложения.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
