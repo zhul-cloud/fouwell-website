@@ -8811,6 +8811,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is specified for motor protection; suitability for your circuit must be checked against the complete installation.",
+        "q": "What is the purpose of this product?"
+      },
+      {
+        "a": "No. Include voltage, nameplate current and starting conditions, and verify protective coordination.",
+        "q": "Can I choose it using only the motor's kW rating?"
+      },
+      {
+        "a": "Published breaking-capacity values depend on voltage. Use the rating corresponding to the actual circuit, not a headline maximum.",
+        "q": "Why does circuit voltage matter?"
+      },
+      {
+        "a": "No. Obtain an appropriate replacement assessment covering electrical ratings, mounting and accessories.",
+        "q": "Can a successor be ordered without further checks?"
+      },
+      {
+        "a": "Confirm the exact unit, condition, accessory scope, availability and commercial terms in writing.",
+        "q": "What should be confirmed before ordering?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the order number, quantity, relevant photographs and delivery destination.",
+        "q": "How do I start an inquiry?"
+      }
+    ],
+    "spec": "SIRIUS S0 motor protection circuit breaker, CLASS 10, adjustable overload range 4.5–6.3 A, screw terminals.",
+    "brand": "Siemens",
+    "model": "3RV1021-1GA10",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1021-1ga10/9092.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Siemens 3RV1021-1GA10 is a motor protection circuit breaker for assessment in motor protection circuits. For maintenance purchasing, match the full order number to the installed device, then review the motor nameplate, circuit conditions and attached accessories. Fouwell accepts quotation requests with these details to clarify the required supply scope.",
+    "sell_price": 41.68,
+    "overview_ru": "Siemens 3RV1021-1GA10 — автоматический выключатель для защиты двигателя. При закупке для ремонта важно проверить не только полный артикул, но и параметры двигателя, условия пуска, напряжение цепи и установленные принадлежности. Для запроса предложения подготовьте фотографии маркировки и перечень комплектующих: это поможет уточнить требуемое исполнение и состав поставки до оформления заказа.",
+    "price_source": "erp:quote",
+    "meta_description": "Identify the Siemens 3RV1021-1GA10 motor protection breaker. Review selection checks and send your motor nameplate, installed accessories and required quantity.",
+    "meta_description_ru": "Подбор Siemens 3RV1021-1GA10 по шильдику двигателя и установленным принадлежностям. Отправьте полный артикул, параметры цепи и требуемое количество.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
