@@ -8948,6 +8948,54 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It is the reference supplied for a Siemens I/O module enquiry; its exact manufacturer identity remains unverified.",
+        "q": "What is 6ES7332-SHD01-0AB0?"
+      },
+      {
+        "a": "The supplied number differs from a similar reference in Siemens documentation, and similarity does not establish equivalence.",
+        "q": "Why is the S-versus-5 distinction important?"
+      },
+      {
+        "a": "Not as specifications for this supplied reference without first verifying that the physical item's order number matches.",
+        "q": "Can I use specifications for 6ES7332-5HD01-0AB0?"
+      },
+      {
+        "a": "Provide the full nameplate, installed controller and rack references, hardware version and required signal details. Compatibility must then be checked against the correct documentation.",
+        "q": "What is needed for replacement selection?"
+      },
+      {
+        "a": "No. Request current availability and written commercial terms after the item has been identified.",
+        "q": "Is stock or a delivery time confirmed?"
+      },
+      {
+        "a": "Start at [Fouwell](https://www.fouwell.com/) and send the full reference, readable label photographs, required quantity and destination.",
+        "q": "How do I contact Fouwell about this reference?"
+      }
+    ],
+    "spec": "Supplied as a Siemens I/O module; verify the complete order number and matching manufacturer specifications before selection.",
+    "brand": "Siemens",
+    "model": "6ES7332-SHD01-0AB0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7332-shd01-0ab0/9209.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 6ES7332-SHD01-0AB0 is the reference supplied for an I/O module enquiry. Its exact manufacturer identity requires verification before technical selection. Use this page to prepare an identification request with nameplate photographs, installed system details and quantity; do not assume ratings or compatibility from a similar order number.",
+    "sell_price": 385.57,
+    "overview_ru": "В исходном запросе Siemens 6ES7332-SHD01-0AB0 указан как модуль ввода-вывода. До подбора необходимо подтвердить полный артикул изготовителя по шильдику. Подготовьте фотографии маркировки, сведения об установленном контроллере и стойке, а также требуемое количество. Характеристики похожего артикула нельзя автоматически переносить на эту позицию, а совместимость следует проверять только после идентификации.",
+    "price_source": "erp:manual",
+    "compatibility": [
+      {
+        "from": "6ES7332-SHD01-0AB0",
+        "note": "未确认与 6ES7332-5HD01-0AB0 为同一订货号，也未确认兼容或替代关系；不得据近似字符直接替换。"
+      }
+    ],
+    "meta_description": "Verify the supplied Siemens 6ES7332-SHD01-0AB0 reference before selection. Send a nameplate photo, system details and quantity for an enquiry.",
+    "meta_description_ru": "Уточните артикул Siemens 6ES7332-SHD01-0AB0 до подбора модуля. Для запроса подготовьте фото шильдика, данные системы и количество.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
