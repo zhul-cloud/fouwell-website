@@ -8758,6 +8758,58 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It is a Siemens SIMATIC S7-1500 front connector, not a CPU.",
+        "q": "What is 6ES7592-1BM00-0XB0?"
+      },
+      {
+        "a": "The complete article number, push-in terminals, 40 poles and corresponding 35 mm module-width category.",
+        "q": "What are the key selection identifiers?"
+      },
+      {
+        "a": "No. It refers to the matching module width and is not a package measurement.",
+        "q": "Does 35 mm describe the shipping package?"
+      },
+      {
+        "a": "No. Check the exact module's accessory list and wiring documentation before proposing a replacement.",
+        "q": "Does a similar order number prove compatibility?"
+      },
+      {
+        "a": "No. The catalog describes the standard configuration; verify the actual delivery contents and condition in the quotation.",
+        "q": "Are the standard accessories guaranteed for every offered item?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the full part number, host module number, quantity and destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SIMATIC S7-1500 40-pole push-in front connector for corresponding 35 mm wide modules; standard catalog configuration includes four potential bridges.",
+    "brand": "Siemens",
+    "model": "6ES7592-1BM00-0XB0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7592-1bm00-0xb0/11840.jpg",
+    "series": "SIMATIC S7-1500",
+    "status": "instock",
+    "overview": "Siemens 6ES7592-1BM00-0XB0 is a push-in front connector for corresponding SIMATIC S7-1500 I/O modules. It is a wiring accessory, not a PLC CPU. Use this page to identify the required variant, review module-width selection and prepare an inquiry with your host module number, quantity and delivery requirements.",
+    "sell_price": 69.45,
+    "overview_ru": "Для закупки Siemens 6ES7592-1BM00-0XB0 сначала проверьте артикул установленного модуля. Это фронтальный соединитель SIMATIC S7-1500 для подключения проводов к соответствующим модулям ввода-вывода, а не процессор PLC. Полный номер исполнения, тип зажимов и ширина модуля помогают исключить ошибку при подборе. Для запроса укажите количество, требуемое состояние изделия и место доставки.",
+    "price_source": "erp:reference",
+    "compatibility": [
+      {
+        "from": "6ES7592-1AM00-0XB0",
+        "note": "官方目录列为 35 mm 模块用 40 极螺钉端子前连接器；端子形式与目标不同，不据此认定可无条件直接替代。"
+      },
+      {
+        "from": "6ES7592-1BM00-0XA0",
+        "note": "官方目录列为 25 mm 模块用推入式前连接器；不能因编号相近认定与本型号通用。"
+      }
+    ],
+    "meta_description": "Review Siemens 6ES7592-1BM00-0XB0 front connector specifications, module-width selection and wiring checks. Send your module number and quantity to Fouwell.",
+    "meta_description_ru": "Фронтальный соединитель Siemens 6ES7592-1BM00-0XB0: параметры, проверка совместимости и подготовка запроса. Укажите артикул модуля и количество.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
