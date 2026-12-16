@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-16T02:39:15.749332636Z",
-  "release": "WP20261216003",
+  "generatedAt": "2026-12-16T02:40:20.504090224Z",
+  "release": "WP20261216004",
   "products": [
     {
       "cat": "controllers",
@@ -15545,6 +15545,7 @@
           }
         ]
       },
+      "release": "WP20261216003",
       "spec_ru": "SGMEV-07DDA6C: серводвигатель 650 Вт, 400 В, три фазы, с тормозом и 20-битным инкрементальным энкодером.",
       "overview": "The Yaskawa SGMEV-07DDA6C is an AC servo motor for evaluation in a matched servo system. This page helps maintenance and procurement teams identify the complete model and prepare a replacement inquiry. Confirm the drive, feedback connection, brake circuit and mechanical interface before selecting it for an existing axis.",
       "sell_price": 982.2,
@@ -15552,8 +15553,7 @@
       "price_source": "erp:reference",
       "meta_description": "Review the Yaskawa SGMEV-07DDA6C servo motor: 650 W, 400 V three-phase, 20-bit incremental encoder and brake. Request a configuration check.",
       "meta_description_ru": "Подбор Yaskawa SGMEV-07DDA6C: 650 Вт, 400 В, трёхфазное исполнение, тормоз и инкрементальный энкодер. Перед заказом проверьте конфигурацию привода.",
-      "sell_price_currency": "USD",
-      "release": "WP20261216003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "controllers",
@@ -18413,6 +18413,117 @@
       "meta_description": "Review OMRON E2K-C25ME1 identification, NPN NO output and selection checks. Confirm cable suffix, target material and installation before requesting a quote.",
       "meta_description_ru": "Подбор OMRON E2K-C25ME1: емкостный принцип, выход NPN NO и проверка исполнения. Согласуйте длину кабеля, материал объекта и условия монтажа перед заказом.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "A Schneider Electric Preventa safety relay with a 230 V AC rated supply.",
+          "q": "What does XPSAT3710 identify?"
+        },
+        {
+          "a": "Three instantaneous NO safety outputs, two time-delayed NO safety outputs and one NC signalling contact.",
+          "q": "What is its output configuration?"
+        },
+        {
+          "a": "It should not be treated as such; its documented role is auxiliary signalling.",
+          "q": "Is the NC contact interchangeable with a safety NO output?"
+        },
+        {
+          "a": "It is listed as discontinued. That status does not establish current supplier stock or unit condition.",
+          "q": "Is this model still in production?"
+        },
+        {
+          "a": "Supply the complete label, wiring diagram, timing requirement, output loads and signalling requirements. A substitute requires engineering review.",
+          "q": "What is needed for a replacement assessment?"
+        },
+        {
+          "a": "Visit [Fouwell's website](https://www.fouwell.com/) and submit XPSAT3710, quantity, label photograph and delivery destination.",
+          "q": "How do I enquire through Fouwell?"
+        }
+      ],
+      "slug": "schneider-electric-xpsat3710",
+      "spec": "Preventa XPSAT3710 safety relay, 230 V AC supply, 3 instantaneous NO safety outputs, 2 time-delayed NO safety outputs and 1 NC signalling contact.",
+      "brand": "Schneider Electric",
+      "model": "XPSAT3710",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11508.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11508.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11507.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11506.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11505.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11504.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11503.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "discont",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11994.mp4",
+          "title": "Schneider Electric XPSAT3710"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это реле безопасности Schneider Electric серии Preventa XPSAT.",
+            "q": "Что представляет собой XPSAT3710?"
+          },
+          {
+            "a": "Номинальное напряжение питания данной модели — 230 В AC. Сверьте его с маркировкой установленного устройства.",
+            "q": "Какое питание требуется?"
+          },
+          {
+            "a": "Три мгновенных выхода безопасности NO, два выхода безопасности NO с задержкой и один сигнальный контакт NC.",
+            "q": "Какие выходы предусмотрены?"
+          },
+          {
+            "a": "Нет. Это отдельный вспомогательный сигнальный контакт.",
+            "q": "Можно ли считать контакт NC дополнительным выходом безопасности NO?"
+          },
+          {
+            "a": "Автоматически предполагать такую замену нельзя. Необходимо сравнить подключение, задержку, нагрузку и сигнальные функции.",
+            "q": "Можно ли установить другую модель без изменения схемы?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полный артикул, количество, фотографию маркировки и место доставки.",
+            "q": "Как отправить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Preventa XPSAT3710: питание 230 В AC, 3 мгновенных нормально открытых выхода безопасности, 2 нормально открытых выхода безопасности с задержкой и 1 сигнальный контакт NC.",
+      "overview": "The Schneider Electric XPSAT3710 is a discontinued Preventa safety relay for emergency stop and limit switch monitoring applications. It uses a 230 V AC supply, with three instantaneous NO and two time-delayed NO safety outputs. Buyers should verify the installed reference, circuit timing and auxiliary signalling requirements before ordering.",
+      "sell_price": 961.83,
+      "overview_ru": "Schneider Electric XPSAT3710 — снятое с производства реле безопасности Preventa для контроля аварийного останова и концевых выключателей. Питание — 230 В переменного тока. Предусмотрены три мгновенных и два нормально открытых выхода безопасности с задержкой. При закупке для существующего оборудования необходимо сверить полный артикул, схему подключения, требуемую задержку и использование вспомогательного сигнального контакта.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "XPSAT3710",
+          "note": "官方西班牙 FAQ 列出 XPSUAT33A3AP 迁移方向，并列 XPSUEP34AP 扩展模块；若需保留旧 XPSAT 的瞬时信号触点 41–42，FAQ 提示可增加 XPSUEP。这是迁移参考，不是免改线、尺寸相同或直接插拔替换声明；须按新旧图纸复核。来源 S02。"
+        }
+      ],
+      "meta_description": "Review Schneider Electric XPSAT3710: 230 V AC, 3 instantaneous NO and 2 time-delayed NO safety outputs. Send your label and circuit details for an enquiry.",
+      "meta_description_ru": "Реле безопасности Preventa XPSAT3710: питание 230 В AC, три мгновенных и два NO-выхода с задержкой. Подбор по маркировке и схеме оборудования.",
+      "sell_price_currency": "USD",
+      "release": "WP20261216004"
     },
     {
       "cat": "spares",

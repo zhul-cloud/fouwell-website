@@ -173,4 +173,5 @@ const PRODUCT_VIDEOS = {
   "FX3U-4LC": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx3u-4lc/12006.mp4","title":"Mitsubishi Electric FX3U-4LC"}],
   "E2K-C25ME1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/12002.mp4","title":"OMRON E2K-C25ME1"}],
   "SGMEV-07DDA6C": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/12000.mp4","title":"Yaskawa SGMEV-07DDA6C"}],
+  "XPSAT3710": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11994.mp4","title":"Schneider Electric XPSAT3710"}],
 };

@@ -9145,6 +9145,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "A Schneider Electric Preventa safety relay with a 230 V AC rated supply.",
+        "q": "What does XPSAT3710 identify?"
+      },
+      {
+        "a": "Three instantaneous NO safety outputs, two time-delayed NO safety outputs and one NC signalling contact.",
+        "q": "What is its output configuration?"
+      },
+      {
+        "a": "It should not be treated as such; its documented role is auxiliary signalling.",
+        "q": "Is the NC contact interchangeable with a safety NO output?"
+      },
+      {
+        "a": "It is listed as discontinued. That status does not establish current supplier stock or unit condition.",
+        "q": "Is this model still in production?"
+      },
+      {
+        "a": "Supply the complete label, wiring diagram, timing requirement, output loads and signalling requirements. A substitute requires engineering review.",
+        "q": "What is needed for a replacement assessment?"
+      },
+      {
+        "a": "Visit [Fouwell's website](https://www.fouwell.com/) and submit XPSAT3710, quantity, label photograph and delivery destination.",
+        "q": "How do I enquire through Fouwell?"
+      }
+    ],
+    "spec": "Preventa XPSAT3710 safety relay, 230 V AC supply, 3 instantaneous NO safety outputs, 2 time-delayed NO safety outputs and 1 NC signalling contact.",
+    "brand": "Schneider Electric",
+    "model": "XPSAT3710",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsat3710/11508.jpg",
+    "series": "",
+    "status": "discont",
+    "overview": "The Schneider Electric XPSAT3710 is a discontinued Preventa safety relay for emergency stop and limit switch monitoring applications. It uses a 230 V AC supply, with three instantaneous NO and two time-delayed NO safety outputs. Buyers should verify the installed reference, circuit timing and auxiliary signalling requirements before ordering.",
+    "sell_price": 961.83,
+    "overview_ru": "Schneider Electric XPSAT3710 — снятое с производства реле безопасности Preventa для контроля аварийного останова и концевых выключателей. Питание — 230 В переменного тока. Предусмотрены три мгновенных и два нормально открытых выхода безопасности с задержкой. При закупке для существующего оборудования необходимо сверить полный артикул, схему подключения, требуемую задержку и использование вспомогательного сигнального контакта.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "XPSAT3710",
+        "note": "官方西班牙 FAQ 列出 XPSUAT33A3AP 迁移方向，并列 XPSUEP34AP 扩展模块；若需保留旧 XPSAT 的瞬时信号触点 41–42，FAQ 提示可增加 XPSUEP。这是迁移参考，不是免改线、尺寸相同或直接插拔替换声明；须按新旧图纸复核。来源 S02。"
+      }
+    ],
+    "meta_description": "Review Schneider Electric XPSAT3710: 230 V AC, 3 instantaneous NO and 2 time-delayed NO safety outputs. Send your label and circuit details for an enquiry.",
+    "meta_description_ru": "Реле безопасности Preventa XPSAT3710: питание 230 В AC, три мгновенных и два NO-выхода с задержкой. Подбор по маркировке и схеме оборудования.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
