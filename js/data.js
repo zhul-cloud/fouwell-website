@@ -7043,9 +7043,9 @@ const PRODUCTS = [
     "series": "SINAMICS S120",
     "status": "instock",
     "overview": "The Siemens 6SL3120-1TE13-0AD0 is a motor-side module in the SINAMICS S120 family. This page helps engineers and spare-parts buyers identify the exact order number, distinguish operating-current conditions and prepare a configuration review. Final suitability depends on the installed drive system, motor requirements and application duty.",
-    "sell_price": 699.99,
+    "sell_price": 480.92,
     "overview_ru": "Для закупки Siemens 6SL3120-1TE13-0AD0 сначала сверьте полный артикул и данные установленного оборудования. Это однодвигательный модуль семейства SINAMICS S120, а не готовый автономный привод. При подборе важны режим нагрузки двигателя, исполнение модуля и конфигурация управления. Совпадение названия серии само по себе не подтверждает возможность замены; окончательное решение требует технической проверки.",
-    "price_source": "erp:reference",
+    "price_source": "erp:quote",
     "meta_description": "Identify Siemens 6SL3120-1TE13-0AD0, review duty-current distinctions and prepare the configuration details needed for a motor-module quotation.",
     "meta_description_ru": "Проверка Siemens 6SL3120-1TE13-0AD0 перед закупкой: полный артикул, режим нагрузки и данные установленной системы для согласования комплектации.",
     "sell_price_currency": "USD"

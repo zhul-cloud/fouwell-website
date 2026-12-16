@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-16T02:40:20.504090224Z",
-  "release": "WP20261216004",
+  "generatedAt": "2026-12-16T03:10:27.097360990Z",
+  "release": "WP20261216005",
   "products": [
     {
       "cat": "controllers",
@@ -13388,15 +13388,15 @@
           }
         ]
       },
-      "release": "WP20261204003",
       "spec_ru": "Однодвигательный модуль SINAMICS S120, Booksize D-type, внутреннее воздушное охлаждение; перед заказом проверьте конфигурацию системы и режим двигателя.",
       "overview": "The Siemens 6SL3120-1TE13-0AD0 is a motor-side module in the SINAMICS S120 family. This page helps engineers and spare-parts buyers identify the exact order number, distinguish operating-current conditions and prepare a configuration review. Final suitability depends on the installed drive system, motor requirements and application duty.",
-      "sell_price": 699.99,
+      "sell_price": 480.92,
       "overview_ru": "Для закупки Siemens 6SL3120-1TE13-0AD0 сначала сверьте полный артикул и данные установленного оборудования. Это однодвигательный модуль семейства SINAMICS S120, а не готовый автономный привод. При подборе важны режим нагрузки двигателя, исполнение модуля и конфигурация управления. Совпадение названия серии само по себе не подтверждает возможность замены; окончательное решение требует технической проверки.",
-      "price_source": "erp:reference",
+      "price_source": "erp:quote",
       "meta_description": "Identify Siemens 6SL3120-1TE13-0AD0, review duty-current distinctions and prepare the configuration details needed for a motor-module quotation.",
       "meta_description_ru": "Проверка Siemens 6SL3120-1TE13-0AD0 перед закупкой: полный артикул, режим нагрузки и данные установленной системы для согласования комплектации.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261216005"
     },
     {
       "cat": "spares",
@@ -18509,6 +18509,7 @@
           }
         ]
       },
+      "release": "WP20261216004",
       "spec_ru": "Preventa XPSAT3710: питание 230 В AC, 3 мгновенных нормально открытых выхода безопасности, 2 нормально открытых выхода безопасности с задержкой и 1 сигнальный контакт NC.",
       "overview": "The Schneider Electric XPSAT3710 is a discontinued Preventa safety relay for emergency stop and limit switch monitoring applications. It uses a 230 V AC supply, with three instantaneous NO and two time-delayed NO safety outputs. Buyers should verify the installed reference, circuit timing and auxiliary signalling requirements before ordering.",
       "sell_price": 961.83,
@@ -18522,8 +18523,7 @@
       ],
       "meta_description": "Review Schneider Electric XPSAT3710: 230 V AC, 3 instantaneous NO and 2 time-delayed NO safety outputs. Send your label and circuit details for an enquiry.",
       "meta_description_ru": "Реле безопасности Preventa XPSAT3710: питание 230 В AC, три мгновенных и два NO-выхода с задержкой. Подбор по маркировке и схеме оборудования.",
-      "sell_price_currency": "USD",
-      "release": "WP20261216004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
