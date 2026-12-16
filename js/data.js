@@ -9049,6 +9049,58 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "spares",
+    "faq": [
+      {
+        "a": "No. It is a configurable SRAM memory extension used with relevant processors.",
+        "q": "Is TSXMRPC001M a processor?"
+      },
+      {
+        "a": "The official document entry lists 192–1024 kB, depending on configuration.",
+        "q": "What application capacity is documented?"
+      },
+      {
+        "a": "Historical documentation presents it as a configurable data-storage range. Confirm the actual allocation rather than combining both memory maxima.",
+        "q": "Why does the data capacity run from 832 to 0 kB?"
+      },
+      {
+        "a": "No interchangeable substitute is established here. Check the complete CPU, software version and manufacturer compatibility information.",
+        "q": "Can another SRAM card be used instead?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit TSXMRPC001M, CPU details, quantity, destination and any condition requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Modicon Premium configurable SRAM processor memory extension; 192–1024 kB application memory, with application/data allocation to be checked.",
+    "brand": "Schneider Electric",
+    "model": "TSXMRPC001M",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11679.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Schneider Electric TSXMRPC001M is a configurable SRAM memory extension for Modicon Premium processors. Its documented application-memory range is 192–1024 kB. For an existing system or a memory-selection enquiry, confirm the complete CPU reference, software version and application/data allocation before treating this card as a suitable match.",
+    "sell_price": 641.22,
+    "overview_ru": "TSXMRPC001M Schneider Electric — конфигурируемое расширение памяти SRAM для процессоров Modicon Premium. В официальном описании указан диапазон памяти приложения 192–1024 kB. При подборе для существующего оборудования необходимо сверить полный артикул процессора, версию программного обеспечения и распределение памяти между приложением и данными. Совпадение ёмкости само по себе не подтверждает совместимость.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "TSX57C.",
+        "note": "历史数据表列于 Product compatibility；点号为原资料写法，不代表已核准任意完整 CPU 型号"
+      },
+      {
+        "from": "TSX570. 至 TSX576.",
+        "note": "历史数据表所列处理器范围；具体完整编号、软件及项目配置仍需核对"
+      },
+      {
+        "from": "TSXPCI572./3.",
+        "note": "历史数据表所列兼容范围；不是替代内存卡型号，也不是无条件互换承诺"
+      }
+    ],
+    "meta_description": "Explore Schneider Electric TSXMRPC001M configurable SRAM memory for Modicon Premium. Check processor reference and application/data allocation before requesting a quote.",
+    "meta_description_ru": "Подбор Schneider Electric TSXMRPC001M для Modicon Premium: память SRAM для приложения и файлов. Уточните модель процессора и распределение памяти перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "controllers",
     "faq": [
       {

@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-16T05:50:21.115625883Z",
-  "release": "WP20261216007",
+  "generatedAt": "2026-12-16T07:28:03.009883856Z",
+  "release": "WP20261216008",
   "products": [
     {
       "cat": "controllers",
@@ -17560,6 +17560,7 @@
           }
         ]
       },
+      "release": "WP20261216007",
       "spec_ru": "Преобразователь частоты iG5A, класс 400 В, трёхфазное питание; применимая мощность двигателя 0,4 кВт при условии стандартного четырёхполюсного двигателя, указанном изготовителем.",
       "overview": "The LS Electric SV004iG5A-4 is an iG5A general-purpose AC inverter for motor speed control. Its 0.4 kW designation uses the manufacturer's four-pole standard-motor condition. This three-phase 400 V class drive requires motor-current, load and installation-version checks before it is selected for a new application or maintenance replacement.",
       "sell_price": 185.95,
@@ -17567,8 +17568,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review the LS Electric SV004iG5A-4 iG5A inverter: 0.4 kW, three-phase 400 V class. Check motor ratings, installation version and quotation requirements.",
       "meta_description_ru": "LS Electric SV004iG5A-4 серии iG5A: 0,4 кВт, трёхфазный класс 400 В. Проверка двигателя, исполнения и условий поставки перед заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261216007"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -18223,6 +18223,117 @@
       "meta_description": "Siemens 3RV1031-4DA10: SIRIUS motor protection circuit breaker, 18-25 A, Class 10, size S2. Review selection details and request a quotation.",
       "meta_description_ru": "Siemens 3RV1031-4DA10: автомат защиты двигателя SIRIUS, 18–25 А, класс 10, типоразмер S2. Параметры выбора и запрос предложения.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "No. It is a configurable SRAM memory extension used with relevant processors.",
+          "q": "Is TSXMRPC001M a processor?"
+        },
+        {
+          "a": "The official document entry lists 192–1024 kB, depending on configuration.",
+          "q": "What application capacity is documented?"
+        },
+        {
+          "a": "Historical documentation presents it as a configurable data-storage range. Confirm the actual allocation rather than combining both memory maxima.",
+          "q": "Why does the data capacity run from 832 to 0 kB?"
+        },
+        {
+          "a": "No interchangeable substitute is established here. Check the complete CPU, software version and manufacturer compatibility information.",
+          "q": "Can another SRAM card be used instead?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit TSXMRPC001M, CPU details, quantity, destination and any condition requirements.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "schneider-electric-tsxmrpc001m",
+      "spec": "Modicon Premium configurable SRAM processor memory extension; 192–1024 kB application memory, with application/data allocation to be checked.",
+      "brand": "Schneider Electric",
+      "model": "TSXMRPC001M",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11679.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11679.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11678.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11677.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11676.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11675.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11674.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11778.mp4",
+          "title": "Schneider Electric TSXMRPC001M"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это конфигурируемое расширение памяти SRAM Schneider Electric для процессоров Modicon Premium.",
+            "q": "Что представляет собой TSXMRPC001M?"
+          },
+          {
+            "a": "Официальная страница документа указывает 192–1024 kB в зависимости от конфигурации.",
+            "q": "Какой диапазон памяти приложения указан?"
+          },
+          {
+            "a": "Такое сочетание не подтверждено. Максимальные значения нельзя складывать; необходимо проверить распределение в конкретном проекте.",
+            "q": "Можно ли одновременно получить максимальную память приложения и данных?"
+          },
+          {
+            "a": "Сходство артикула или ёмкости не подтверждает замену. Нужна проверка полного обозначения CPU, версии ПО и документации совместимости.",
+            "q": "Подойдёт ли карта с похожим артикулом?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте TSXMRPC001M, данные процессора, количество, страну доставки и требования к состоянию товара.",
+            "q": "Как запросить коммерческое предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Расширение памяти SRAM для процессоров Modicon Premium: 192–1024 kB для приложения; распределение памяти приложения и данных необходимо проверить.",
+      "overview": "Schneider Electric TSXMRPC001M is a configurable SRAM memory extension for Modicon Premium processors. Its documented application-memory range is 192–1024 kB. For an existing system or a memory-selection enquiry, confirm the complete CPU reference, software version and application/data allocation before treating this card as a suitable match.",
+      "sell_price": 641.22,
+      "overview_ru": "TSXMRPC001M Schneider Electric — конфигурируемое расширение памяти SRAM для процессоров Modicon Premium. В официальном описании указан диапазон памяти приложения 192–1024 kB. При подборе для существующего оборудования необходимо сверить полный артикул процессора, версию программного обеспечения и распределение памяти между приложением и данными. Совпадение ёмкости само по себе не подтверждает совместимость.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "TSX57C.",
+          "note": "历史数据表列于 Product compatibility；点号为原资料写法，不代表已核准任意完整 CPU 型号"
+        },
+        {
+          "from": "TSX570. 至 TSX576.",
+          "note": "历史数据表所列处理器范围；具体完整编号、软件及项目配置仍需核对"
+        },
+        {
+          "from": "TSXPCI572./3.",
+          "note": "历史数据表所列兼容范围；不是替代内存卡型号，也不是无条件互换承诺"
+        }
+      ],
+      "meta_description": "Explore Schneider Electric TSXMRPC001M configurable SRAM memory for Modicon Premium. Check processor reference and application/data allocation before requesting a quote.",
+      "meta_description_ru": "Подбор Schneider Electric TSXMRPC001M для Modicon Premium: память SRAM для приложения и файлов. Уточните модель процессора и распределение памяти перед заказом.",
+      "sell_price_currency": "USD",
+      "release": "WP20261216008"
     },
     {
       "cat": "controllers",
