@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-16T03:13:17.589132587Z",
-  "release": "WP20261216006",
+  "generatedAt": "2026-12-16T05:50:21.115625883Z",
+  "release": "WP20261216007",
   "products": [
     {
       "cat": "controllers",
@@ -5515,6 +5515,7 @@
           }
         ]
       },
+      "release": "WP20261216006",
       "spec_ru": "FX3U-30MR — плата управления ПЛК производства PWERUN, совместимая с набором команд FX3U (не оригинальная продукция Mitsubishi)",
       "overview": "PWERUN FX3U-30MR is an FX3U-compatible PLC main unit, not a genuine Mitsubishi product. It is a candidate for control projects that accept compatible hardware, subject to configuration and application verification. Before selection, review the exact unit's supply, I/O, program requirements and connected devices rather than relying on its model name alone.",
       "sell_price": 42.09,
@@ -5529,8 +5530,7 @@
       "price_source": "ebay_ref",
       "meta_description": "Review the PWERUN FX3U-30MR FX3U-compatible PLC identity and selection requirements. Not a genuine Mitsubishi product. Request a configuration review.",
       "meta_description_ru": "ПЛК PWERUN FX3U-30MR: проверка исполнения, программы и подключений перед заказом. Не является оригинальным изделием Mitsubishi.",
-      "sell_price_currency": "USD",
-      "release": "WP20261216006"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",
@@ -17464,6 +17464,111 @@
       "meta_description": "Check Festo CPE18-M1H-5L-1/4 (163142): 5/2-way single solenoid valve, 24 V DC, G1/4. Review pressure and pilot-air requirements before requesting a quote.",
       "meta_description_ru": "Подбор Festo CPE18-M1H-5L-1/4 (163142): схема 5/2, катушка 24 В DC, резьба G1/4. Сверьте давление, пилотное питание и комплектацию перед заказом.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "It is an LS Electric iG5A general-purpose AC inverter for motor speed control.",
+          "q": "What is the SV004iG5A-4?"
+        },
+        {
+          "a": "No. The manufacturer's motor-capacity condition applies, and motor current, load and control requirements must also be checked.",
+          "q": "Does 0.4 kW guarantee compatibility with my motor?"
+        },
+        {
+          "a": "No. Compare the actual supply and nameplate ratings, then follow the corresponding manual.",
+          "q": "Is the voltage class enough to approve installation?"
+        },
+        {
+          "a": "Regional documents show different dimensions and weights for this model designation, so confirm the offered unit before planning installation.",
+          "q": "Why must the physical version be checked?"
+        },
+        {
+          "a": "Neither is confirmed here. Obtain the test scope and commercial terms in writing before ordering.",
+          "q": "Is a tested unit or a particular delivery time guaranteed?"
+        },
+        {
+          "a": "Use the inquiry entry on [Fouwell's website](https://www.fouwell.com/) and include the model, quantity, destination and nameplate photographs.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "ls-electric-ig5a-sv004ig5a-4",
+      "spec": "iG5A general-purpose AC inverter, 0.4 kW applicable motor capacity under the manufacturer's four-pole standard-motor condition, three-phase 400 V class.",
+      "brand": "LS Electric",
+      "model": "SV004iG5A-4",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11797.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11797.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11796.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11795.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11794.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11793.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11792.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "IG5A",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/12068.mp4",
+          "title": "LS Electric SV004iG5A-4"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это преобразователь частоты общего назначения LS Electric серии iG5A для управления скоростью двигателя.",
+            "q": "Что представляет собой эта модель?"
+          },
+          {
+            "a": "Нет. Указанное значение связано с условием изготовителя для стандартного четырёхполюсного двигателя; необходимо проверить также ток и нагрузку.",
+            "q": "Можно ли выбрать его только по мощности 0,4 кВт?"
+          },
+          {
+            "a": "Это трёхфазное исполнение класса 400 В. Фактическую сеть необходимо сопоставить с шильдиком и руководством соответствующего исполнения.",
+            "q": "Для какого класса питания предназначена модель?"
+          },
+          {
+            "a": "Автоматическая взаимозаменяемость не подтверждена. Сравните полное обозначение, электрические параметры, клеммы, настройки и монтаж.",
+            "q": "Подойдёт ли он вместо другого iG5A?"
+          },
+          {
+            "a": "Нет. Запросите письменное подтверждение состояния, результатов проверки и коммерческих условий до заказа.",
+            "q": "Подтверждены ли состояние и срок поставки?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и отправьте запрос с моделью, количеством, местом доставки и фотографиями шильдика.",
+            "q": "Как получить предложение Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Преобразователь частоты iG5A, класс 400 В, трёхфазное питание; применимая мощность двигателя 0,4 кВт при условии стандартного четырёхполюсного двигателя, указанном изготовителем.",
+      "overview": "The LS Electric SV004iG5A-4 is an iG5A general-purpose AC inverter for motor speed control. Its 0.4 kW designation uses the manufacturer's four-pole standard-motor condition. This three-phase 400 V class drive requires motor-current, load and installation-version checks before it is selected for a new application or maintenance replacement.",
+      "sell_price": 185.95,
+      "overview_ru": "LS Electric SV004iG5A-4 — преобразователь частоты общего назначения серии iG5A для регулирования скорости электродвигателя. Модель относится к трёхфазному классу 400 В. Обозначение 0,4 кВт связано с условием изготовителя для стандартного четырёхполюсного двигателя. Перед покупкой необходимо проверить ток двигателя, нагрузку, параметры сети и исполнение конкретного устройства, особенно при замене привода в существующем шкафу управления.",
+      "price_source": "erp:quote",
+      "meta_description": "Review the LS Electric SV004iG5A-4 iG5A inverter: 0.4 kW, three-phase 400 V class. Check motor ratings, installation version and quotation requirements.",
+      "meta_description_ru": "LS Electric SV004iG5A-4 серии iG5A: 0,4 кВт, трёхфазный класс 400 В. Проверка двигателя, исполнения и условий поставки перед заказом.",
+      "sell_price_currency": "USD",
+      "release": "WP20261216007"
     },
     {
       "cat": "spares",

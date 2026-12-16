@@ -8727,6 +8727,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "It is an LS Electric iG5A general-purpose AC inverter for motor speed control.",
+        "q": "What is the SV004iG5A-4?"
+      },
+      {
+        "a": "No. The manufacturer's motor-capacity condition applies, and motor current, load and control requirements must also be checked.",
+        "q": "Does 0.4 kW guarantee compatibility with my motor?"
+      },
+      {
+        "a": "No. Compare the actual supply and nameplate ratings, then follow the corresponding manual.",
+        "q": "Is the voltage class enough to approve installation?"
+      },
+      {
+        "a": "Regional documents show different dimensions and weights for this model designation, so confirm the offered unit before planning installation.",
+        "q": "Why must the physical version be checked?"
+      },
+      {
+        "a": "Neither is confirmed here. Obtain the test scope and commercial terms in writing before ordering.",
+        "q": "Is a tested unit or a particular delivery time guaranteed?"
+      },
+      {
+        "a": "Use the inquiry entry on [Fouwell's website](https://www.fouwell.com/) and include the model, quantity, destination and nameplate photographs.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "iG5A general-purpose AC inverter, 0.4 kW applicable motor capacity under the manufacturer's four-pole standard-motor condition, three-phase 400 V class.",
+    "brand": "LS Electric",
+    "model": "SV004iG5A-4",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/11797.jpg",
+    "series": "IG5A",
+    "status": "instock",
+    "overview": "The LS Electric SV004iG5A-4 is an iG5A general-purpose AC inverter for motor speed control. Its 0.4 kW designation uses the manufacturer's four-pole standard-motor condition. This three-phase 400 V class drive requires motor-current, load and installation-version checks before it is selected for a new application or maintenance replacement.",
+    "sell_price": 185.95,
+    "overview_ru": "LS Electric SV004iG5A-4 — преобразователь частоты общего назначения серии iG5A для регулирования скорости электродвигателя. Модель относится к трёхфазному классу 400 В. Обозначение 0,4 кВт связано с условием изготовителя для стандартного четырёхполюсного двигателя. Перед покупкой необходимо проверить ток двигателя, нагрузку, параметры сети и исполнение конкретного устройства, особенно при замене привода в существующем шкафу управления.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the LS Electric SV004iG5A-4 iG5A inverter: 0.4 kW, three-phase 400 V class. Check motor ratings, installation version and quotation requirements.",
+    "meta_description_ru": "LS Electric SV004iG5A-4 серии iG5A: 0,4 кВт, трёхфазный класс 400 В. Проверка двигателя, исполнения и условий поставки перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "faq": [
       {
