@@ -8996,6 +8996,74 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It adds temperature-control functions to a supported PLC system; it does not replace the main controller.",
+        "q": "What distinguishes this item from a PLC CPU?"
+      },
+      {
+        "a": "Confirm the sensor type, wiring, range and channel settings against the module documentation.",
+        "q": "What should I check about the sensors?"
+      },
+      {
+        "a": "No. Check the complete CPU designation, version, extension interfaces and available system capacity.",
+        "q": "Can I select it from the series name alone?"
+      },
+      {
+        "a": "Provide identification photos and retain the original wiring, program and configuration backup for engineering review.",
+        "q": "What is needed for a same-model spare?"
+      },
+      {
+        "a": "No. Current supply and all commercial terms must be confirmed for the offered unit.",
+        "q": "Does a catalogue entry prove availability?"
+      },
+      {
+        "a": "Open the [Fouwell homepage](https://www.fouwell.com/) and send FX3U-4LC, quantity, destination and the relevant system details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "MELSEC-F temperature control expansion block with 4 sensor-input channels, 4 built-in transistor outputs and 4 CT inputs; PLC configuration must be checked.",
+    "brand": "Mitsubishi Electric",
+    "model": "FX3U-4LC",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx3u-4lc/9215.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FX3U-4LC is a temperature control expansion block for compatible PLC systems, not a standalone CPU. It is relevant to buyers specifying temperature regulation or maintaining an existing installation. Before ordering, check the CPU version, sensor configuration, output allocation and the identity of the offered unit.",
+    "sell_price": 176.34,
+    "overview_ru": "FX3U-4LC Mitsubishi Electric — модуль расширения для регулирования температуры в совместимой системе ПЛК, а не самостоятельный центральный процессор. При подборе запасной части важно проверить не только обозначение модуля, но и версию CPU, типы датчиков, подключение выходов и сохранённые настройки. Условия поставки согласуются для конкретного предложения до оформления заказа.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "FX3U系列主机",
+        "note": "V2.20及以后；属于连接适用性，不是替代关系；仍需核对系统容量"
+      },
+      {
+        "from": "FX3UC系列主机",
+        "note": "V2.20及以后；需FX2NC-CNV-IF或FX3UC-1PS-5V；属于连接适用性"
+      },
+      {
+        "from": "FX3G系列主机",
+        "note": "用户手册第3.2节列出V1.00及以后、最多8台；须结合目标主机手册复核"
+      },
+      {
+        "from": "FX3GC系列主机",
+        "note": "用户手册第3.2节列出V1.40及以后、最多6台；需转换接口或相应电源单元"
+      },
+      {
+        "from": "FX5U / FX5UC",
+        "note": "当前官方规格页列入适用主机；需按配置选FX5-CNV-BUS或FX5-CNV-BUSC，不是直接插接"
+      },
+      {
+        "from": "FX5-4LC",
+        "note": "欧洲目录列为后继产品；不代表端子、程序及机械安装可无改动替换"
+      }
+    ],
+    "meta_description": "Identify the Mitsubishi Electric FX3U-4LC temperature control block. Check sensor inputs, PLC version, output configuration and enquiry requirements.",
+    "meta_description_ru": "Подбор FX3U-4LC для системы ПЛК: проверка датчиков, версии CPU, схемы выходов и параметров установленного модуля перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
