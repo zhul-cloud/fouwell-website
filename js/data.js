@@ -9065,6 +9065,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is an OMRON E2K-C capacitive proximity sensor model, not an inductive-only sensor.",
+        "q": "What type of sensor is E2K-C25ME1?"
+      },
+      {
+        "a": "The official ordering table identifies NPN normally open output in the DC three-wire group.",
+        "q": "What does the ME1 configuration indicate?"
+      },
+      {
+        "a": "The reviewed official item includes the 2M cable suffix. Confirm the full designation of the unit being purchased.",
+        "q": "What is the difference between the base model and the reviewed item?"
+      },
+      {
+        "a": "No. The manufacturer's reference uses a specified standard target. Check the actual object's material, size, grounding and mounting conditions.",
+        "q": "Can I use the rated sensing distance for any material?"
+      },
+      {
+        "a": "Send the complete old-unit label, wiring information, target details, installation dimensions and cable requirement. No direct replacement is assumed.",
+        "q": "What should I send for a replacement assessment?"
+      },
+      {
+        "a": "Submit your model, quantity, label photo and delivery destination through [Fouwell's website](https://www.fouwell.com/). Ask for confirmation of the offered configuration and commercial terms.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "E2K-C capacitive proximity sensor, DC 3-wire, NPN normally open, unshielded, with adjustable sensitivity; confirm the full cable configuration and unit label.",
+    "brand": "OMRON",
+    "model": "E2K-C25ME1",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9221.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "OMRON E2K-C25ME1 is an E2K-C capacitive proximity sensor model with NPN normally open output and adjustable sensitivity. It is intended for assessing conductor and dielectric target detection. Before ordering, match the complete cable configuration, receiving input and installation conditions; published reference specifications do not establish the identity of an unverified unit.",
+    "sell_price": 5.61,
+    "overview_ru": "При подборе OMRON E2K-C25ME1 сначала проверьте схему входа и полное обозначение датчика. Это емкостная модель серии E2K-C с выходом NPN NO и регулировкой чувствительности для оценки обнаружения проводников и диэлектриков. Совместимость с конкретным объектом и условиями монтажа необходимо подтвердить; базовое обозначение не определяет длину кабеля поставляемого изделия.",
+    "price_source": "erp:quote",
+    "meta_description": "Review OMRON E2K-C25ME1 identification, NPN NO output and selection checks. Confirm cable suffix, target material and installation before requesting a quote.",
+    "meta_description_ru": "Подбор OMRON E2K-C25ME1: емкостный принцип, выход NPN NO и проверка исполнения. Согласуйте длину кабеля, материал объекта и условия монтажа перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

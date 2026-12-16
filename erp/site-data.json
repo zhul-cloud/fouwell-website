@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-16T02:36:31.422645132Z",
-  "release": "WP20261216001",
+  "generatedAt": "2026-12-16T02:37:44.778076926Z",
+  "release": "WP20261216002",
   "products": [
     {
       "cat": "controllers",
@@ -18176,6 +18176,7 @@
           }
         ]
       },
+      "release": "WP20261216001",
       "spec_ru": "Модуль расширения MELSEC-F: 4 канала датчиков, 4 встроенных транзисторных выхода и 4 входа CT; требуется проверка конфигурации ПЛК.",
       "overview": "The Mitsubishi Electric FX3U-4LC is a temperature control expansion block for compatible PLC systems, not a standalone CPU. It is relevant to buyers specifying temperature regulation or maintaining an existing installation. Before ordering, check the CPU version, sensor configuration, output allocation and the identity of the offered unit.",
       "sell_price": 176.34,
@@ -18209,8 +18210,112 @@
       ],
       "meta_description": "Identify the Mitsubishi Electric FX3U-4LC temperature control block. Check sensor inputs, PLC version, output configuration and enquiry requirements.",
       "meta_description_ru": "Подбор FX3U-4LC для системы ПЛК: проверка датчиков, версии CPU, схемы выходов и параметров установленного модуля перед заказом.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "It is an OMRON E2K-C capacitive proximity sensor model, not an inductive-only sensor.",
+          "q": "What type of sensor is E2K-C25ME1?"
+        },
+        {
+          "a": "The official ordering table identifies NPN normally open output in the DC three-wire group.",
+          "q": "What does the ME1 configuration indicate?"
+        },
+        {
+          "a": "The reviewed official item includes the 2M cable suffix. Confirm the full designation of the unit being purchased.",
+          "q": "What is the difference between the base model and the reviewed item?"
+        },
+        {
+          "a": "No. The manufacturer's reference uses a specified standard target. Check the actual object's material, size, grounding and mounting conditions.",
+          "q": "Can I use the rated sensing distance for any material?"
+        },
+        {
+          "a": "Send the complete old-unit label, wiring information, target details, installation dimensions and cable requirement. No direct replacement is assumed.",
+          "q": "What should I send for a replacement assessment?"
+        },
+        {
+          "a": "Submit your model, quantity, label photo and delivery destination through [Fouwell's website](https://www.fouwell.com/). Ask for confirmation of the offered configuration and commercial terms.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "omron-e2k-c25me1",
+      "spec": "E2K-C capacitive proximity sensor, DC 3-wire, NPN normally open, unshielded, with adjustable sensitivity; confirm the full cable configuration and unit label.",
+      "brand": "OMRON",
+      "model": "E2K-C25ME1",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9221.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9221.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9220.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9219.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9218.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9217.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/9216.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/12002.mp4",
+          "title": "OMRON E2K-C25ME1"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это емкостный датчик приближения OMRON серии E2K-C с регулировкой чувствительности.",
+            "q": "Что представляет собой E2K-C25ME1?"
+          },
+          {
+            "a": "В официальной таблице заказов указаны NPN, нормально разомкнутая логика и трехпроводное подключение постоянного тока.",
+            "q": "Какой выход указан для ME1?"
+          },
+          {
+            "a": "Нет. Проверенная официальная страница относится к E2K-C25ME1 2M. Полное исполнение поставляемого изделия необходимо уточнить.",
+            "q": "Подтверждает ли базовый артикул длину кабеля?"
+          },
+          {
+            "a": "Автоматически утверждать это нельзя. Производитель включает диэлектрики в перечень объектов, но материал, геометрия и монтаж влияют на результат.",
+            "q": "Подходит ли датчик для любого неметаллического объекта?"
+          },
+          {
+            "a": "Сверьте шильдик, тип выхода, логику NO/NC, питание, подключение, крепление и кабель. Подтвержденная прямая замена здесь не заявляется.",
+            "q": "Что проверить при замене?"
+          },
+          {
+            "a": "Отправьте полное обозначение, фото маркировки, количество и место доставки через [сайт Fouwell](https://www.fouwell.com/), указав необходимые технические и коммерческие условия.",
+            "q": "Как запросить коммерческое предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Емкостный датчик E2K-C, трехпроводное подключение DC, выход NPN NO, неэкранированное исполнение и регулировка чувствительности; полное обозначение и длину кабеля необходимо согласовать.",
+      "overview": "OMRON E2K-C25ME1 is an E2K-C capacitive proximity sensor model with NPN normally open output and adjustable sensitivity. It is intended for assessing conductor and dielectric target detection. Before ordering, match the complete cable configuration, receiving input and installation conditions; published reference specifications do not establish the identity of an unverified unit.",
+      "sell_price": 5.61,
+      "overview_ru": "При подборе OMRON E2K-C25ME1 сначала проверьте схему входа и полное обозначение датчика. Это емкостная модель серии E2K-C с выходом NPN NO и регулировкой чувствительности для оценки обнаружения проводников и диэлектриков. Совместимость с конкретным объектом и условиями монтажа необходимо подтвердить; базовое обозначение не определяет длину кабеля поставляемого изделия.",
+      "price_source": "erp:quote",
+      "meta_description": "Review OMRON E2K-C25ME1 identification, NPN NO output and selection checks. Confirm cable suffix, target material and installation before requesting a quote.",
+      "meta_description_ru": "Подбор OMRON E2K-C25ME1: емкостный принцип, выход NPN NO и проверка исполнения. Согласуйте длину кабеля, материал объекта и условия монтажа перед заказом.",
       "sell_price_currency": "USD",
-      "release": "WP20261216001"
+      "release": "WP20261216002"
     },
     {
       "cat": "spares",

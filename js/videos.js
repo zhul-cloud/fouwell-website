@@ -171,4 +171,5 @@ const PRODUCT_VIDEOS = {
   "3RV1031-4DA10": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3rv1031-4da10/11776.mp4","title":"Siemens 3RV1031-4DA10"}],
   "6ES7332-SHD01-0AB0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7332-shd01-0ab0/12004.mp4","title":"Siemens 6ES7332-SHD01-0AB0"}],
   "FX3U-4LC": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx3u-4lc/12006.mp4","title":"Mitsubishi Electric FX3U-4LC"}],
+  "E2K-C25ME1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e2k-c25me1/12002.mp4","title":"OMRON E2K-C25ME1"}],
 };
