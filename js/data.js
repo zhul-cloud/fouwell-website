@@ -3336,18 +3336,34 @@ const PRODUCTS = [
     "cat": "controllers",
     "faq": [
       {
-        "a": "No — it's manufactured by PWERUN as an FX3U instruction-set compatible board, not a genuine Mitsubishi product. Fouwell discloses this clearly; if you need genuine Mitsubishi FX3U hardware, tell us and we'll source that instead.",
-        "q": "Is the FX3U-30MR a genuine Mitsubishi PLC?"
+        "a": "It is an FX3U-compatible PLC main unit identified under the PWERUN brand.",
+        "q": "What is PWERUN FX3U-30MR?"
       },
       {
-        "a": "It's built to be instruction-set compatible with FX3U programming, but we recommend confirming your specific instruction set and I/O configuration with us before ordering, since compatible boards can have edge-case differences from genuine Mitsubishi firmware.",
-        "q": "Will my existing FX3U program run on this board?"
+        "a": "No. It must not be specified or purchased as a genuine Mitsubishi product.",
+        "q": "Is this a Mitsubishi original?"
+      },
+      {
+        "a": "Only after confirming that the brand, revision and configuration match. A shared model name is insufficient.",
+        "q": "Can I use specifications from another FX3U-30MR listing?"
+      },
+      {
+        "a": "Obtain the exact revision documentation, compare instructions, registers and I/O mapping, and perform functional testing.",
+        "q": "How should I assess program compatibility?"
+      },
+      {
+        "a": "Confirm the supply rating, terminals, I/O arrangement, output loads, interfaces and installation requirements from the actual unit's documentation.",
+        "q": "What is needed before installation?"
+      },
+      {
+        "a": "Submit PWERUN FX3U-30MR, quantity, destination and configuration details through [Fouwell](https://www.fouwell.com/). Attach the existing unit label if replacement is intended.",
+        "q": "How do I request a quotation?"
       }
     ],
     "spec": "The FX3U-30MR is an FX3U instruction-set compatible PLC control board manufactured by PWERUN (not a genuine Mitsubishi product)",
-    "brand": "PWERUN",
+    "brand": "Mitsubishi Electric",
     "model": "FX3U-30MR",
-    "photo": "FX3U-30MR.jpg",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pwerun-fx3u-compatible-fx3u-30mr/10842.jpg",
     "specs": [
       [
         "Type",
@@ -3362,9 +3378,11 @@ const PRODUCTS = [
         "30 points class (per FX3U-30MR naming)"
       ]
     ],
-    "series": "FX3U-compatible",
+    "series": "",
     "status": "instock",
+    "overview": "PWERUN FX3U-30MR is an FX3U-compatible PLC main unit, not a genuine Mitsubishi product. It is a candidate for control projects that accept compatible hardware, subject to configuration and application verification. Before selection, review the exact unit's supply, I/O, program requirements and connected devices rather than relying on its model name alone.",
     "sell_price": 42.09,
+    "overview_ru": "PWERUN FX3U-30MR — базовый блок ПЛК серии FX3U-compatible, не оригинальное изделие Mitsubishi. Его можно рассматривать для задач управления, в которых допускается совместимое оборудование, только после проверки конкретного исполнения. Перед заказом сопоставьте документацию устройства с требованиями к питанию, входам, выходам, программе и подключаемым устройствам. Совпадение обозначений само по себе не подтверждает взаимозаменяемость.",
     "applications": [
       {
         "desc": "Instruction-set compatible board for machines running FX3U-based programs where a lower-cost compatible option is acceptable — not a genuine Mitsubishi part.",
@@ -3373,7 +3391,10 @@ const PRODUCTS = [
       }
     ],
     "price_source": "ebay_ref",
-    "sell_price_currency": "USD"
+    "meta_description": "Review the PWERUN FX3U-30MR FX3U-compatible PLC identity and selection requirements. Not a genuine Mitsubishi product. Request a configuration review.",
+    "meta_description_ru": "ПЛК PWERUN FX3U-30MR: проверка исполнения, программы и подключений перед заказом. Не является оригинальным изделием Mitsubishi.",
+    "sell_price_currency": "USD",
+    "slug": "pwerun-fx3u-compatible-fx3u-30mr"
   },
   {
     "cat": "sensors",

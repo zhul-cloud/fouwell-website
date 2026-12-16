@@ -68,7 +68,7 @@ const PRODUCT_VIDEOS = {
   "E82EV551K2C": [{"src":"/assets/videos/E82EV551K2C.mp4","title":"Two Boxes Two Verified Units"}],
   "EDR-75-12": [{"src":"/assets/videos/EDR-75-12.mp4","title":"short"}],
   "FX0N-3A": [{"src":"/assets/videos/FX0N-3A.mp4","title":"Analog Inputs"}],
-  "FX3U-30MR": [{"src":"/assets/videos/FX3U-30MR.mp4","title":"Let's Be Clear What This Is"}],
+  "FX3U-30MR": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pwerun-fx3u-compatible-fx3u-30mr/11998.mp4","title":"Mitsubishi Electric FX3U-30MR"},{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/pwerun-fx3u-compatible-fx3u-30mr/10836.mp4","title":"Mitsubishi Electric FX3U-30MR"}],
   "FX5S-30MT/ES": [{"src":"/assets/videos/FX5S-30MT/ES.mp4","title":"PLCWalkthrough"}],
   "FX5U-32MR/ES": [{"src":"/assets/videos/FX5U-32MR/ES.mp4","title":"PLCWalkthrough"}],
   "H3DK-GE": [{"src":"/assets/videos/H3DK-GE.mp4","title":"Two Timing Checks"}],
