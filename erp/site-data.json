@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-16T02:37:44.778076926Z",
-  "release": "WP20261216002",
+  "generatedAt": "2026-12-16T02:39:15.749332636Z",
+  "release": "WP20261216003",
   "products": [
     {
       "cat": "controllers",
@@ -15459,6 +15459,103 @@
       "sell_price_currency": "USD"
     },
     {
+      "cat": "servo",
+      "faq": [
+        {
+          "a": "It is the Yaskawa SGMEV-07DDA6C AC servo motor, identified by its complete model code.",
+          "q": "What is this product?"
+        },
+        {
+          "a": "Similar codes can represent different configurations. Preserve the full identifier during selection and ordering.",
+          "q": "Why is the final suffix important?"
+        },
+        {
+          "a": "No. Obtain the installation documentation applicable to the exact motor and drive configuration.",
+          "q": "Can I use the series selection guide as wiring instructions?"
+        },
+        {
+          "a": "No. The drive, feedback, brake circuit and mechanical interface require a separate review.",
+          "q": "Does this page confirm machine compatibility?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the complete model, quantity, destination and motor/drive label photos.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "yaskawa-sgmev-07dda6c",
+      "spec": "SGMEV-07DDA6C AC servo motor, 650 W, 400 V three-phase, with brake and 20-bit incremental encoder.",
+      "brand": "Yaskawa",
+      "model": "SGMEV-07DDA6C",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9233.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9233.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9232.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9231.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9230.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9229.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9228.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/12000.mp4",
+          "title": "Yaskawa SGMEV-07DDA6C"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Используйте полное обозначение SGMEV-07DDA6C без сокращений и замены последних символов.",
+            "q": "Как правильно указать модель в заявке?"
+          },
+          {
+            "a": "Нет. Дополнительно проверяются обратная связь, тормоз, привод и механическое исполнение.",
+            "q": "Можно ли выбрать замену только по мощности?"
+          },
+          {
+            "a": "Нет. Для проверки нужны данные установленного двигателя, сервопривода и монтажного интерфейса.",
+            "q": "Подтверждена ли совместимость с моим оборудованием?"
+          },
+          {
+            "a": "Комплектность необходимо отдельно согласовать в предложении; наличие кабелей не предполагается.",
+            "q": "Входят ли кабели в поставку?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и отправьте модель, количество, адрес доставки и фотографии шильдиков.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "SGMEV-07DDA6C: серводвигатель 650 Вт, 400 В, три фазы, с тормозом и 20-битным инкрементальным энкодером.",
+      "overview": "The Yaskawa SGMEV-07DDA6C is an AC servo motor for evaluation in a matched servo system. This page helps maintenance and procurement teams identify the complete model and prepare a replacement inquiry. Confirm the drive, feedback connection, brake circuit and mechanical interface before selecting it for an existing axis.",
+      "sell_price": 982.2,
+      "overview_ru": "Yaskawa SGMEV-07DDA6C — серводвигатель переменного тока для работы в согласованной сервосистеме. При закупке запасной части важно сохранить полный код, включая последний символ. Для оценки замены подготовьте фотографии шильдиков двигателя и сервопривода, сведения о разъёмах и установочных размерах. Совместимость с конкретной осью необходимо подтвердить до заказа, а не только по мощности.",
+      "price_source": "erp:reference",
+      "meta_description": "Review the Yaskawa SGMEV-07DDA6C servo motor: 650 W, 400 V three-phase, 20-bit incremental encoder and brake. Request a configuration check.",
+      "meta_description_ru": "Подбор Yaskawa SGMEV-07DDA6C: 650 Вт, 400 В, трёхфазное исполнение, тормоз и инкрементальный энкодер. Перед заказом проверьте конфигурацию привода.",
+      "sell_price_currency": "USD",
+      "release": "WP20261216003"
+    },
+    {
       "cat": "controllers",
       "faq": [
         {
@@ -18307,6 +18404,7 @@
           }
         ]
       },
+      "release": "WP20261216002",
       "spec_ru": "Емкостный датчик E2K-C, трехпроводное подключение DC, выход NPN NO, неэкранированное исполнение и регулировка чувствительности; полное обозначение и длину кабеля необходимо согласовать.",
       "overview": "OMRON E2K-C25ME1 is an E2K-C capacitive proximity sensor model with NPN normally open output and adjustable sensitivity. It is intended for assessing conductor and dielectric target detection. Before ordering, match the complete cable configuration, receiving input and installation conditions; published reference specifications do not establish the identity of an unverified unit.",
       "sell_price": 5.61,
@@ -18314,8 +18412,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review OMRON E2K-C25ME1 identification, NPN NO output and selection checks. Confirm cable suffix, target material and installation before requesting a quote.",
       "meta_description_ru": "Подбор OMRON E2K-C25ME1: емкостный принцип, выход NPN NO и проверка исполнения. Согласуйте длину кабеля, материал объекта и условия монтажа перед заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261216002"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",

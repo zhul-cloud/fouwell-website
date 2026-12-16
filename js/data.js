@@ -7877,6 +7877,44 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "servo",
+    "faq": [
+      {
+        "a": "It is the Yaskawa SGMEV-07DDA6C AC servo motor, identified by its complete model code.",
+        "q": "What is this product?"
+      },
+      {
+        "a": "Similar codes can represent different configurations. Preserve the full identifier during selection and ordering.",
+        "q": "Why is the final suffix important?"
+      },
+      {
+        "a": "No. Obtain the installation documentation applicable to the exact motor and drive configuration.",
+        "q": "Can I use the series selection guide as wiring instructions?"
+      },
+      {
+        "a": "No. The drive, feedback, brake circuit and mechanical interface require a separate review.",
+        "q": "Does this page confirm machine compatibility?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the complete model, quantity, destination and motor/drive label photos.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SGMEV-07DDA6C AC servo motor, 650 W, 400 V three-phase, with brake and 20-bit incremental encoder.",
+    "brand": "Yaskawa",
+    "model": "SGMEV-07DDA6C",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/yaskawa-sgmev-07dda6c/9233.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Yaskawa SGMEV-07DDA6C is an AC servo motor for evaluation in a matched servo system. This page helps maintenance and procurement teams identify the complete model and prepare a replacement inquiry. Confirm the drive, feedback connection, brake circuit and mechanical interface before selecting it for an existing axis.",
+    "sell_price": 982.2,
+    "overview_ru": "Yaskawa SGMEV-07DDA6C — серводвигатель переменного тока для работы в согласованной сервосистеме. При закупке запасной части важно сохранить полный код, включая последний символ. Для оценки замены подготовьте фотографии шильдиков двигателя и сервопривода, сведения о разъёмах и установочных размерах. Совместимость с конкретной осью необходимо подтвердить до заказа, а не только по мощности.",
+    "price_source": "erp:reference",
+    "meta_description": "Review the Yaskawa SGMEV-07DDA6C servo motor: 650 W, 400 V three-phase, 20-bit incremental encoder and brake. Request a configuration check.",
+    "meta_description_ru": "Подбор Yaskawa SGMEV-07DDA6C: 650 Вт, 400 В, трёхфазное исполнение, тормоз и инкрементальный энкодер. Перед заказом проверьте конфигурацию привода.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "controllers",
     "faq": [
       {
