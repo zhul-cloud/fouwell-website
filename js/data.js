@@ -5744,45 +5744,45 @@ const PRODUCTS = [
     "cat": "controllers",
     "faq": [
       {
-        "a": "It is a CP2E network-model compact PLC CPU unit with 60 built-in I/O points: 36 digital inputs and 24 relay outputs. Retain the complete CP2E-N60DR-D model when comparing a replacement or preparing a quotation.",
-        "q": "What is OMRON CP2E-N60DR-D?"
+        "a": "CP2E-N60DR-D, manufactured under the OMRON brand.",
+        "q": "What is the complete model?"
       },
       {
-        "a": "Yes. The photographed side label states SOURCE 24 V DC, 20 W, and the manufacturer lists relay outputs for this model. Match both the CPU supply and output type against the installed controller. Relay and transistor variants are different configurations.",
-        "q": "Does this version use DC supply and relay outputs?"
+        "a": "Check its DC supply and relay outputs rather than assuming all CP2E variants are equivalent.",
+        "q": "Which specifications distinguish this configuration?"
       },
       {
-        "a": "The manufacturer lists two built-in Ethernet ports and two option-module positions. The photographed front identifies PORT1A and PORT1B, and the port close-up shows two RJ45 sockets. Option covers in a photo do not establish that optional serial or analog modules are included.",
-        "q": "What Ethernet and option positions are provided?"
+        "a": "Two Ethernet ports are specified; confirm the functions required by the connected equipment.",
+        "q": "Does it include Ethernet connections?"
       },
       {
-        "a": "The manufacturer product listing specifies 10 ksteps of program memory. Before replacement, confirm the existing project, required functions, communication settings, expansion units and software requirements against the applicable CP2E documentation. This listing does not establish a drop-in replacement for another CP-series CPU.",
-        "q": "What is the program capacity and what should be checked for migration?"
+        "a": "The official model description and parameter table disagree. Request revision-specific confirmation.",
+        "q": "Why is no definitive program capacity quoted?"
       },
       {
-        "a": "The carton and device side label identify CP2E-N60DR-D, version 1.0, lot 31726M and Made in China. Six photos show the carton and papers, front, terminals, side label and Ethernet ports. They do not show a running project, communication test or loaded relay-output test. Carton quantity 1 is a packing marking rather than available stock quantity.",
-        "q": "What do the batch photographs show?"
+        "a": "No. Compare the existing program, wiring, loads, expansion and installation requirements first.",
+        "q": "Is it a guaranteed replacement?"
       },
       {
-        "a": "Fouwell confirms new original stock at CNY 1,600 per unit. This is a selling price in Chinese yuan. Available quantity, optional modules, inspection, shipping, delivery and warranty terms are confirmed in the quotation. Send CP2E-N60DR-D, required configuration, quantity and destination through https://www.fouwell.com/.",
-        "q": "What are the condition, availability and selling price?"
+        "a": "Use the enquiry entry at [Fouwell](https://www.fouwell.com/) and include the full model, quantity and technical requirements.",
+        "q": "How do I request a quotation?"
       }
     ],
-    "spec": "CP2E network-model PLC CPU, 60 I/O (36DI + 24 relay outputs), 24V DC, 2 Ethernet ports, 2 option positions, 10 ksteps",
+    "spec": "CP2E network-type compact PLC CPU, 24 VDC supply, 36 inputs, 24 relay outputs and two Ethernet ports.",
     "brand": "OMRON",
     "model": "CP2E-N60DR-D",
-    "photo": "CP2E-N60DR-D/photos/CP2E-N60DR-D_05.jpg",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12352.jpg",
     "origin": "China",
     "series": "CP2E",
     "status": "instock",
-    "overview": "OMRON CP2E-N60DR-D is a CP2E network-model compact PLC CPU with 36 digital inputs and 24 relay outputs. It uses a 24 V DC supply and has two built-in Ethernet ports. The photographed unit is version 1.0 and marked Made in China. Fouwell confirms new original stock at CNY 1,600 per unit.",
+    "overview": "The OMRON CP2E-N60DR-D is a network-type compact PLC CPU for evaluating integrated control configurations. Buyers should match the complete model to the required supply, I/O and communication arrangement. For a replacement enquiry, provide the existing CPU nameplate and system details before deciding whether this unit fits the installation.",
     "sell_price": 1600,
-    "overview_ru": "OMRON CP2E-N60DR-D — компактный ПЛК CP2E сетевого исполнения: 36 дискретных входов и 24 релейных выхода. Питание 24 В DC, два встроенных порта Ethernet. На аппарате указаны версия 1.0 и Made in China. Fouwell подтверждает новый оригинальный товар в наличии по 1 600 CNY за единицу.",
+    "overview_ru": "OMRON CP2E-N60DR-D — компактный сетевой программируемый контроллер серии CP2E. При подборе для существующего шкафа управления важно проверить полный артикул, питание, тип выходов и конфигурацию системы. Для оценки замены подготовьте фотографию шильдика установленного контроллера, схему подключения и перечень модулей расширения. Совпадение серии само по себе не подтверждает взаимозаменяемость.",
     "price_source": "internal",
-    "meta_description": "OMRON CP2E-N60DR-D network PLC CPU, 36DI/24 relay outputs, 24V DC and dual Ethernet. New original stock at CNY 1,600. Request a quotation.",
+    "meta_description": "Review OMRON CP2E-N60DR-D specifications: 36 inputs, 24 relay outputs and two Ethernet ports. Send your configuration for a quotation.",
     "order_terms_note": "New original, in stock. CNY 1,600 per unit. Available quantity, shipping, delivery and warranty terms are confirmed in the quotation.",
     "reviews_verified": false,
-    "meta_description_ru": "OMRON CP2E-N60DR-D: сетевой ПЛК, 36 входов, 24 релейных выхода, 24 В DC, два Ethernet. Новый оригинальный товар в наличии, 1 600 CNY.",
+    "meta_description_ru": "Параметры OMRON CP2E-N60DR-D: питание 24 В DC, 36 входов, 24 релейных выхода. Проверьте конфигурацию и отправьте запрос на поставку.",
     "order_terms_note_ru": "Новый оригинальный товар в наличии, 1 600 CNY за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
     "sell_price_currency": "CNY",
     "order_terms_by_quote": true

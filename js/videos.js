@@ -53,7 +53,7 @@ const PRODUCT_VIDEOS = {
   "CIMR-AC4A0165AAA": [{"src":"/assets/videos/CIMR-AC4A0165AAA.mp4","title":"Complete Model Code"}],
   "CIMR-VB4A0004BBA": [{"src":"/assets/videos/CIMR-VB4A0004BBA.mp4","title":"Duty Rating"}],
   "CJ1W-OD262": [{"src":"/assets/videos/CJ1W-OD262.mp4","title":"PNP Outputs and Connectors"}],
-  "CP2E-N60DR-D": [{"src":"/assets/videos/CP2E-N60DR-D.mp4","title":"DC_Supply_Ethernet"}],
+  "CP2E-N60DR-D": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12508.mp4","title":"OMRON CP2E-N60DR-D"},{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/11242.mp4","title":"OMRON CP2E-N60DR-D"}],
   "CSP50-8-500BZ-5-30TG5": [{"src":"/assets/videos/CSP50-8-500BZ-5-30TG5.mp4","title":"AWith ABar Not Just A"}],
   "DMK-33GX264": [{"src":"/assets/videos/DMK-33GX264.mp4","title":"One Camera One Verified Serial"}],
   "DOP-107EG": [{"src":"/assets/videos/DOP-107EG.mp4","title":"Boxes Stacked Specs Confirmed"}],
