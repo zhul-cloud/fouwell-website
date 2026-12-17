@@ -177,4 +177,5 @@ const PRODUCT_VIDEOS = {
   "SV004iG5A-4": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ls-electric-ig5a-sv004ig5a-4/12068.mp4","title":"LS Electric SV004iG5A-4"}],
   "TSXMRPC001M": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-tsxmrpc001m/11778.mp4","title":"Schneider Electric TSXMRPC001M"}],
   "S8VK-S12024": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-s8vk-s12024/12510.mp4","title":"OMRON S8VK-S12024"}],
+  "6ES7590-1AC40-0AA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/12520.mp4","title":"Siemens 6ES7590-1AC40-0AA0"}],
 };

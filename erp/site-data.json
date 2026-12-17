@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-17T01:54:29.644704918Z",
-  "release": "WP20261217002",
+  "generatedAt": "2026-12-17T05:55:54.276175314Z",
+  "release": "WP20261217003",
   "products": [
     {
       "cat": "controllers",
@@ -10183,6 +10183,7 @@
           }
         ]
       },
+      "release": "WP20261217002",
       "spec_ru": "Компактный сетевой ПЛК CP2E: питание 24 В DC, 36 входов, 24 релейных выхода и два порта Ethernet.",
       "overview": "The OMRON CP2E-N60DR-D is a network-type compact PLC CPU for evaluating integrated control configurations. Buyers should match the complete model to the required supply, I/O and communication arrangement. For a replacement enquiry, provide the existing CPU nameplate and system details before deciding whether this unit fits the installation.",
       "sell_price": 1600,
@@ -10194,8 +10195,7 @@
       "meta_description_ru": "Параметры OMRON CP2E-N60DR-D: питание 24 В DC, 36 входов, 24 релейных выхода. Проверьте конфигурацию и отправьте запрос на поставку.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 1 600 CNY за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true,
-      "release": "WP20261217002"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -18925,6 +18925,125 @@
       "meta_description": "Review OMRON S8VK-S12024 specifications: 120W, 24VDC, 5A and 100-240VAC rated input. Check installation conditions and request a quote.",
       "meta_description_ru": "Блок питания OMRON S8VK-S12024: 120 Вт, 24 В DC, 5 А, вход 100–240 В AC. Проверьте условия монтажа и нагрузку перед заказом.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "It is a Siemens mounting accessory for system assembly, not an electronic controller.",
+          "q": "What is 6ES7590-1AC40-0AA0?"
+        },
+        {
+          "a": "Its nominal length is 245 mm, identified as width in the data sheet.",
+          "q": "Which dimension defines this rail version?"
+        },
+        {
+          "a": "Not by itself. Review the actual module widths, arrangement and installation requirements.",
+          "q": "Can rail length determine the number of modules?"
+        },
+        {
+          "a": "First compare the full part number, dimensions and mounting configuration. No generic substitute is confirmed here.",
+          "q": "Can I order a visually similar rail?"
+        },
+        {
+          "a": "Supply condition, quantity, availability, delivery, documentation and commercial terms.",
+          "q": "What will be confirmed with a quotation?"
+        },
+        {
+          "a": "Visit [Fouwell's homepage](https://www.fouwell.com/) and submit the complete part number, required quantity and destination.",
+          "q": "How do I enquire through Fouwell?"
+        }
+      ],
+      "slug": "siemens-simatic-s7-1500-6es7590-1ac40-0aa0",
+      "spec": "SIMATIC S7-1500 mounting rail, 245 mm; aluminum construction, grounding screw and integrated DIN rail.",
+      "brand": "Siemens",
+      "model": "6ES7590-1AC40-0AA0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/11834.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/11834.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/11833.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/11832.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/11831.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/11830.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/11829.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "SIMATIC S7-1500",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ac40-0aa0/12520.mp4",
+          "title": "Siemens 6ES7590-1AC40-0AA0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это механическая монтажная принадлежность, а не процессорный модуль PLC.",
+            "q": "Это контроллер или принадлежность?"
+          },
+          {
+            "a": "Номинальная длина составляет 245 мм; в паспорте этот размер обозначен как ширина.",
+            "q": "Какой размер определяет исполнение?"
+          },
+          {
+            "a": "Да, соответствующее исполнение указано в официальном перечне принадлежностей.",
+            "q": "Есть ли монтажные отверстия?"
+          },
+          {
+            "a": "Нет. Необходимо заново проверить компоновку, крепления и требования монтажа.",
+            "q": "Можно ли выбрать другую длину без проверки?"
+          },
+          {
+            "a": "Нет. Состояние, наличие, сроки и коммерческие условия уточняются в предложении.",
+            "q": "Подтверждены ли условия поставки заранее?"
+          },
+          {
+            "a": "Откройте [главную страницу Fouwell](https://www.fouwell.com/) и передайте полный артикул, количество и пункт назначения.",
+            "q": "Как направить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Монтажная рейка SIMATIC S7-1500, 245 мм; алюминий, винт заземления и встроенная DIN-рейка.",
+      "overview": "Siemens 6ES7590-1AC40-0AA0 is a mounting rail for SIMATIC S7-1500 system assembly, also listed among ET 200MP accessories. It is a mechanical support component, not a PLC CPU. Use the complete order number and your cabinet layout to check the required rail before requesting supply conditions.",
+      "sell_price": 32.06,
+      "overview_ru": "Для заказа монтажной рейки Siemens 6ES7590-1AC40-0AA0 сначала сверьте полный артикул и компоновку шкафа. Это механический монтажный компонент системы SIMATIC S7-1500, также указанный в перечне принадлежностей ET 200MP, а не процессорный модуль. Длина данного исполнения составляет 245 мм; условия поставки и соответствие конкретному проекту необходимо согласовать до покупки.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "6ES7590-1AC40-0AA0",
+          "note": "官方手册将其列为 S7-1500／ET 200MP 的 245 mm 带孔安装导轨；这是系统附件范围，不代表对所有模块组合均已逐项验证。"
+        },
+        {
+          "from": "6ES7590-1AB60-0AA0",
+          "note": "官方列为 160 mm 带孔导轨，与目标型号长度不同；不是已确认的直接替代品。"
+        },
+        {
+          "from": "6ES7590-1AE80-0AA0",
+          "note": "官方列为 482 mm 带孔导轨，与目标型号长度不同；不是已确认的直接替代品。"
+        }
+      ],
+      "meta_description": "Identify the Siemens 6ES7590-1AC40-0AA0 mounting rail, review dimensions and mounting requirements, and prepare a complete procurement enquiry.",
+      "meta_description_ru": "Монтажная рейка Siemens 6ES7590-1AC40-0AA0: проверка размеров, исполнения и данных для заказа. Запросите условия поставки для вашего проекта.",
+      "sell_price_currency": "USD",
+      "release": "WP20261217003"
     },
     {
       "cat": "spares",
