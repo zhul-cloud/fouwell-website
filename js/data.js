@@ -9308,6 +9308,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is an OMRON S8VK-S series DIN rail switching power supply with Push-In Plus terminals.",
+        "q": "What is the S8VK-S12024?"
+      },
+      {
+        "a": "Output is 24 VDC, 5 A and 120 W; rated input is 100–240 VAC. Operating and derating conditions still apply.",
+        "q": "What are its rated electrical values?"
+      },
+      {
+        "a": "No. Input, mounting, terminals, load behavior and the equipment's requirements must also be checked.",
+        "q": "Does a matching output rating prove compatibility?"
+      },
+      {
+        "a": "Use the official S8VK-S technical data for wiring, installation and derating instructions, selecting the sections applicable to S8VK-S12024.",
+        "q": "Which document should an installer consult?"
+      },
+      {
+        "a": "No. Confirm the offered unit's condition, availability, lead time and warranty with the quotation.",
+        "q": "Are availability and warranty confirmed on this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide S8VK-S12024, quantity, destination and any replacement-assessment information.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "OMRON S8VK-S12024, 120 W, 24 VDC, 5 A, 100–240 VAC rated input, DIN rail mounting and Push-In Plus terminals.",
+    "brand": "OMRON",
+    "model": "S8VK-S12024",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-s8vk-s12024/12346.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The OMRON S8VK-S12024 is a DIN rail switching power supply rated at 120 W, with 24 VDC, 5 A output and 100–240 VAC input. It is a candidate for control-panel DC power requirements. Check load demand, wiring, installation space and the manufacturer's derating instructions before selecting it.",
+    "sell_price": 60.92,
+    "overview_ru": "OMRON S8VK-S12024 — импульсный блок питания серии S8VK-S для монтажа на DIN-рейку. Номинальные параметры: выход 24 В постоянного тока, 5 А, мощность 120 Вт; вход 100–240 В переменного тока. При подборе для шкафа управления необходимо проверить нагрузку, условия монтажа, подключение и требования производителя по снижению допустимой нагрузки.",
+    "price_source": "erp:quote",
+    "meta_description": "Review OMRON S8VK-S12024 specifications: 120W, 24VDC, 5A and 100-240VAC rated input. Check installation conditions and request a quote.",
+    "meta_description_ru": "Блок питания OMRON S8VK-S12024: 120 Вт, 24 В DC, 5 А, вход 100–240 В AC. Проверьте условия монтажа и нагрузку перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
