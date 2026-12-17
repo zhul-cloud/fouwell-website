@@ -9406,6 +9406,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "A Schneider Electric Preventa XPSAR safety relay with screw terminals.",
+        "q": "What is XPSAR371144?"
+      },
+      {
+        "a": "State your intended supply: 230 V AC or 24 V DC. The rated tolerance is −15% to +10% for each option; use the correct wiring documentation.",
+        "q": "Which voltage should my enquiry state?"
+      },
+      {
+        "a": "It means 7 NO safety outputs, 2 NC auxiliary outputs and 4 solid-state outputs—not 13 safety outputs.",
+        "q": "What does the output configuration mean?"
+      },
+      {
+        "a": "Use the model number to start the assessment, then provide the supply, wiring and safety-function requirements for engineering review.",
+        "q": "Can I order a replacement using only the old model number?"
+      },
+      {
+        "a": "Offered condition, quantity, availability, delivery, price and warranty terms must be confirmed in the quotation.",
+        "q": "What commercial details need confirmation?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send XPSAR371144, quantity, destination and the installed unit's nameplate and wiring details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Preventa XPSAR371144 safety relay; 230 V AC or 24 V DC (−15% to +10%); 7 NO safety outputs, 2 NC auxiliary outputs, 4 solid-state outputs; screw terminals.",
+    "brand": "Schneider Electric",
+    "model": "XPSAR371144",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsar371144/11514.jpg",
+    "series": "",
+    "status": "discont",
+    "overview": "Schneider Electric XPSAR371144 is a Preventa XPSAR safety relay with screw terminals, 7 NO safety outputs, 2 NC auxiliary outputs and 4 solid-state outputs. For buyers matching an existing unit, the first checks are the full model reference, intended supply connection and circuit requirements—not a similar-looking enclosure.",
+    "sell_price": 448.85,
+    "overview_ru": "Schneider Electric XPSAR371144 — реле безопасности серии Preventa XPSAR с винтовыми клеммами. Предусмотрены 7 NO безопасных выходов, 2 NC вспомогательных и 4 полупроводниковых выхода. При закупке для существующего оборудования важно сопоставить полную маркировку, вариант питания и схему подключения. Внешнее сходство с другим реле не подтверждает взаимозаменяемость: проверку выполняют по документации конкретной установки.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "XPSAR371144",
+        "note": "官方美国 FAQ 列出 XPSUAF33AP + XPSUEP34AP，以及另一方案 XPSUAT33A3AP；须重新核对端子、接线、输出及应用安全要求，不代表直接插拔替换。历史 2019 数据表则列出 XPSUAF33AP + XPSUEP14AP，扩展模块差异须向制造商确认。"
+      }
+    ],
+    "meta_description": "Compare XPSAR371144 supply voltage, output configuration and terminals. Send your nameplate and wiring details to Fouwell for a specification-matched enquiry.",
+    "meta_description_ru": "Подбор Schneider Electric XPSAR371144: питание 230 В AC / 24 В DC, 7 NO, 2 NC и 4 полупроводниковых выхода. Отправьте маркировку и схему для проверки.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
