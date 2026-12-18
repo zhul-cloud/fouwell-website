@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-17T05:56:33.106032325Z",
-  "release": "WP20261217004",
+  "generatedAt": "2026-12-18T06:51:21.439758179Z",
+  "release": "WP20261218001",
   "products": [
     {
       "cat": "controllers",
@@ -12344,7 +12344,7 @@
       ],
       "slug": "others-dv300-2015-t",
       "spec": "Others DV300-2015-T general-purpose inverter, 1.5 kW rated power, 7 A current, 220 VAC input and output, 50/60 Hz input; verify ratings and wiring against the nameplate before installation",
-      "brand": "Others",
+      "brand": "DOVOL",
       "model": "DV300-2015-T",
       "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9367.jpg",
       "photos": [
@@ -12378,7 +12378,7 @@
       "videos": [
         {
           "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9966.mp4",
-          "title": "Others DV300-2015-T"
+          "title": "DOVOL DV300-2015-T"
         }
       ],
       "deep_ru": {
@@ -12409,7 +12409,6 @@
           }
         ]
       },
-      "release": "WP20261210016",
       "spec_ru": "Others DV300-2015-T преобразователь частоты общего назначения, номинальная мощность 1,5 кВт, ток 7 А, вход и выход 220 В переменного тока, входная частота 50/60 Гц; перед установкой проверьте параметры и схему подключения по шильдику",
       "overview": "DV300-2015-T is the requested model designation for a general purpose variable frequency drive. This page supports exact-model sourcing and replacement enquiries. Before selecting a unit, compare its nameplate, supply requirements, motor data, control connections and mounting details with the intended installation. Compatibility and commercial terms require confirmation.",
       "sell_price": 81.76,
@@ -12417,7 +12416,8 @@
       "price_source": "erp:quote",
       "meta_description": "Request DV300-2015-T drive information. Compare the full model suffix, supply requirements, motor data and installation details before ordering.",
       "meta_description_ru": "Запросите DV300-2015-T: проверка полного обозначения, питания, данных двигателя и монтажа перед подбором и заказом.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261218001"
     },
     {
       "cat": "servo",
@@ -19140,6 +19140,7 @@
           }
         ]
       },
+      "release": "WP20261217004",
       "spec_ru": "Preventa XPSAR371144: питание 230 В AC или 24 В DC (−15%…+10%); 7 NO безопасных выходов, 2 NC вспомогательных и 4 полупроводниковых выхода; винтовые клеммы.",
       "overview": "Schneider Electric XPSAR371144 is a Preventa XPSAR safety relay with screw terminals, 7 NO safety outputs, 2 NC auxiliary outputs and 4 solid-state outputs. For buyers matching an existing unit, the first checks are the full model reference, intended supply connection and circuit requirements—not a similar-looking enclosure.",
       "sell_price": 448.85,
@@ -19153,8 +19154,7 @@
       ],
       "meta_description": "Compare XPSAR371144 supply voltage, output configuration and terminals. Send your nameplate and wiring details to Fouwell for a specification-matched enquiry.",
       "meta_description_ru": "Подбор Schneider Electric XPSAR371144: питание 230 В AC / 24 В DC, 7 NO, 2 NC и 4 полупроводниковых выхода. Отправьте маркировку и схему для проверки.",
-      "sell_price_currency": "USD",
-      "release": "WP20261217004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",

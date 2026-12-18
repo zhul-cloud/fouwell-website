@@ -125,7 +125,7 @@ const PRODUCT_VIDEOS = {
   "O500.RR-PV1Z.720": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/baumer-o500-rr-pv1z-720/9719.mp4","title":"Baumer O500.RR-PV1Z.720"}],
   "EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/bosch-rexroth-efc3610-5k50-3p4-mda-7p-nnnnn-nnnn/9707.mp4","title":"Bosch Rexroth EFC3610-5K50-3P4-MDA-7P-NNNNN-NNNN"}],
   "MT4523TE": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-mt4523te/9721.mp4","title":"Kinco MT4523TE"}],
-  "DV300-2015-T": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9966.mp4","title":"Others DV300-2015-T"}],
+  "DV300-2015-T": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9966.mp4","title":"DOVOL DV300-2015-T"}],
   "FR-F840-11K-1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-f800-fr-f840-11k-1/10198.mp4","title":"Mitsubishi Electric FR-F840-11K-1"}],
   "6SL3120-1TE13-0AD0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3120-1te13-0ad0/9972.mp4","title":"Siemens 6SL3120-1TE13-0AD0"}],
   "M9MZ90G4YGA": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/panasonic-m9mz90g4yga/9968.mp4","title":"Panasonic M9MZ90G4YGA"}],

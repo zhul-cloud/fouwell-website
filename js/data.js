@@ -6629,7 +6629,7 @@ const PRODUCTS = [
       }
     ],
     "spec": "Others DV300-2015-T general-purpose inverter, 1.5 kW rated power, 7 A current, 220 VAC input and output, 50/60 Hz input; verify ratings and wiring against the nameplate before installation",
-    "brand": "Others",
+    "brand": "DOVOL",
     "model": "DV300-2015-T",
     "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-dv300-2015-t/9367.jpg",
     "series": "",
@@ -6640,7 +6640,8 @@ const PRODUCTS = [
     "price_source": "erp:quote",
     "meta_description": "Request DV300-2015-T drive information. Compare the full model suffix, supply requirements, motor data and installation details before ordering.",
     "meta_description_ru": "Запросите DV300-2015-T: проверка полного обозначения, питания, данных двигателя и монтажа перед подбором и заказом.",
-    "sell_price_currency": "USD"
+    "sell_price_currency": "USD",
+    "slug": "others-dv300-2015-t"
   },
   {
     "cat": "servo",
