@@ -181,4 +181,5 @@ const PRODUCT_VIDEOS = {
   "XPSAR371144": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-xpsar371144/11992.mp4","title":"Schneider Electric XPSAR371144"}],
   "6ES7590-1AE80-0AA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ae80-0aa0/12522.mp4","title":"Siemens 6ES7590-1AE80-0AA0"}],
   "ESMD371L4TXA": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/lenze-esmd371l4txa/11990.mp4","title":"Lenze ESMD371L4TXA"}],
+  "E3S-DBP21": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e3s-dbp21/11988.mp4","title":"OMRON E3S-DBP21"}],
 };

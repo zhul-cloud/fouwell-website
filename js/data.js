@@ -9353,6 +9353,62 @@ const PRODUCTS = [
     "cat": "spares",
     "faq": [
       {
+        "a": "Supply the full existing model, label photographs, wiring diagram and reflector identification.",
+        "q": "What should I send for a replacement review?"
+      },
+      {
+        "a": "No. Output, connection, adjustment method, workpiece and reflector must also match the application.",
+        "q": "Can I select it solely by sensing distance?"
+      },
+      {
+        "a": "No. E3S-DBP21 is the PNP configuration.",
+        "q": "Is this an NPN sensor?"
+      },
+      {
+        "a": "No. The official lineup states that reflectors are selected separately; confirm the order contents.",
+        "q": "Can I assume the reflector comes with it?"
+      },
+      {
+        "a": "No. Obtain written confirmation of condition, availability, delivery and warranty in the quotation.",
+        "q": "Are condition and delivery guaranteed on this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit E3S-DBP21, quantity and your selection requirements.",
+        "q": "How do I request a quote?"
+      }
+    ],
+    "spec": "Retro-reflective transparent-object sensor with PNP output, Smart Teaching and M12 connector; 0–3.5 m with E39-R8.",
+    "brand": "OMRON",
+    "model": "E3S-DBP21",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e3s-dbp21/11673.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "OMRON E3S-DBP21 is a retro-reflective photoelectric sensor for transparent object detection. It uses PNP output, Smart Teaching and an M12 connector. For replacement or new installation, review the reflector, electrical input and actual workpiece together; the published sensing range depends on the specified reflector arrangement.",
+    "sell_price": 286.02,
+    "overview_ru": "OMRON E3S-DBP21 — фотоэлектрический датчик для обнаружения прозрачных объектов, работающий с отражателем. Модель оснащена выходом PNP, настройкой Smart Teaching и разъёмом M12. При подборе для замены важно проверить полный артикул, схему входа контроллера и выбранный отражатель. Пригодность для конкретной детали подтверждают испытанием в реальных условиях установки.",
+    "price_source": "erp:reference",
+    "compatibility": [
+      {
+        "from": "E3S-DBP21T",
+        "note": "官方列为十一圈调节器型，E3S-DBP21 为 Smart Teaching 型；不能视为设定方式相同的直接替代。"
+      },
+      {
+        "from": "E3S-DBN21",
+        "note": "官方列为 NPN 输出，目标型号为 PNP 输出；需核对控制系统输入类型，不能直接混换。"
+      },
+      {
+        "from": "E3S-DBP22",
+        "note": "属于窄光束配置，官方配 E39-R21 时为 0–0.5 m；不等同目标型号的检测范围。"
+      }
+    ],
+    "meta_description": "Specify OMRON E3S-DBP21 with PNP output, Smart Teaching and M12 connection. Check reflector selection and application requirements before requesting a quote.",
+    "meta_description_ru": "Подбор OMRON E3S-DBP21: выход PNP, Smart Teaching и разъём M12. Перед заказом проверьте отражатель, схему подключения и условия обнаружения.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
+    "faq": [
+      {
         "a": "It is an OMRON S8VK-S series DIN rail switching power supply with Push-In Plus terminals.",
         "q": "What is the S8VK-S12024?"
       },
