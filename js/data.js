@@ -9455,6 +9455,66 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "No. It is a mechanical mounting accessory.",
+        "q": "Is this a PLC CPU?"
+      },
+      {
+        "a": "Match the entire article number 6ES7590-1AE80-0AA0 against the bill of materials and installation records.",
+        "q": "How should I identify the required item?"
+      },
+      {
+        "a": "Use the linked Siemens S7-1500 / ET 200MP accessory documentation.",
+        "q": "Where can I verify the system accessory listing?"
+      },
+      {
+        "a": "No. Compare fixing points, module arrangement, cabinet space and grounding requirements.",
+        "q": "Does a similar length prove replacement compatibility?"
+      },
+      {
+        "a": "Request confirmation of quantity, condition, included accessories, price, availability, packing and delivery terms.",
+        "q": "What will be confirmed in the offer?"
+      },
+      {
+        "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and provide your complete article number and purchasing requirements.",
+        "q": "How do I contact Fouwell for a quotation?"
+      }
+    ],
+    "spec": "SIMATIC mounting rail for S7-1500 / ET 200MP, with drill holes; verify the installation drawing and required accessories before ordering.",
+    "brand": "Siemens",
+    "model": "6ES7590-1AE80-0AA0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ae80-0aa0/11828.jpg",
+    "series": "SIMATIC S7-1500",
+    "status": "instock",
+    "overview": "Siemens 6ES7590-1AE80-0AA0 is a mounting rail listed for SIMATIC S7-1500 and ET 200MP assemblies. It is a mechanical accessory for system installation, not a PLC module. Buyers should match the complete article number, mounting layout and required accessories before requesting a quotation or approving a replacement.",
+    "sell_price": 60.95,
+    "overview_ru": "Siemens 6ES7590-1AE80-0AA0 — монтажная рейка, включённая в перечень принадлежностей SIMATIC S7-1500 и ET 200MP. Это механический элемент для сборки системы, а не процессор или модуль ввода-вывода. При подборе для нового шкафа или замены сверяйте полный артикул, расположение креплений, компоновку модулей и требования к заземлению. Для запроса предложения укажите количество и необходимую комплектацию.",
+    "price_source": "erp:reference",
+    "compatibility": [
+      {
+        "from": "6ES7590-1AB60-0AA0",
+        "note": "官方列示的 160 mm 导轨。历史应用文档允许按设计选择不同长度，但不等于目标型号的等尺寸直接替代。"
+      },
+      {
+        "from": "6ES7590-1AF30-0AA0",
+        "note": "官方列示的 530 mm 导轨。需重新核对占用空间、孔位及模块布局。"
+      },
+      {
+        "from": "6ES7590-1AJ30-0AA0",
+        "note": "官方列示的 830 mm 导轨。不是目标型号的无条件直接替代件。"
+      },
+      {
+        "from": "6ES7590-1BC00-0AA0",
+        "note": "官方列示的 2000 mm 可裁切导轨，无预钻孔；目录说明接地螺钉另订，不能按目标型号附件配置采购。"
+      }
+    ],
+    "meta_description": "Identify Siemens 6ES7590-1AE80-0AA0, review mounting-rail dimensions and prepare an S7-1500 or ET 200MP inquiry with layout and quantity details.",
+    "meta_description_ru": "Монтажная рейка Siemens 6ES7590-1AE80-0AA0 для S7-1500 и ET 200MP. Сверьте артикул, габариты и схему монтажа перед запросом цены.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
