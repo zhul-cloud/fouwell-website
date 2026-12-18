@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-18T06:53:16.427877820Z",
-  "release": "WP20261218004",
+  "generatedAt": "2026-12-18T06:53:49.868481752Z",
+  "release": "WP20261218005",
   "products": [
     {
       "cat": "controllers",
@@ -19021,6 +19021,7 @@
           }
         ]
       },
+      "release": "WP20261218004",
       "spec_ru": "Рефлекторный датчик прозрачных объектов: PNP, Smart Teaching, разъём M12; дальность 0–3,5 м с отражателем E39-R8.",
       "overview": "OMRON E3S-DBP21 is a retro-reflective photoelectric sensor for transparent object detection. It uses PNP output, Smart Teaching and an M12 connector. For replacement or new installation, review the reflector, electrical input and actual workpiece together; the published sensing range depends on the specified reflector arrangement.",
       "sell_price": 286.02,
@@ -19042,8 +19043,7 @@
       ],
       "meta_description": "Specify OMRON E3S-DBP21 with PNP output, Smart Teaching and M12 connection. Check reflector selection and application requirements before requesting a quote.",
       "meta_description_ru": "Подбор OMRON E3S-DBP21: выход PNP, Smart Teaching и разъём M12. Перед заказом проверьте отражатель, схему подключения и условия обнаружения.",
-      "sell_price_currency": "USD",
-      "release": "WP20261218004"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -19502,6 +19502,125 @@
       "meta_description": "Identify Siemens 6ES7590-1AE80-0AA0, review mounting-rail dimensions and prepare an S7-1500 or ET 200MP inquiry with layout and quantity details.",
       "meta_description_ru": "Монтажная рейка Siemens 6ES7590-1AE80-0AA0 для S7-1500 и ET 200MP. Сверьте артикул, габариты и схему монтажа перед запросом цены.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "servo",
+      "faq": [
+        {
+          "a": "It identifies a Kinco iWMC integrated servo wheel with a gearbox, wheel, drive and holding brake.",
+          "q": "What does this model identify?"
+        },
+        {
+          "a": "The specified wheel diameter is 165mm. Check the installation drawing separately for mounting and clearance.",
+          "q": "What is its wheel diameter?"
+        },
+        {
+          "a": "It is the typical power-input voltage. Do not apply it indiscriminately to logic, communication or brake circuits.",
+          "q": "What does 48VDC refer to?"
+        },
+        {
+          "a": "Equivalence is not established here. Obtain a revision-specific comparison of safety functions, wiring, mounting and control requirements.",
+          "q": "Can I use an AS053 version instead?"
+        },
+        {
+          "a": "No. Obtain confirmed performance data for the exact supplied revision and assess the complete vehicle duty.",
+          "q": "Are torque and vehicle payload guaranteed by this page?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete model, quantity, destination and technical requirements.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "kinco-iwmc10409-02222-a165-mbdt",
+      "spec": "Integrated servo wheel with 48VDC typical power input, 165mm wheel diameter, integrated drive, motor, gearbox and holding brake.",
+      "brand": "Kinco",
+      "model": "iWMC10409-02222-A165-MBDT",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11526.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11526.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11525.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11524.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11523.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11522.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11521.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11782.mp4",
+          "title": "Kinco iWMC10409-02222-A165-MBDT"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это интегрированное сервоколесо Kinco со встроенными приводом, двигателем, редуктором и удерживающим тормозом.",
+            "q": "Что представляет собой эта модель?"
+          },
+          {
+            "a": "165 мм. Монтажные размеры и необходимые зазоры проверяются по отдельному чертежу.",
+            "q": "Какой диаметр колеса указан?"
+          },
+          {
+            "a": "Нет. Это типовое силовое питание; назначение каждой цепи следует проверять по применимой схеме подключения.",
+            "q": "Можно ли подавать 48 В на все разъёмы?"
+          },
+          {
+            "a": "Это необходимо подтвердить отдельно по механическим, электрическим и управляющим интерфейсам.",
+            "q": "Подходит ли исполнение с другим суффиксом?"
+          },
+          {
+            "a": "Полный код, шильдик, чертёж, контроллер, нагрузки и режим движения. Для закупки также нужны количество и место доставки.",
+            "q": "Какие данные нужны для подбора?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и отправьте полную модель, количество и требования к поставке.",
+            "q": "Как запросить коммерческое предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Интегрированное сервоколесо: типовое силовое питание 48 В DC, диаметр 165 мм, встроенные привод, двигатель, редуктор и удерживающий тормоз.",
+      "overview": "The Kinco iWMC10409-02222-A165-MBDT is an integrated servo wheel with a drive, motor, gearbox and holding brake. The specified configuration uses a 165mm wheel and 48VDC typical power input. It is a candidate for mobile-robot travel systems, subject to verification of loads, mounting, wiring and controller compatibility.",
+      "sell_price": 283.74,
+      "overview_ru": "Kinco iWMC10409-02222-A165-MBDT — интегрированное сервоколесо, объединяющее привод, двигатель, редуктор и колесо с удерживающим тормозом. Для этой конфигурации указаны диаметр колеса 165 мм и типовое силовое питание 48 В DC. Модуль рассматривается для ходовых систем мобильных роботов; перед заказом необходимо проверить нагрузки, монтаж, электрические цепи и совместимость с контроллером.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "iWMC10409-02222-A165-MADT",
+          "note": "官方手册列为不带抱闸版本；不能视为目标MBDT的直接替代。"
+        },
+        {
+          "from": "iWMC10409-02222-0000-MBDT",
+          "note": "官方手册列为带减速机及抱闸、但不带165mm包胶轮的配置；不能按完整轮组直接替代。"
+        },
+        {
+          "from": "iWMC10409-02222-A165-MBDT-AS053",
+          "note": "当前官网列出带该后缀的版本；不能删除后缀后将其STO、认证或性能参数套用于目标型号。"
+        }
+      ],
+      "meta_description": "Identify the Kinco iWMC10409-02222-A165-MBDT servo wheel: 48VDC, 165mm wheel, integrated drive and holding brake. Review selection checks before requesting a quote.",
+      "meta_description_ru": "Сервоколесо Kinco iWMC10409-02222-A165-MBDT: типовое силовое питание 48 В DC, колесо 165 мм, встроенные привод, двигатель, редуктор и удерживающий тормоз.",
+      "sell_price_currency": "USD",
+      "release": "WP20261218005"
     },
     {
       "cat": "spares",

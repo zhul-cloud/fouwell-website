@@ -182,4 +182,5 @@ const PRODUCT_VIDEOS = {
   "6ES7590-1AE80-0AA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-s7-1500-6es7590-1ae80-0aa0/12522.mp4","title":"Siemens 6ES7590-1AE80-0AA0"}],
   "ESMD371L4TXA": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/lenze-esmd371l4txa/11990.mp4","title":"Lenze ESMD371L4TXA"}],
   "E3S-DBP21": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e3s-dbp21/11988.mp4","title":"OMRON E3S-DBP21"}],
+  "iWMC10409-02222-A165-MBDT": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11782.mp4","title":"Kinco iWMC10409-02222-A165-MBDT"}],
 };

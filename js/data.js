@@ -9612,6 +9612,62 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "servo",
+    "faq": [
+      {
+        "a": "It identifies a Kinco iWMC integrated servo wheel with a gearbox, wheel, drive and holding brake.",
+        "q": "What does this model identify?"
+      },
+      {
+        "a": "The specified wheel diameter is 165mm. Check the installation drawing separately for mounting and clearance.",
+        "q": "What is its wheel diameter?"
+      },
+      {
+        "a": "It is the typical power-input voltage. Do not apply it indiscriminately to logic, communication or brake circuits.",
+        "q": "What does 48VDC refer to?"
+      },
+      {
+        "a": "Equivalence is not established here. Obtain a revision-specific comparison of safety functions, wiring, mounting and control requirements.",
+        "q": "Can I use an AS053 version instead?"
+      },
+      {
+        "a": "No. Obtain confirmed performance data for the exact supplied revision and assess the complete vehicle duty.",
+        "q": "Are torque and vehicle payload guaranteed by this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete model, quantity, destination and technical requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Integrated servo wheel with 48VDC typical power input, 165mm wheel diameter, integrated drive, motor, gearbox and holding brake.",
+    "brand": "Kinco",
+    "model": "iWMC10409-02222-A165-MBDT",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11526.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Kinco iWMC10409-02222-A165-MBDT is an integrated servo wheel with a drive, motor, gearbox and holding brake. The specified configuration uses a 165mm wheel and 48VDC typical power input. It is a candidate for mobile-robot travel systems, subject to verification of loads, mounting, wiring and controller compatibility.",
+    "sell_price": 283.74,
+    "overview_ru": "Kinco iWMC10409-02222-A165-MBDT — интегрированное сервоколесо, объединяющее привод, двигатель, редуктор и колесо с удерживающим тормозом. Для этой конфигурации указаны диаметр колеса 165 мм и типовое силовое питание 48 В DC. Модуль рассматривается для ходовых систем мобильных роботов; перед заказом необходимо проверить нагрузки, монтаж, электрические цепи и совместимость с контроллером.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "iWMC10409-02222-A165-MADT",
+        "note": "官方手册列为不带抱闸版本；不能视为目标MBDT的直接替代。"
+      },
+      {
+        "from": "iWMC10409-02222-0000-MBDT",
+        "note": "官方手册列为带减速机及抱闸、但不带165mm包胶轮的配置；不能按完整轮组直接替代。"
+      },
+      {
+        "from": "iWMC10409-02222-A165-MBDT-AS053",
+        "note": "当前官网列出带该后缀的版本；不能删除后缀后将其STO、认证或性能参数套用于目标型号。"
+      }
+    ],
+    "meta_description": "Identify the Kinco iWMC10409-02222-A165-MBDT servo wheel: 48VDC, 165mm wheel, integrated drive and holding brake. Review selection checks before requesting a quote.",
+    "meta_description_ru": "Сервоколесо Kinco iWMC10409-02222-A165-MBDT: типовое силовое питание 48 В DC, колесо 165 мм, встроенные привод, двигатель, редуктор и удерживающий тормоз.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
