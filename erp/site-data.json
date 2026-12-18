@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-18T06:53:49.868481752Z",
-  "release": "WP20261218005",
+  "generatedAt": "2026-12-18T07:02:55.451575898Z",
+  "release": "WP20261218006",
   "products": [
     {
       "cat": "controllers",
@@ -19598,6 +19598,7 @@
           }
         ]
       },
+      "release": "WP20261218005",
       "spec_ru": "Интегрированное сервоколесо: типовое силовое питание 48 В DC, диаметр 165 мм, встроенные привод, двигатель, редуктор и удерживающий тормоз.",
       "overview": "The Kinco iWMC10409-02222-A165-MBDT is an integrated servo wheel with a drive, motor, gearbox and holding brake. The specified configuration uses a 165mm wheel and 48VDC typical power input. It is a candidate for mobile-robot travel systems, subject to verification of loads, mounting, wiring and controller compatibility.",
       "sell_price": 283.74,
@@ -19619,8 +19620,112 @@
       ],
       "meta_description": "Identify the Kinco iWMC10409-02222-A165-MBDT servo wheel: 48VDC, 165mm wheel, integrated drive and holding brake. Review selection checks before requesting a quote.",
       "meta_description_ru": "Сервоколесо Kinco iWMC10409-02222-A165-MBDT: типовое силовое питание 48 В DC, колесо 165 мм, встроенные привод, двигатель, редуктор и удерживающий тормоз.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "A Siemens ET 200SP standard digital output module with the DQ 4x24VDC/2A ST designation.",
+          "q": "What does this part number identify?"
+        },
+        {
+          "a": "BaseUnit selection and the actual connection arrangement must be checked alongside the electronic module.",
+          "q": "Why should I send a BaseUnit photograph?"
+        },
+        {
+          "a": "The official data sheet does not permit paralleling for increased current capacity.",
+          "q": "Can outputs be paralleled to increase current?"
+        },
+        {
+          "a": "No direct replacement is established here. Compare the exact identification and engineering configuration first.",
+          "q": "Can a similar order number replace it?"
+        },
+        {
+          "a": "No. These are quotation-specific commercial conditions.",
+          "q": "Does this page confirm stock or a warranty period?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the complete part number, quantity and installation details.",
+          "q": "How do I contact Fouwell for a quotation?"
+        }
+      ],
+      "slug": "siemens-simatic-et200sp-6es7132-6bd20-0ba0",
+      "spec": "SIMATIC ET 200SP standard digital output module, DQ 4x24VDC/2A ST, PNP source outputs, BU type A0, CC02; total-current derating applies.",
+      "brand": "Siemens",
+      "model": "6ES7132-6BD20-0BA0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9227.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9227.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9226.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9225.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9224.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9223.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9222.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "SIMATIC ET200SP",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/12732.mp4",
+          "title": "Siemens 6ES7132-6BD20-0BA0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Стандартный модуль цифровых выходов SIMATIC ET 200SP производства Siemens.",
+            "q": "Что это за устройство?"
+          },
+          {
+            "a": "Полный артикул 6ES7132-6BD20-0BA0, включая суффикс.",
+            "q": "Какой артикул указывать в заказе?"
+          },
+          {
+            "a": "Нет. Необходимо проверить BaseUnit, подключение и конфигурацию проекта.",
+            "q": "Достаточно ли совпадения серии ET 200SP?"
+          },
+          {
+            "a": "Допустимый суммарный ток изменяется в зависимости от температуры и положения монтажа.",
+            "q": "Почему требуется проверка температуры?"
+          },
+          {
+            "a": "Нет. Состояние, аксессуары, сроки и гарантийные условия согласуются в предложении.",
+            "q": "Подтверждены ли наличие и комплектность?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и отправьте полный артикул, количество, фотографии маркировки и условия поставки.",
+            "q": "Как запросить предложение Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Стандартный модуль цифровых выходов SIMATIC ET 200SP, DQ 4x24VDC/2A ST, выходы PNP, BaseUnit типа A0, код CC02; учитывать снижение допустимого суммарного тока.",
+      "overview": "The Siemens 6ES7132-6BD20-0BA0 is a standard digital output module for SIMATIC ET 200SP systems. It is identified as DQ 4x24VDC/2A ST and uses PNP source outputs. For selection or spare-parts procurement, check the installed BaseUnit, load requirements and mounting conditions before requesting a quotation.",
+      "sell_price": 40.08,
+      "overview_ru": "Siemens 6ES7132-6BD20-0BA0 — стандартный модуль цифровых выходов системы SIMATIC ET 200SP с обозначением DQ 4x24VDC/2A ST. При закупке для существующего шкафа важно сверить полный артикул, тип BaseUnit, подключённые нагрузки и условия монтажа. Эти данные нужны для проверки применимости; совпадение названия серии само по себе не подтверждает взаимозаменяемость.",
+      "price_source": "erp:quote",
+      "meta_description": "Review Siemens 6ES7132-6BD20-0BA0 specifications, BaseUnit selection and load derating. Send your installed module details to Fouwell for an inquiry.",
+      "meta_description_ru": "Подбор Siemens 6ES7132-6BD20-0BA0: характеристики, BaseUnit и проверка нагрузки. Отправьте Fouwell данные установленного модуля и требуемое количество.",
       "sell_price_currency": "USD",
-      "release": "WP20261218005"
+      "release": "WP20261218006"
     },
     {
       "cat": "spares",

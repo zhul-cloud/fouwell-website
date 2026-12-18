@@ -9668,6 +9668,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "A Siemens ET 200SP standard digital output module with the DQ 4x24VDC/2A ST designation.",
+        "q": "What does this part number identify?"
+      },
+      {
+        "a": "BaseUnit selection and the actual connection arrangement must be checked alongside the electronic module.",
+        "q": "Why should I send a BaseUnit photograph?"
+      },
+      {
+        "a": "The official data sheet does not permit paralleling for increased current capacity.",
+        "q": "Can outputs be paralleled to increase current?"
+      },
+      {
+        "a": "No direct replacement is established here. Compare the exact identification and engineering configuration first.",
+        "q": "Can a similar order number replace it?"
+      },
+      {
+        "a": "No. These are quotation-specific commercial conditions.",
+        "q": "Does this page confirm stock or a warranty period?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the complete part number, quantity and installation details.",
+        "q": "How do I contact Fouwell for a quotation?"
+      }
+    ],
+    "spec": "SIMATIC ET 200SP standard digital output module, DQ 4x24VDC/2A ST, PNP source outputs, BU type A0, CC02; total-current derating applies.",
+    "brand": "Siemens",
+    "model": "6ES7132-6BD20-0BA0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/9227.jpg",
+    "series": "SIMATIC ET200SP",
+    "status": "instock",
+    "overview": "The Siemens 6ES7132-6BD20-0BA0 is a standard digital output module for SIMATIC ET 200SP systems. It is identified as DQ 4x24VDC/2A ST and uses PNP source outputs. For selection or spare-parts procurement, check the installed BaseUnit, load requirements and mounting conditions before requesting a quotation.",
+    "sell_price": 40.08,
+    "overview_ru": "Siemens 6ES7132-6BD20-0BA0 — стандартный модуль цифровых выходов системы SIMATIC ET 200SP с обозначением DQ 4x24VDC/2A ST. При закупке для существующего шкафа важно сверить полный артикул, тип BaseUnit, подключённые нагрузки и условия монтажа. Эти данные нужны для проверки применимости; совпадение названия серии само по себе не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Siemens 6ES7132-6BD20-0BA0 specifications, BaseUnit selection and load derating. Send your installed module details to Fouwell for an inquiry.",
+    "meta_description_ru": "Подбор Siemens 6ES7132-6BD20-0BA0: характеристики, BaseUnit и проверка нагрузки. Отправьте Fouwell данные установленного модуля и требуемое количество.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

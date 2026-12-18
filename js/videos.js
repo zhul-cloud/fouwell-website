@@ -183,4 +183,5 @@ const PRODUCT_VIDEOS = {
   "ESMD371L4TXA": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/lenze-esmd371l4txa/11990.mp4","title":"Lenze ESMD371L4TXA"}],
   "E3S-DBP21": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e3s-dbp21/11988.mp4","title":"OMRON E3S-DBP21"}],
   "iWMC10409-02222-A165-MBDT": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11782.mp4","title":"Kinco iWMC10409-02222-A165-MBDT"}],
+  "6ES7132-6BD20-0BA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/12732.mp4","title":"Siemens 6ES7132-6BD20-0BA0"}],
 };
