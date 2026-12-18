@@ -9311,6 +9311,48 @@ const PRODUCTS = [
     "cat": "spares",
     "faq": [
       {
+        "a": "The documented rated supply is three-phase 400/480 V AC, 50/60 Hz. Check the actual unit label and applicable manual before installation.",
+        "q": "What supply does ESMD371L4TXA require?"
+      },
+      {
+        "a": "Use the rating for the actual voltage and carrier frequency: at rated mains and 4/6/8 kHz, 1.3 A at 400 V or 1.1 A at 480 V; at 10 kHz, 1.2 A or 1.0 A respectively. Check C90 and applicable derating.",
+        "q": "Which current should I use for motor matching?"
+      },
+      {
+        "a": "No. It describes output frequency. The rated supply frequency is 50/60 Hz, and motor overspeed limits must be respected.",
+        "q": "Does 0–500 Hz describe the supply frequency?"
+      },
+      {
+        "a": "No direct replacement relationship has been established here. Provide the existing model label, wiring, motor data and settings for assessment.",
+        "q": "Can this drive replace another Lenze model?"
+      },
+      {
+        "a": "No. The 146 × 93 × 100 mm figure is height × width × depth of the drive body. Packed dimensions and shipping weight require separate confirmation.",
+        "q": "Is the quoted body size a shipping size?"
+      },
+      {
+        "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include ESMD371L4TXA, quantity, label photos and delivery destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SMD frequency inverter, 0.37 kW, three-phase 400/480 V AC; rated output 1.3 A at 400 V or 1.1 A at 480 V at rated mains and 4/6/8 kHz carrier frequency; check C90.",
+    "brand": "Lenze",
+    "model": "ESMD371L4TXA",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/lenze-esmd371l4txa/11520.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Lenze ESMD371L4TXA is an smd series frequency inverter rated at 0.37 kW for three-phase 400/480 V AC supply. It is intended for matching motor-control requirements, with selection based on motor current, supply voltage and carrier frequency. Confirm the full drive label, wiring and parameter requirements before assessing a replacement.",
+    "sell_price": 128.24,
+    "overview_ru": "Lenze ESMD371L4TXA — преобразователь частоты серии smd с каталожной мощностью 0,37 кВт и трёхфазным питанием 400/480 В AC. При подборе для управления двигателем необходимо сопоставить ток на шильдике, напряжение сети и частоту коммутации. Для замены установленного привода дополнительно проверьте полное обозначение, схему подключения и сохранённые настройки.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the Lenze ESMD371L4TXA SMD inverter: 0.37 kW, three-phase 400/480 V. Check voltage-dependent current ratings and selection requirements.",
+    "meta_description_ru": "Lenze ESMD371L4TXA: 0,37 кВт, трёхфазное питание 400/480 В. Сверьте ток двигателя, настройки и условия замены перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
+    "faq": [
+      {
         "a": "It is an OMRON S8VK-S series DIN rail switching power supply with Push-In Plus terminals.",
         "q": "What is the S8VK-S12024?"
       },
