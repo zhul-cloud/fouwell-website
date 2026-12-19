@@ -9823,6 +9823,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is a Bussmann high-speed square-body fuse link, classified aR and DIN size 3.",
+        "q": "What is Eaton 170M6812D?"
+      },
+      {
+        "a": "It is the rated current, not a complete compatibility decision. Equipment and protection requirements must also be checked.",
+        "q": "What does the 800 A value mean for selection?"
+      },
+      {
+        "a": "The documented values are 690 V IEC and 700 V UL. Select according to the equipment's applicable rating basis.",
+        "q": "Which AC voltage rating applies?"
+      },
+      {
+        "a": "No. Obtain the relevant DC voltage and breaking conditions before evaluating DC use.",
+        "q": "Does this page confirm a DC rating?"
+      },
+      {
+        "a": "No equivalent is confirmed here. Obtain documented approval before changing the complete part number.",
+        "q": "Can I order an equivalent part without the D suffix?"
+      },
+      {
+        "a": "Use the enquiry entry on [Fouwell's website](https://www.fouwell.com/) and send the model, quantity, destination and equipment details.",
+        "q": "How do I request a quotation from Fouwell?"
+      }
+    ],
+    "spec": "Eaton Bussmann 170M6812D high-speed fuse link, 800 A, 690 V AC IEC / 700 V AC UL, aR, DIN size 3, 200 kA breaking capacity.",
+    "brand": "Eaton",
+    "model": "170M6812D",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/eaton-bussmann-170m6812d/12287.jpg",
+    "series": "Bussmann",
+    "status": "instock",
+    "overview": "Eaton 170M6812D is a Bussmann high-speed square-body fuse link rated 800 A, 690 V AC IEC and 700 V AC UL. This DIN size 3, aR model is intended for semiconductor protection applications. Check the full part number, holder interface and equipment protection requirements before specifying a replacement.",
+    "sell_price": 36.87,
+    "overview_ru": "Eaton Bussmann 170M6812D — быстродействующая плавкая вставка с квадратным корпусом для защиты силовых полупроводников. Номинальный ток составляет 800 А, напряжение — 690 В AC по IEC или 700 В AC по UL. Категория применения — aR, типоразмер — DIN 3. Перед заказом необходимо проверить полное обозначение, держатель и согласование защиты с требованиями оборудования.",
+    "price_source": "erp:quote",
+    "meta_description": "Compare the Eaton 170M6812D high-speed fuse: 800A, 690 VAC IEC, DIN 3 and 200 kA. Review selection checks and request a quote.",
+    "meta_description_ru": "Eaton Bussmann 170M6812D: 800 А, 690 В AC IEC, 700 В AC UL, aR, DIN 3, 200 кА. Параметры и проверка совместимости перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
