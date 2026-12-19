@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-19T02:18:02.139108509Z",
-  "release": "WP20261219003",
+  "generatedAt": "2026-12-19T02:18:41.251120170Z",
+  "release": "WP20261219004",
   "products": [
     {
       "cat": "controllers",
@@ -20056,6 +20056,7 @@
           }
         ]
       },
+      "release": "WP20261219003",
       "spec_ru": "Быстродействующая плавкая вставка Eaton Bussmann 170M6812D: 800 А, 690 В AC IEC / 700 В AC UL, aR, DIN 3, отключающая способность 200 кА.",
       "overview": "Eaton 170M6812D is a Bussmann high-speed square-body fuse link rated 800 A, 690 V AC IEC and 700 V AC UL. This DIN size 3, aR model is intended for semiconductor protection applications. Check the full part number, holder interface and equipment protection requirements before specifying a replacement.",
       "sell_price": 36.87,
@@ -20063,8 +20064,118 @@
       "price_source": "erp:quote",
       "meta_description": "Compare the Eaton 170M6812D high-speed fuse: 800A, 690 VAC IEC, DIN 3 and 200 kA. Review selection checks and request a quote.",
       "meta_description_ru": "Eaton Bussmann 170M6812D: 800 А, 690 В AC IEC, 700 В AC UL, aR, DIN 3, 200 кА. Параметры и проверка совместимости перед заказом.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "It is a soft starter for asynchronous motor applications, subject to application-specific selection.",
+          "q": "What is this product used for?"
+        },
+        {
+          "a": "Device rating, factory setting and duty-dependent continuous-current limits are different parameters.",
+          "q": "Why is one current value insufficient for selection?"
+        },
+        {
+          "a": "Yes. Supply-line and motor-delta arrangements have different rating conditions.",
+          "q": "Does changing the connection affect selection?"
+        },
+        {
+          "a": "Send the installed nameplate, motor data, control-supply details and wiring diagram.",
+          "q": "What information is needed for a replacement review?"
+        },
+        {
+          "a": "No. Those terms require a written offer for the actual goods.",
+          "q": "Does this page confirm stock or warranty?"
+        },
+        {
+          "a": "Visit [Fouwell's website](https://www.fouwell.com/) and submit the model, quantity, destination and technical requirements.",
+          "q": "How do I contact Fouwell for a quotation?"
+        }
+      ],
+      "slug": "schneider-electric-ats48c21q",
+      "spec": "Altistart 48 soft starter for asynchronous motors; selection depends on supply voltage, motor current, connection and duty.",
+      "brand": "Schneider Electric",
+      "model": "ATS48C21Q",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12242.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12242.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12241.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12240.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12239.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12238.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12237.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12512.mp4",
+          "title": "Schneider Electric ATS48C21Q"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это устройство плавного пуска Schneider Electric серии Altistart 48 для асинхронных двигателей.",
+            "q": "Что представляет собой ATS48C21Q?"
+          },
+          {
+            "a": "Нет. Нужны также номинальный ток, параметры сети, схема подключения и рабочий цикл.",
+            "q": "Можно ли выбрать его только по мощности двигателя?"
+          },
+          {
+            "a": "Нет. Для подключения в линии питания и к выводам треугольника применяются разные условия выбора.",
+            "q": "Одинаковы ли характеристики при разных схемах подключения?"
+          },
+          {
+            "a": "Подготовьте шильдики, электрическую схему, данные питания управления и сведения о нагрузке.",
+            "q": "Какие документы нужны для проверки замены?"
+          },
+          {
+            "a": "Нет. Эти условия согласуются для конкретной поставки и фиксируются в предложении.",
+            "q": "Подтверждены ли наличие и гарантия?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и отправьте артикул, количество, технические данные и место доставки.",
+            "q": "Как запросить предложение Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Altistart 48 ATS48C21Q — устройство плавного пуска асинхронных двигателей; подбор по напряжению, току, схеме подключения и режиму нагрузки.",
+      "overview": "The Schneider Electric ATS48C21Q is an Altistart 48 soft starter for asynchronous motors. This page helps maintenance and purchasing teams identify the exact reference and prepare a selection review. Check motor current, supply voltage, connection arrangement and starting duty before approving an original-reference purchase or a replacement proposal.",
+      "sell_price": 585.11,
+      "overview_ru": "Schneider Electric ATS48C21Q — устройство плавного пуска серии Altistart 48 для асинхронных двигателей. При закупке для существующей установки важно проверить полный артикул, ток двигателя, напряжение питания и схему подключения. Для оценки замены также потребуются данные цепи управления и рабочий цикл. Условия поставки подтверждаются отдельно для конкретного предложения.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "ATS48C21Q",
+          "note": "官方型号页推荐 ATS480C21Y 为后继替代型号；这不是无改动互换承诺。替代产品页面摘要列控制电源 110–230 V AC，而原型号历史数据表列控制回路 220 V −15% 至 415 V +10%、50/60 Hz，须检查控制电源、接线、安装及参数迁移。"
+        }
+      ],
+      "meta_description": "Review ATS48C21Q specifications, connection-dependent motor ratings and replacement considerations. Send your motor nameplate and duty details to Fouwell.",
+      "meta_description_ru": "Подбор ATS48C21Q: питание 230–415 В, режим нагрузки, схема подключения и проверка замены. Отправьте шильдик двигателя и параметры установки.",
       "sell_price_currency": "USD",
-      "release": "WP20261219003"
+      "release": "WP20261219004"
     },
     {
       "cat": "spares",

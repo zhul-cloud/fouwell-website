@@ -187,4 +187,5 @@ const PRODUCT_VIDEOS = {
   "FX3U-3A-ADP": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx3u-3a-adp/12524.mp4","title":"Mitsubishi Electric FX3U-3A-ADP"}],
   "6ES7132-4BF00-0AA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/12734.mp4","title":"Siemens 6ES7132-4BF00-0AA0"}],
   "170M6812D": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/eaton-bussmann-170m6812d/12738.mp4","title":"Eaton 170M6812D"}],
+  "ATS48C21Q": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12512.mp4","title":"Schneider Electric ATS48C21Q"}],
 };

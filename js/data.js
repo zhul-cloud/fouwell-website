@@ -9864,6 +9864,54 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "It is a soft starter for asynchronous motor applications, subject to application-specific selection.",
+        "q": "What is this product used for?"
+      },
+      {
+        "a": "Device rating, factory setting and duty-dependent continuous-current limits are different parameters.",
+        "q": "Why is one current value insufficient for selection?"
+      },
+      {
+        "a": "Yes. Supply-line and motor-delta arrangements have different rating conditions.",
+        "q": "Does changing the connection affect selection?"
+      },
+      {
+        "a": "Send the installed nameplate, motor data, control-supply details and wiring diagram.",
+        "q": "What information is needed for a replacement review?"
+      },
+      {
+        "a": "No. Those terms require a written offer for the actual goods.",
+        "q": "Does this page confirm stock or warranty?"
+      },
+      {
+        "a": "Visit [Fouwell's website](https://www.fouwell.com/) and submit the model, quantity, destination and technical requirements.",
+        "q": "How do I contact Fouwell for a quotation?"
+      }
+    ],
+    "spec": "Altistart 48 soft starter for asynchronous motors; selection depends on supply voltage, motor current, connection and duty.",
+    "brand": "Schneider Electric",
+    "model": "ATS48C21Q",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12242.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Schneider Electric ATS48C21Q is an Altistart 48 soft starter for asynchronous motors. This page helps maintenance and purchasing teams identify the exact reference and prepare a selection review. Check motor current, supply voltage, connection arrangement and starting duty before approving an original-reference purchase or a replacement proposal.",
+    "sell_price": 585.11,
+    "overview_ru": "Schneider Electric ATS48C21Q — устройство плавного пуска серии Altistart 48 для асинхронных двигателей. При закупке для существующей установки важно проверить полный артикул, ток двигателя, напряжение питания и схему подключения. Для оценки замены также потребуются данные цепи управления и рабочий цикл. Условия поставки подтверждаются отдельно для конкретного предложения.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "ATS48C21Q",
+        "note": "官方型号页推荐 ATS480C21Y 为后继替代型号；这不是无改动互换承诺。替代产品页面摘要列控制电源 110–230 V AC，而原型号历史数据表列控制回路 220 V −15% 至 415 V +10%、50/60 Hz，须检查控制电源、接线、安装及参数迁移。"
+      }
+    ],
+    "meta_description": "Review ATS48C21Q specifications, connection-dependent motor ratings and replacement considerations. Send your motor nameplate and duty details to Fouwell.",
+    "meta_description_ru": "Подбор ATS48C21Q: питание 230–415 В, режим нагрузки, схема подключения и проверка замены. Отправьте шильдик двигателя и параметры установки.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
