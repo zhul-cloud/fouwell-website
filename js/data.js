@@ -9778,6 +9778,50 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It is a Siemens ET 200S digital output electronic module, not an independent controller.",
+        "q": "What is 6ES7132-4BF00-0AA0?"
+      },
+      {
+        "a": "It provides eight digital outputs.",
+        "q": "How many output channels does it provide?"
+      },
+      {
+        "a": "No. Also verify current limits, load type, interface firmware, terminal module and wiring.",
+        "q": "Can I select it only by voltage and channel count?"
+      },
+      {
+        "a": "The manual describes an approximately 50 μs output signal when 24 V DC is applied to the power module through a mechanical contact; assess this behavior in the application.",
+        "q": "What matters for pulse-sensitive circuits?"
+      },
+      {
+        "a": "Contact [Fouwell through its website](https://www.fouwell.com/) with the full part number, quantity, destination and required condition.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "ET 200S digital output electronic module, 8 outputs, 24 V DC rated load voltage, 0.5 A per output, 4 A module total-current limit, 15 mm width.",
+    "brand": "Siemens",
+    "model": "6ES7132-4BF00-0AA0",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9154.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 6ES7132-4BF00-0AA0 is an eight-output electronic module for SIMATIC ET 200S distributed I/O stations. It is intended for compatible digital-output configurations, not input acquisition. Use its complete order number and electrical ratings to assess a replacement, then verify the station interface, firmware and terminal-module arrangement before purchasing.",
+    "sell_price": 12.82,
+    "overview_ru": "Siemens 6ES7132-4BF00-0AA0 — электронный модуль с восемью цифровыми выходами для станции SIMATIC ET 200S. Это не модуль входов и не самостоятельный ПЛК. При подборе запасной части необходимо сверить полный артикул, параметры нагрузки, тип интерфейсного и клеммного модулей, а также версию прошивки установленной станции.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "6ES7132-4BF00-0AA0",
+        "note": "S01列明可用端子模块包括6ES7193-4CA50-0AA0、6ES7193-4CB30-0AA0、6ES7193-4CA40-0AA0、6ES7193-4CB20-0AA0、6ES7193-4CA80-0AA0、6ES7193-4CB70-0AA0；它们是配套端子模块，不是替代输出模块。未确认跨型号直接替代关系。"
+      }
+    ],
+    "meta_description": "Identify the Siemens 6ES7132-4BF00-0AA0 ET 200S digital output module: 8 outputs, 24 V DC and 0.5 A per channel. Check selection details and request a quote.",
+    "meta_description_ru": "Модуль Siemens 6ES7132-4BF00-0AA0 для ET 200S: 8 цифровых выходов, 24 В DC, 0,5 А на канал. Проверьте конфигурацию станции перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

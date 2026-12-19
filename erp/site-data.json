@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-19T02:16:35.875957947Z",
-  "release": "WP20261219001",
+  "generatedAt": "2026-12-19T02:17:22.677529609Z",
+  "release": "WP20261219002",
   "products": [
     {
       "cat": "controllers",
@@ -19822,6 +19822,7 @@
           }
         ]
       },
+      "release": "WP20261219001",
       "spec_ru": "Аналоговый адаптер MELSEC-F: 2 входа и 1 выход, сигналы 0–10 В DC или 4–20 мА DC; применимость зависит от конфигурации ПЛК.",
       "overview": "The Mitsubishi Electric FX3U-3A-ADP is an analog input/output special adapter for supported MELSEC-F PLC systems. It is intended for matching analog signal acquisition and output requirements, not standalone control. Check your main-unit version, connection hardware and signal configuration before selecting this model for a new installation or spare-part purchase.",
       "sell_price": 72.14,
@@ -19855,8 +19856,110 @@
       ],
       "meta_description": "Explore the Mitsubishi Electric FX3U-3A-ADP analog I/O adapter. Check signal ranges, PLC version requirements and interface hardware before requesting a quote.",
       "meta_description_ru": "Аналоговый адаптер FX3U-3A-ADP Mitsubishi Electric: входы и выход, требования к ПЛК и подключению. Уточните комплектацию и условия поставки перед заказом.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "controllers",
+      "faq": [
+        {
+          "a": "It is a Siemens ET 200S digital output electronic module, not an independent controller.",
+          "q": "What is 6ES7132-4BF00-0AA0?"
+        },
+        {
+          "a": "It provides eight digital outputs.",
+          "q": "How many output channels does it provide?"
+        },
+        {
+          "a": "No. Also verify current limits, load type, interface firmware, terminal module and wiring.",
+          "q": "Can I select it only by voltage and channel count?"
+        },
+        {
+          "a": "The manual describes an approximately 50 μs output signal when 24 V DC is applied to the power module through a mechanical contact; assess this behavior in the application.",
+          "q": "What matters for pulse-sensitive circuits?"
+        },
+        {
+          "a": "Contact [Fouwell through its website](https://www.fouwell.com/) with the full part number, quantity, destination and required condition.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "siemens-6es7132-4bf00-0aa0",
+      "spec": "ET 200S digital output electronic module, 8 outputs, 24 V DC rated load voltage, 0.5 A per output, 4 A module total-current limit, 15 mm width.",
+      "brand": "Siemens",
+      "model": "6ES7132-4BF00-0AA0",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9154.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9154.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9153.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9152.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9151.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9150.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/9149.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-6es7132-4bf00-0aa0/12734.mp4",
+          "title": "Siemens 6ES7132-4BF00-0AA0"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Электронный модуль цифровых выходов Siemens для SIMATIC ET 200S.",
+            "q": "Что обозначает этот артикул?"
+          },
+          {
+            "a": "Нет, это компонент совместимой станции распределённого ввода-вывода.",
+            "q": "Можно ли использовать его как отдельный ПЛК?"
+          },
+          {
+            "a": "Нет. Учитывайте общий предел 4 А, тип нагрузки, напряжение и условия эксплуатации.",
+            "q": "Достаточно ли проверить ток 0,5 А?"
+          },
+          {
+            "a": "Сравните полный артикул, интерфейсный модуль, прошивку, клеммы и схему подключения с документацией Siemens.",
+            "q": "Как проверить возможность замены?"
+          },
+          {
+            "a": "Обратитесь через [сайт Fouwell](https://www.fouwell.com/), указав артикул, количество, адрес доставки и требуемое состояние изделия.",
+            "q": "Как запросить коммерческое предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Электронный модуль ET 200S: 8 цифровых выходов, номинальное напряжение нагрузки 24 В DC, номинальный ток 0,5 А на канал, общий предел тока модуля 4 А, ширина 15 мм.",
+      "overview": "Siemens 6ES7132-4BF00-0AA0 is an eight-output electronic module for SIMATIC ET 200S distributed I/O stations. It is intended for compatible digital-output configurations, not input acquisition. Use its complete order number and electrical ratings to assess a replacement, then verify the station interface, firmware and terminal-module arrangement before purchasing.",
+      "sell_price": 12.82,
+      "overview_ru": "Siemens 6ES7132-4BF00-0AA0 — электронный модуль с восемью цифровыми выходами для станции SIMATIC ET 200S. Это не модуль входов и не самостоятельный ПЛК. При подборе запасной части необходимо сверить полный артикул, параметры нагрузки, тип интерфейсного и клеммного модулей, а также версию прошивки установленной станции.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "6ES7132-4BF00-0AA0",
+          "note": "S01列明可用端子模块包括6ES7193-4CA50-0AA0、6ES7193-4CB30-0AA0、6ES7193-4CA40-0AA0、6ES7193-4CB20-0AA0、6ES7193-4CA80-0AA0、6ES7193-4CB70-0AA0；它们是配套端子模块，不是替代输出模块。未确认跨型号直接替代关系。"
+        }
+      ],
+      "meta_description": "Identify the Siemens 6ES7132-4BF00-0AA0 ET 200S digital output module: 8 outputs, 24 V DC and 0.5 A per channel. Check selection details and request a quote.",
+      "meta_description_ru": "Модуль Siemens 6ES7132-4BF00-0AA0 для ET 200S: 8 цифровых выходов, 24 В DC, 0,5 А на канал. Проверьте конфигурацию станции перед заказом.",
       "sell_price_currency": "USD",
-      "release": "WP20261219001"
+      "release": "WP20261219002"
     },
     {
       "cat": "spares",
