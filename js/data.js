@@ -9710,6 +9710,74 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "A Mitsubishi Electric analog input/output special adapter, not a standalone CPU.",
+        "q": "What is FX3U-3A-ADP?"
+      },
+      {
+        "a": "No. The specified current steps differ: 5 μA input and 4 μA output.",
+        "q": "Does 12-bit mean the same current step for input and output?"
+      },
+      {
+        "a": "Voltage output requires 5 kΩ–1 MΩ; current output requires 500 Ω or less.",
+        "q": "What output loading must be checked?"
+      },
+      {
+        "a": "No. Channel-to-channel isolation is not provided.",
+        "q": "Are the analog channels isolated from each other?"
+      },
+      {
+        "a": "Direct interchangeability is not established; verify the target PLC platform and installation requirements.",
+        "q": "Can a successor be ordered without an engineering review?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the full model, quantity, PLC details and destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "MELSEC-F analog special adapter with 2 inputs and 1 output; 0–10 V DC or 4–20 mA DC signals, subject to PLC configuration requirements.",
+    "brand": "Mitsubishi Electric",
+    "model": "FX3U-3A-ADP",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx3u-3a-adp/9148.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FX3U-3A-ADP is an analog input/output special adapter for supported MELSEC-F PLC systems. It is intended for matching analog signal acquisition and output requirements, not standalone control. Check your main-unit version, connection hardware and signal configuration before selecting this model for a new installation or spare-part purchase.",
+    "sell_price": 72.14,
+    "overview_ru": "Mitsubishi Electric FX3U-3A-ADP — аналоговый адаптер для совместимых систем ПЛК MELSEC-F, а не самостоятельный контроллер. Он применяется для ввода и вывода аналоговых сигналов. Перед покупкой запасной части необходимо проверить полную модель и версию основного блока, установленную плату подключения, режимы сигналов и требования существующей программы управления, а также документацию на подключаемое оборудование.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "FX3U-3A-ADP → FX3S主机",
+        "note": "需FX3S-CNV-ADP；系统配置仍须按手册核对。不是替代型号关系。"
+      },
+      {
+        "from": "FX3U-3A-ADP → FX3G主机",
+        "note": "主机Ver.1.20及以后；需FX3G-CNV-ADP。不是替代型号关系。"
+      },
+      {
+        "from": "FX3U-3A-ADP → FX3U主机",
+        "note": "主机Ver.2.61及以后；需功能扩展板。不是替代型号关系。"
+      },
+      {
+        "from": "FX3U-3A-ADP → FX3GC主机",
+        "note": "官方列为适用PLC；须核对完整系统配置。不是替代型号关系。"
+      },
+      {
+        "from": "FX3U-3A-ADP → FX3UC主机",
+        "note": "主机Ver.2.61及以后；FX3UC-32MT-LT(-2)需扩展板。不是替代型号关系。"
+      },
+      {
+        "from": "FX3U-3A-ADP → FX5-4A-ADP",
+        "note": "欧洲目录列为后继产品；这不是直接插拔兼容证明，迁移须重新核对PLC平台、连接方式、接线及程序。"
+      }
+    ],
+    "meta_description": "Explore the Mitsubishi Electric FX3U-3A-ADP analog I/O adapter. Check signal ranges, PLC version requirements and interface hardware before requesting a quote.",
+    "meta_description_ru": "Аналоговый адаптер FX3U-3A-ADP Mitsubishi Electric: входы и выход, требования к ПЛК и подключению. Уточните комплектацию и условия поставки перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

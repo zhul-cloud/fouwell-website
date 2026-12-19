@@ -184,4 +184,5 @@ const PRODUCT_VIDEOS = {
   "E3S-DBP21": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-e3s-dbp21/11988.mp4","title":"OMRON E3S-DBP21"}],
   "iWMC10409-02222-A165-MBDT": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kinco-iwmc10409-02222-a165-mbdt/11782.mp4","title":"Kinco iWMC10409-02222-A165-MBDT"}],
   "6ES7132-6BD20-0BA0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-simatic-et200sp-6es7132-6bd20-0ba0/12732.mp4","title":"Siemens 6ES7132-6BD20-0BA0"}],
+  "FX3U-3A-ADP": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fx3u-3a-adp/12524.mp4","title":"Mitsubishi Electric FX3U-3A-ADP"}],
 };
