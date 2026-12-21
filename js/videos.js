@@ -189,4 +189,5 @@ const PRODUCT_VIDEOS = {
   "170M6812D": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/eaton-bussmann-170m6812d/12738.mp4","title":"Eaton 170M6812D"}],
   "ATS48C21Q": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-ats48c21q/12512.mp4","title":"Schneider Electric ATS48C21Q"}],
   "VFD007M23A": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12868.mp4","title":"Delta VFD007M23A"}],
+  "LRS-350-24": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mean-well-lrs-350-24/12872.mp4","title":"MEAN WELL LRS-350-24"}],
 };

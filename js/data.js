@@ -9951,6 +9951,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is a MEAN WELL enclosed, single-output switching power supply.",
+        "q": "What is the LRS-350-24?"
+      },
+      {
+        "a": "The suffix identifies the output version and helps prevent an incorrect substitution.",
+        "q": "Why should I retain the complete model code?"
+      },
+      {
+        "a": "No. Check the incoming supply and manually selected AC range before operation.",
+        "q": "Is the input range automatic?"
+      },
+      {
+        "a": "Compare load requirements, input, terminals, dimensions, mounting and cooling. A matching output voltage is insufficient by itself.",
+        "q": "What should I compare for a replacement?"
+      },
+      {
+        "a": "Confirm the offered condition, quantity, batch documentation, price, delivery terms and warranty.",
+        "q": "What must be confirmed before purchase?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete model, quantity, destination and any replacement requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Single-output enclosed AC/DC supply: 24V DC, 14.6A, 350.4W; switch-selected AC input; observe derating.",
+    "brand": "MEAN WELL",
+    "model": "LRS-350-24",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mean-well-lrs-350-24/12600.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The MEAN WELL LRS-350-24 is an enclosed switching power supply for integration into compatible equipment. Buyers should assess the load, incoming supply and installation conditions before ordering. For replacement projects, the full model code is only the starting point: wiring, mounting and thermal requirements also need review.",
+    "sell_price": 16.67,
+    "overview_ru": "MEAN WELL LRS-350-24 — импульсный блок питания в корпусе для встраивания в совместимое оборудование. При подборе важны не только обозначение модели и напряжение выхода: необходимо проверить нагрузку, сеть питания, монтаж и охлаждение. Для замены установленного блока подготовьте фотографию шильдика и требования оборудования; совпадение одного параметра не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Compare output ratings, selectable AC input and installation requirements for the MEAN WELL LRS-350-24. Request a specification-based quote.",
+    "meta_description_ru": "Параметры и подбор MEAN WELL LRS-350-24: выход 24 В, выбор входного напряжения и проверка монтажа. Отправьте запрос с данными нагрузки.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
