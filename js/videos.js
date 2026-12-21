@@ -191,4 +191,5 @@ const PRODUCT_VIDEOS = {
   "VFD007M23A": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12868.mp4","title":"Delta VFD007M23A"}],
   "LRS-350-24": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mean-well-lrs-350-24/12872.mp4","title":"MEAN WELL LRS-350-24"}],
   "AC1258": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ifm-ac1258/12874.mp4","title":"ifm AC1258"}],
+  "PSE17-5DN2": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12866.mp4","title":"Autonics PSE17-5DN2"}],
 };

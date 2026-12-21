@@ -160,6 +160,16 @@
   "type": "brand"
  },
  {
+  "url": "https://fouwell.com/brands/autonics/",
+  "lang": "en",
+  "type": "brand"
+ },
+ {
+  "url": "https://fouwell.com/ru/brands/autonics/",
+  "lang": "ru",
+  "type": "brand"
+ },
+ {
   "url": "https://fouwell.com/brands/azbil/",
   "lang": "en",
   "type": "brand"
@@ -2996,6 +3006,16 @@
  },
  {
   "url": "https://fouwell.com/ru/products/ifm-ac1258/",
+  "lang": "ru",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/products/autonics-pse17-5dn2/",
+  "lang": "en",
+  "type": "product"
+ },
+ {
+  "url": "https://fouwell.com/ru/products/autonics-pse17-5dn2/",
   "lang": "ru",
   "type": "product"
  },

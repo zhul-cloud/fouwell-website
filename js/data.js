@@ -10034,6 +10034,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is specified as a rectangular inductive proximity sensor with NPN normally closed output.",
+        "q": "What is the Autonics PSE17-5DN2?"
+      },
+      {
+        "a": "The supplied specification lists 5 mm and 10–30 VDC. Confirm exact operating and installation conditions before use.",
+        "q": "What are its listed distance and voltage?"
+      },
+      {
+        "a": "Not necessarily. The usable gap depends on the target and the exact model's setting-distance requirements.",
+        "q": "Is 5 mm the correct mounting gap?"
+      },
+      {
+        "a": "Interchangeability has not been established. Compare manufacturer documentation, wiring and mechanical dimensions before choosing a replacement.",
+        "q": "Is it interchangeable with PSN17-5DN2?"
+      },
+      {
+        "a": "No. Availability, product condition, delivery, price and warranty terms require confirmation in a quotation.",
+        "q": "Are stock and delivery guaranteed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit PSE17-5DN2, quantity, destination and any identification or installation documents available.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Autonics PSE17-5DN2 rectangular inductive proximity sensor; 5 mm sensing distance, NPN normally closed output, 10–30 VDC.",
+    "brand": "Autonics",
+    "model": "PSE17-5DN2",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12606.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Autonics PSE17-5DN2 is specified as a rectangular inductive proximity sensor with 5 mm sensing distance, NPN normally closed output and a 10–30 VDC supply range. For a proposed detection task or replacement enquiry, confirm the target, wiring and mounting arrangement before selection.",
+    "sell_price": 3.53,
+    "overview_ru": "Autonics PSE17-5DN2 — прямоугольный индуктивный датчик приближения. В предоставленных данных указаны расстояние срабатывания 5 мм, нормально замкнутый выход NPN и питание 10–30 В постоянного тока. Для подбора замены необходимо сверить полное обозначение, схему подключения и монтажные размеры. Пригодность для конкретного объекта и рабочего зазора проверяют до установки.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the Autonics PSE17-5DN2: rectangular inductive proximity sensor, 5mm sensing, NPN NC and 10-30VDC. Check wiring and mounting before ordering.",
+    "meta_description_ru": "Autonics PSE17-5DN2: прямоугольный индуктивный датчик, 5 мм, выход NPN NC, питание 10–30 В DC. Перед заказом проверьте схему подключения и монтаж.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",

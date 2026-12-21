@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-21T08:24:36.089250353Z",
-  "release": "WP20261221003",
+  "generatedAt": "2026-12-21T08:25:10.830017189Z",
+  "release": "WP20261221004",
   "products": [
     {
       "cat": "controllers",
@@ -20474,6 +20474,7 @@
           }
         ]
       },
+      "release": "WP20261221003",
       "spec_ru": "AC1258: питание AS-Interface, 30,5 В DC, 8 А, 244 Вт длительно; при 60–70°C снижение мощности 6 Вт/К, необходим зазор для конвекции.",
       "overview": "The ifm AC1258 is an AS-Interface power supply for modules, sensors and actuators. It is identified as PSU-1AC/ASi-8A. For cabinet integration or replacement assessment, check the existing unit label, mains supply, connected load and installation conditions before requesting a quotation.",
       "sell_price": 347.86,
@@ -20481,8 +20482,112 @@
       "price_source": "erp:quote",
       "meta_description": "Identify ifm AC1258, review input and output ratings, and prepare an AS-i power supply enquiry with installation and load details.",
       "meta_description_ru": "Подбор ifm AC1258: проверка питания AS-i, условий монтажа и нагрузки. Отправьте маркировку оборудования и количество для запроса предложения.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is specified as a rectangular inductive proximity sensor with NPN normally closed output.",
+          "q": "What is the Autonics PSE17-5DN2?"
+        },
+        {
+          "a": "The supplied specification lists 5 mm and 10–30 VDC. Confirm exact operating and installation conditions before use.",
+          "q": "What are its listed distance and voltage?"
+        },
+        {
+          "a": "Not necessarily. The usable gap depends on the target and the exact model's setting-distance requirements.",
+          "q": "Is 5 mm the correct mounting gap?"
+        },
+        {
+          "a": "Interchangeability has not been established. Compare manufacturer documentation, wiring and mechanical dimensions before choosing a replacement.",
+          "q": "Is it interchangeable with PSN17-5DN2?"
+        },
+        {
+          "a": "No. Availability, product condition, delivery, price and warranty terms require confirmation in a quotation.",
+          "q": "Are stock and delivery guaranteed?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit PSE17-5DN2, quantity, destination and any identification or installation documents available.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "autonics-pse17-5dn2",
+      "spec": "Autonics PSE17-5DN2 rectangular inductive proximity sensor; 5 mm sensing distance, NPN normally closed output, 10–30 VDC.",
+      "brand": "Autonics",
+      "model": "PSE17-5DN2",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12606.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12606.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12605.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12604.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12603.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12602.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12601.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12866.mp4",
+          "title": "Autonics PSE17-5DN2"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Autonics PSE17-5DN2 — прямоугольный индуктивный датчик приближения согласно предоставленным данным.",
+            "q": "Какая модель рассматривается?"
+          },
+          {
+            "a": "NPN, нормально замкнутый (NC). Перед подключением необходимо проверить совместимость входа оборудования и точную схему.",
+            "q": "Какой выход указан?"
+          },
+          {
+            "a": "В предоставленных данных указан диапазон 10–30 В DC. Дополнительные условия питания и нагрузки проверяют по документации точного исполнения.",
+            "q": "Какое питание требуется?"
+          },
+          {
+            "a": "Не следует определять монтажный зазор только по номинальному расстоянию срабатывания. Нужны данные об объекте и допустимом рабочем диапазоне.",
+            "q": "Можно ли установить зазор ровно 5 мм?"
+          },
+          {
+            "a": "Прямая замена не подтверждена. Сравните полный код, логику выхода, схему подключения, чувствительную поверхность и монтажные размеры.",
+            "q": "Подойдёт ли похожая модель PSN?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и укажите модель, количество, место доставки и требования к документам. Приложите фото маркировки; коммерческие условия подлежат подтверждению.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Autonics PSE17-5DN2: прямоугольный индуктивный датчик приближения, расстояние срабатывания 5 мм, нормально замкнутый выход NPN, питание 10–30 В DC.",
+      "overview": "The Autonics PSE17-5DN2 is specified as a rectangular inductive proximity sensor with 5 mm sensing distance, NPN normally closed output and a 10–30 VDC supply range. For a proposed detection task or replacement enquiry, confirm the target, wiring and mounting arrangement before selection.",
+      "sell_price": 3.53,
+      "overview_ru": "Autonics PSE17-5DN2 — прямоугольный индуктивный датчик приближения. В предоставленных данных указаны расстояние срабатывания 5 мм, нормально замкнутый выход NPN и питание 10–30 В постоянного тока. Для подбора замены необходимо сверить полное обозначение, схему подключения и монтажные размеры. Пригодность для конкретного объекта и рабочего зазора проверяют до установки.",
+      "price_source": "erp:quote",
+      "meta_description": "Review the Autonics PSE17-5DN2: rectangular inductive proximity sensor, 5mm sensing, NPN NC and 10-30VDC. Check wiring and mounting before ordering.",
+      "meta_description_ru": "Autonics PSE17-5DN2: прямоугольный индуктивный датчик, 5 мм, выход NPN NC, питание 10–30 В DC. Перед заказом проверьте схему подключения и монтаж.",
       "sell_price_currency": "USD",
-      "release": "WP20261221003"
+      "release": "WP20261221004"
     },
     {
       "cat": "spares",
