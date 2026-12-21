@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-19T02:18:41.251120170Z",
-  "release": "WP20261219004",
+  "generatedAt": "2026-12-21T08:23:13.138016128Z",
+  "release": "WP20261221001",
   "products": [
     {
       "cat": "controllers",
@@ -20161,6 +20161,7 @@
           }
         ]
       },
+      "release": "WP20261219004",
       "spec_ru": "Altistart 48 ATS48C21Q — устройство плавного пуска асинхронных двигателей; подбор по напряжению, току, схеме подключения и режиму нагрузки.",
       "overview": "The Schneider Electric ATS48C21Q is an Altistart 48 soft starter for asynchronous motors. This page helps maintenance and purchasing teams identify the exact reference and prepare a selection review. Check motor current, supply voltage, connection arrangement and starting duty before approving an original-reference purchase or a replacement proposal.",
       "sell_price": 585.11,
@@ -20174,8 +20175,104 @@
       ],
       "meta_description": "Review ATS48C21Q specifications, connection-dependent motor ratings and replacement considerations. Send your motor nameplate and duty details to Fouwell.",
       "meta_description_ru": "Подбор ATS48C21Q: питание 230–415 В, режим нагрузки, схема подключения и проверка замены. Отправьте шильдик двигателя и параметры установки.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "The Delta VFD007M23A VFD-M series AC motor drive.",
+          "q": "What does this page identify?"
+        },
+        {
+          "a": "It identifies the input configuration and version; similar codes are not automatically equivalent.",
+          "q": "Why is the suffix important?"
+        },
+        {
+          "a": "Motor voltage, current, load duty, operating range and the available supply.",
+          "q": "What should be checked for motor selection?"
+        },
+        {
+          "a": "No. Wiring, control, parameters and installation must also be reviewed.",
+          "q": "Can the drive be approved as a replacement from the model name alone?"
+        },
+        {
+          "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and send the complete model, quantity and application information.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "delta-vfd-m-vfd007m23a",
+      "spec": "Delta VFD-M AC motor drive, model VFD007M23A, for three-phase input; verify motor ratings, load and installation requirements before selection.",
+      "brand": "Delta",
+      "model": "VFD007M23A",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12758.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12758.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12757.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12756.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12755.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12754.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12753.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "VFD-M",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/delta-vfd-m-vfd007m23a/12868.mp4",
+          "title": "Delta VFD007M23A"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Преобразователь частоты Delta VFD007M23A серии VFD-M.",
+            "q": "Какое изделие указано на странице?"
+          },
+          {
+            "a": "Суффикс определяет исполнение; данные близкой модели нельзя переносить автоматически.",
+            "q": "Почему нужен полный код?"
+          },
+          {
+            "a": "Нет. Нужны ток и напряжение двигателя, параметры сети и характеристики нагрузки.",
+            "q": "Можно ли выбрать привод только по мощности?"
+          },
+          {
+            "a": "Нет. Требуется сравнение подключения, управления, параметров и монтажа.",
+            "q": "Подтверждена ли прямая замена другого привода?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и укажите полный код, количество, данные двигателя и место доставки.",
+            "q": "Как запросить коммерческое предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Delta VFD007M23A серии VFD-M, преобразователь частоты с трёхфазным входом; перед подбором проверьте двигатель, нагрузку и условия монтажа.",
+      "overview": "The Delta VFD007M23A is a VFD-M series AC motor drive for three-phase motor-control systems. This page helps buyers identify the exact model and prepare an informed inquiry. Before selecting a unit for an existing machine, compare the motor nameplate, supply configuration, control requirements and available installation space.",
+      "sell_price": 44.89,
+      "overview_ru": "Delta VFD007M23A — преобразователь частоты серии VFD-M для систем управления трёхфазным электродвигателем. При закупке запасного привода важно сверить полный код, а не только название серии. Для оценки применимости потребуются данные двигателя, параметры питающей сети, схема управления и размеры монтажного пространства. Совпадение мощности само по себе не подтверждает взаимозаменяемость.",
+      "price_source": "erp:quote",
+      "meta_description": "Compare Delta VFD007M23A specifications and selection requirements. Request a quote with motor nameplate details and the complete drive model.",
+      "meta_description_ru": "Подбор Delta VFD007M23A серии VFD-M: проверка питания, двигателя и условий замены. Для запроса цены подготовьте полный код и данные шильдика.",
       "sell_price_currency": "USD",
-      "release": "WP20261219004"
+      "release": "WP20261221001"
     },
     {
       "cat": "spares",
