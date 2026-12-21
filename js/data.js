@@ -9993,6 +9993,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It supplies AS-Interface modules, sensors and actuators.",
+        "q": "What is the product's intended role?"
+      },
+      {
+        "a": "Use AC1258 and include the complete existing-unit label.",
+        "q": "Which identifier should I use for procurement?"
+      },
+      {
+        "a": "Compare it with the manufacturer's two specified AC input ranges; do not assume a continuous range between them.",
+        "q": "What must I check about the mains supply?"
+      },
+      {
+        "a": "No. AS-i requirements, wiring, mechanical fit and thermal conditions also require review.",
+        "q": "Does a matching power rating prove replacement compatibility?"
+      },
+      {
+        "a": "Offered condition, availability, delivery, price and warranty must be confirmed for the actual supply.",
+        "q": "What commercial details need confirmation?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit AC1258, quantity, destination and application details.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "AC1258 AS-Interface power supply, 30.5 V DC, 8 A, 244 W continuous; derate by 6 W/K at 60–70°C and provide convection clearance.",
+    "brand": "ifm",
+    "model": "AC1258",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ifm-ac1258/12707.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The ifm AC1258 is an AS-Interface power supply for modules, sensors and actuators. It is identified as PSU-1AC/ASi-8A. For cabinet integration or replacement assessment, check the existing unit label, mains supply, connected load and installation conditions before requesting a quotation.",
+    "sell_price": 347.86,
+    "overview_ru": "ifm AC1258 — блок питания AS-Interface для модулей, датчиков и исполнительных устройств. При подборе запасной части начните с фотографии маркировки установленного изделия. Затем проверьте сеть питания, суммарную нагрузку, место на DIN-рейке и температуру в шкафу. Эти сведения помогут подготовить предметный запрос, но сами по себе не подтверждают взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Identify ifm AC1258, review input and output ratings, and prepare an AS-i power supply enquiry with installation and load details.",
+    "meta_description_ru": "Подбор ifm AC1258: проверка питания AS-i, условий монтажа и нагрузки. Отправьте маркировку оборудования и количество для запроса предложения.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
