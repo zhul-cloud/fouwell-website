@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-22T06:21:28.345296200Z",
-  "release": "WP20261222002",
+  "generatedAt": "2026-12-22T06:22:16.841930215Z",
+  "release": "WP20261222003",
   "products": [
     {
       "cat": "controllers",
@@ -15193,6 +15193,12 @@
       ],
       "series": "SINAMICS V90",
       "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11996.mp4",
+          "title": "Siemens 6SL3210-5FB10-8UF0"
+        }
+      ],
       "deep_ru": {
         "faq": [
           {
@@ -15221,7 +15227,6 @@
           }
         ]
       },
-      "release": "WP20261207006",
       "spec_ru": "SINAMICS V90 с PROFINET, 0,75 кВт, типоразмер FSC; размеры корпуса 80 × 170 × 195 мм (ширина × высота × глубина).",
       "overview": "The Siemens 6SL3210-5FB10-8UF0 is a SINAMICS V90 PROFINET servo drive rated at 0.75 kW in frame FSC. It is a drive component, not a PLC. Evaluate it for a compatible servo system by checking the motor, supply, controller configuration and actual nameplate before ordering.",
       "sell_price": 131.45,
@@ -15229,7 +15234,8 @@
       "price_source": "erp:quote",
       "meta_description": "Review Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 PROFINET servo drive, 0.75 kW, FSC. Check supply, motor and controller details before requesting a quote.",
       "meta_description_ru": "Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 с PROFINET, 0,75 кВт, габарит FSC. Сверьте питание, двигатель и контроллер перед запросом предложения.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261222003"
     },
     {
       "cat": "spares",
@@ -20272,6 +20278,7 @@
           }
         ]
       },
+      "release": "WP20261222002",
       "spec_ru": "Mitsubishi Electric FR-E740-11K-CHT, серия FR-E700; сторонний каталог указывает 11 кВт и 380–480 В AC. Параметры необходимо сверить по шильдику и документации CHT.",
       "overview": "The Mitsubishi Electric FR-E740-11K-CHT is an FR-E700 variable frequency drive for motor-drive selection and replacement assessment. An exact-model third-party page lists 11 kW and 380-480 V AC. Before ordering, verify the supplied unit's nameplate, full suffix, motor ratings and interface requirements against the applicable CHT documentation.",
       "sell_price": 538.63,
@@ -20279,8 +20286,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review the Mitsubishi Electric FR-E740-11K-CHT inverter: listed 11 kW, 380-480 V AC. Check the full suffix, motor data and replacement requirements.",
       "meta_description_ru": "Подбор Mitsubishi Electric FR-E740-11K-CHT: заявлены 11 кВт и 380–480 В AC. Сверьте шильдик, параметры двигателя и требования к замене.",
-      "sell_price_currency": "USD",
-      "release": "WP20261222002"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",

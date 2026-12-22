@@ -194,4 +194,5 @@ const PRODUCT_VIDEOS = {
   "PSE17-5DN2": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12866.mp4","title":"Autonics PSE17-5DN2"}],
   "PI3070ig-C(W)": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3070ig-cw/12878.mp4","title":"WECON PI3070ig-C(W)"}],
   "FR-E740-11K-CHT": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e700-fr-e740-11k-cht/12516.mp4","title":"Mitsubishi Electric FR-E740-11K-CHT"}],
+  "6SL3210-5FB10-8UF0": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-v90-6sl3210-5fb10-8uf0/11996.mp4","title":"Siemens 6SL3210-5FB10-8UF0"}],
 };
