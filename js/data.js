@@ -10076,6 +10076,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "hmi",
+    "faq": [
+      {
+        "a": "It is a PI3000ig-series HMI in the Wi-Fi configuration, with a 7-inch 800x480 resistive TFT display.",
+        "q": "What is WECON PI3070ig-C(W)?"
+      },
+      {
+        "a": "Check both the 24V DC nominal rating and the documented 12–28V DC input range, together with the applicable wiring instructions.",
+        "q": "Which supply values should I check?"
+      },
+      {
+        "a": "Not automatically. Confirm the PLC model, supported driver, protocol and wiring with the relevant software and hardware documentation.",
+        "q": "Can I connect any PLC through Ethernet or RS485?"
+      },
+      {
+        "a": "Reuse has not been established. Provide the project file, original model and software information for evaluation before ordering.",
+        "q": "Can the existing HMI program be reused?"
+      },
+      {
+        "a": "Manufacturer publications differ on brightness, power consumption and backlight life. Obtain a written specification for the delivered hardware version when these values are important.",
+        "q": "Why are some performance values omitted?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send the complete PI3070ig-C(W) model, quantity, destination, PLC details and required accessory scope.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "PI3070ig-C(W), 7-inch 800x480 resistive TFT HMI, Wi-Fi, Ethernet and serial interfaces; 24V DC nominal, 12–28V DC input.",
+    "brand": "WECON",
+    "model": "PI3070ig-C(W)",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3070ig-cw/12151.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "WECON PI3070ig-C(W) is a 7-inch Wi-Fi HMI with an 800x480 resistive TFT display and nominal 24V DC supply. Evaluate it for panel-mounted operator-interface projects by checking the controller protocol, wiring, cabinet fit and PI Studio project requirements. Final suitability depends on the actual installation and delivered hardware version.",
+    "sell_price": 99.39,
+    "overview_ru": "WECON PI3070ig-C(W) — панель оператора серии PI3000ig с Wi-Fi, резистивным TFT-экраном 7 дюймов и разрешением 800x480. Номинальное питание — 24 В DC. Для подбора к шкафу или замены существующей панели необходимо проверить протокол ПЛК, распиновку, монтажное пространство и проект PI Studio. Окончательная совместимость зависит от оборудования и поставляемой аппаратной версии.",
+    "price_source": "erp:quote",
+    "meta_description": "Compare the WECON PI3070ig-C(W) HMI: 7-inch 800x480 display, Wi-Fi and 24V DC supply. Check panel fit, PLC protocol and project requirements before ordering.",
+    "meta_description_ru": "Подбор WECON PI3070ig-C(W): экран 800x480, Wi-Fi и питание 24 В DC. Проверьте протокол ПЛК, проект и монтаж перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
