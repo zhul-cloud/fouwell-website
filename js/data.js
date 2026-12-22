@@ -10160,6 +10160,58 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "It adds 16 digital input points to a compatible PLC system.",
+        "q": "What does this module add?"
+      },
+      {
+        "a": "No. LX3V-16EX is an input expansion module.",
+        "q": "Does it provide the PLC CPU function?"
+      },
+      {
+        "a": "Contact, NPN and PNP. The actual wiring must match the applicable diagram.",
+        "q": "Which input signal types are listed?"
+      },
+      {
+        "a": "Only after checking your host point count and expansion order. Examples are not universal address assignments.",
+        "q": "Can I reuse an address example from the manual?"
+      },
+      {
+        "a": "Input ON/OFF current thresholds conflict across manufacturer pages; obtain clarification for the supplied version.",
+        "q": "Which specifications need extra attention?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit the model, quantity, destination, host model and existing module configuration.",
+        "q": "How do I request a quote?"
+      }
+    ],
+    "spec": "WECON LX3V-16EX, 16-point digital input expansion module with contact, NPN or PNP input options; verify host compatibility and wiring.",
+    "brand": "WECON",
+    "model": "LX3V-16EX",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-16ex/9239.jpg",
+    "series": "LX3V",
+    "status": "instock",
+    "overview": "The WECON LX3V-16EX is a 16-point digital input expansion module for a compatible PLC system. It supports input expansion using contact, NPN or PNP signals. Before ordering, check the complete host model, expansion layout and wiring requirements; this module is not a standalone PLC processor.",
+    "sell_price": 140.98,
+    "overview_ru": "WECON LX3V-16EX — модуль расширения на 16 дискретных входов для совместимой системы ПЛК. Он предназначен для подключения контактных сигналов, NPN или PNP и не заменяет процессор контроллера. Перед закупкой необходимо сверить полную модель ПЛК, порядок установленных модулей, схему подключения и адреса входов в проекте управления конкретной машины.",
+    "price_source": "erp:reference",
+    "compatibility": [
+      {
+        "from": "LX3V-1212MR-A",
+        "note": "官方手册给出连接LX3V-16EX的地址分配示例；不等于确认所有主机版本、任意模块组合均适用。"
+      },
+      {
+        "from": "LX3V-8EX",
+        "note": "官方手册说明其输入点数与LX3V-16EX不同，其余功能和尺寸相同；不是无条件直接替代，须核对点数、地址及实物版本。"
+      }
+    ],
+    "meta_description": "Review the WECON LX3V-16EX 16-point digital input expansion module. Check host compatibility, wiring and input addressing before requesting a quote.",
+    "meta_description_ru": "Модуль расширения WECON LX3V-16EX: 16 дискретных входов. Сверьте модель ПЛК, схему подключения и адресацию перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
