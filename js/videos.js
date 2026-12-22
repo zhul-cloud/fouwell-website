@@ -193,4 +193,5 @@ const PRODUCT_VIDEOS = {
   "AC1258": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/ifm-ac1258/12874.mp4","title":"ifm AC1258"}],
   "PSE17-5DN2": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-pse17-5dn2/12866.mp4","title":"Autonics PSE17-5DN2"}],
   "PI3070ig-C(W)": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-pi3070ig-cw/12878.mp4","title":"WECON PI3070ig-C(W)"}],
+  "FR-E740-11K-CHT": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e700-fr-e740-11k-cht/12516.mp4","title":"Mitsubishi Electric FR-E740-11K-CHT"}],
 };

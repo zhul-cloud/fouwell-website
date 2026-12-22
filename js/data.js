@@ -9915,6 +9915,48 @@ const PRODUCTS = [
     "cat": "spares",
     "faq": [
       {
+        "a": "FR-E740-11K-CHT. Retain the -CHT suffix when comparing documents and offers.",
+        "q": "What is the complete model?"
+      },
+      {
+        "a": "Yes. Manufacturer documentation lists the complete model within the FR-E700 family.",
+        "q": "Is this an FR-E700 inverter?"
+      },
+      {
+        "a": "They are third-party exact-model reference values. Confirm the offered unit's nameplate, rated current and input/output conditions before approval.",
+        "q": "Are 11 kW and 380-480 V AC final selection values?"
+      },
+      {
+        "a": "No. Review the full variant, motor data, controls, communications, options and installation requirements.",
+        "q": "Can I replace a similar drive based on the power figure?"
+      },
+      {
+        "a": "The official Chinese document directory marks the FR-E700-CHT family as discontinued. Confirm the exact model's lifecycle and support arrangements with the manufacturer.",
+        "q": "Is the product currently being manufactured?"
+      },
+      {
+        "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide the complete model, quantity, destination and available nameplate photos. Request condition, availability and commercial terms for the specific offer.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Mitsubishi Electric FR-E740-11K-CHT, FR-E700 inverter; third-party listing states 11 kW and 380-480 V AC. Verify the supplied unit's nameplate and CHT specifications.",
+    "brand": "Mitsubishi Electric",
+    "model": "FR-E740-11K-CHT",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e700-fr-e740-11k-cht/12138.jpg",
+    "series": "FR-E700",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FR-E740-11K-CHT is an FR-E700 variable frequency drive for motor-drive selection and replacement assessment. An exact-model third-party page lists 11 kW and 380-480 V AC. Before ordering, verify the supplied unit's nameplate, full suffix, motor ratings and interface requirements against the applicable CHT documentation.",
+    "sell_price": 538.63,
+    "overview_ru": "Mitsubishi Electric FR-E740-11K-CHT — преобразователь частоты серии FR-E700. При подборе для электропривода или замены важно сохранить полный индекс, включая CHT. Сторонний каталог указывает 11 кВт и 380–480 В AC; перед заказом необходимо проверить шильдик предлагаемого устройства, ток двигателя, условия питания и интерфейсы управления по документации соответствующего исполнения.",
+    "price_source": "erp:quote",
+    "meta_description": "Review the Mitsubishi Electric FR-E740-11K-CHT inverter: listed 11 kW, 380-480 V AC. Check the full suffix, motor data and replacement requirements.",
+    "meta_description_ru": "Подбор Mitsubishi Electric FR-E740-11K-CHT: заявлены 11 кВт и 380–480 В AC. Сверьте шильдик, параметры двигателя и требования к замене.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
+    "faq": [
+      {
         "a": "The Delta VFD007M23A VFD-M series AC motor drive.",
         "q": "What does this page identify?"
       },
