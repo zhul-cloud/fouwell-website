@@ -7563,9 +7563,9 @@ const PRODUCTS = [
     "series": "",
     "status": "instock",
     "overview": "The WECON PI3070IG is a 7-inch HMI operator panel for evaluating equipment-interface requirements. Its selection starts with the exact model suffix, connected controller and existing project. Check panel fit, supply conditions and communication compatibility before ordering; do not assume that wireless or cloud-data functions are included in the base model.",
-    "sell_price": 70.53,
+    "sell_price": 143,
     "overview_ru": "WECON PI3070IG — сенсорная панель оператора для оценки задач визуализации и управления интерфейсом оборудования. При подборе важны полная маркировка, подключаемый контроллер и исходный проект. Перед заказом проверьте монтажный вырез, питание и протокол обмена. Наличие беспроводной связи и облачных функций нельзя определять только по названию семейства: требуется проверка конкретного исполнения.",
-    "price_source": "erp:quote",
+    "price_source": "erp:manual",
     "meta_description": "Review WECON PI3070IG HMI specifications, panel fit and suffix differences. Send your nameplate and project requirements to request a quote.",
     "meta_description_ru": "Параметры WECON PI3070IG, проверка монтажа и исполнения. Отправьте фото шильдика и требования проекта для подбора и запроса цены.",
     "sell_price_currency": "USD"

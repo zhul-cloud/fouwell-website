@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-22T06:22:16.841930215Z",
-  "release": "WP20261222003",
+  "generatedAt": "2026-12-22T06:23:16.773539996Z",
+  "release": "WP20261222004",
   "products": [
     {
       "cat": "controllers",
@@ -14710,15 +14710,15 @@
           }
         ]
       },
-      "release": "WP20261207004",
       "spec_ru": "Резистивная HMI-панель 7 дюймов, 800 x 480 пикселей, Flash и RAM по 128 МБ; питание 24 В DC, допустимый вход 12–28 В DC.",
       "overview": "The WECON PI3070IG is a 7-inch HMI operator panel for evaluating equipment-interface requirements. Its selection starts with the exact model suffix, connected controller and existing project. Check panel fit, supply conditions and communication compatibility before ordering; do not assume that wireless or cloud-data functions are included in the base model.",
-      "sell_price": 70.53,
+      "sell_price": 143,
       "overview_ru": "WECON PI3070IG — сенсорная панель оператора для оценки задач визуализации и управления интерфейсом оборудования. При подборе важны полная маркировка, подключаемый контроллер и исходный проект. Перед заказом проверьте монтажный вырез, питание и протокол обмена. Наличие беспроводной связи и облачных функций нельзя определять только по названию семейства: требуется проверка конкретного исполнения.",
-      "price_source": "erp:quote",
+      "price_source": "erp:manual",
       "meta_description": "Review WECON PI3070IG HMI specifications, panel fit and suffix differences. Send your nameplate and project requirements to request a quote.",
       "meta_description_ru": "Параметры WECON PI3070IG, проверка монтажа и исполнения. Отправьте фото шильдика и требования проекта для подбора и запроса цены.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261222004"
     },
     {
       "cat": "hmi",
@@ -15227,6 +15227,7 @@
           }
         ]
       },
+      "release": "WP20261222003",
       "spec_ru": "SINAMICS V90 с PROFINET, 0,75 кВт, типоразмер FSC; размеры корпуса 80 × 170 × 195 мм (ширина × высота × глубина).",
       "overview": "The Siemens 6SL3210-5FB10-8UF0 is a SINAMICS V90 PROFINET servo drive rated at 0.75 kW in frame FSC. It is a drive component, not a PLC. Evaluate it for a compatible servo system by checking the motor, supply, controller configuration and actual nameplate before ordering.",
       "sell_price": 131.45,
@@ -15234,8 +15235,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 PROFINET servo drive, 0.75 kW, FSC. Check supply, motor and controller details before requesting a quote.",
       "meta_description_ru": "Siemens 6SL3210-5FB10-8UF0: SINAMICS V90 с PROFINET, 0,75 кВт, габарит FSC. Сверьте питание, двигатель и контроллер перед запросом предложения.",
-      "sell_price_currency": "USD",
-      "release": "WP20261222003"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
