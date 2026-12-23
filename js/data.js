@@ -7651,6 +7651,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is identified as a POSITAL absolute rotary encoder.",
+        "q": "What is OCD-DPC1B-0012-C100-H3P?"
+      },
+      {
+        "a": "No. Obtain the exact-model manufacturer datasheet and wiring instructions before installation.",
+        "q": "Does this page provide installation ratings?"
+      },
+      {
+        "a": "They have not been confirmed. Request a model-specific mechanical drawing and compare it with the equipment.",
+        "q": "Are shaft and flange dimensions available here?"
+      },
+      {
+        "a": "Not necessarily. No direct substitute has been verified; electrical and mechanical compatibility need review.",
+        "q": "Is a similar model a direct replacement?"
+      },
+      {
+        "a": "Provide the original nameplate, quantity, required specifications and delivery destination. Price, condition, availability, lead time and warranty are quotation-specific.",
+        "q": "What purchasing details should I send?"
+      },
+      {
+        "a": "Visit [Fouwell’s website](https://www.fouwell.com/) and submit the full model OCD-DPC1B-0012-C100-H3P with your requirements.",
+        "q": "How do I request a quotation from Fouwell?"
+      }
+    ],
+    "spec": "POSITAL OCD-DPC1B-0012-C100-H3P absolute rotary encoder; confirm electrical and mechanical specifications with the manufacturer before selection.",
+    "brand": "POSITAL",
+    "model": "OCD-DPC1B-0012-C100-H3P",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9892.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The POSITAL OCD-DPC1B-0012-C100-H3P is an absolute rotary encoder identified for exact-model purchasing enquiries. Use this page to prepare a document-based selection review, not as an installation specification. Confirm the electrical interface, supply, resolution and mechanical fit against your equipment before ordering or approving a replacement.",
+    "sell_price": 561.07,
+    "overview_ru": "POSITAL OCD-DPC1B-0012-C100-H3P — абсолютный энкодер для запроса по точному обозначению модели. Перед закупкой сопоставьте шильдик установленного устройства с документацией производителя. Эта страница помогает подготовить запрос, но не заменяет паспорт изделия. Интерфейс, питание, разрешение, исполнение вала и крепления необходимо подтвердить до выбора, подключения или согласования замены.",
+    "price_source": "erp:quote",
+    "meta_description": "Enquire about POSITAL OCD-DPC1B-0012-C100-H3P. Review the exact model, required documentation and electrical and mechanical checks before ordering.",
+    "meta_description_ru": "Запрос POSITAL OCD-DPC1B-0012-C100-H3P: точная модель и документы для подбора. До заказа подтвердите электрические параметры и монтажные размеры.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "faq": [
       {

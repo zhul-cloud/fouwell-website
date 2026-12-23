@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-22T06:23:49.962804753Z",
-  "release": "WP20261222005",
+  "generatedAt": "2026-12-23T07:36:30.409770862Z",
+  "release": "WP20261223001",
   "products": [
     {
       "cat": "controllers",
@@ -14923,6 +14923,111 @@
       "sell_price_currency": "USD"
     },
     {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is identified as a POSITAL absolute rotary encoder.",
+          "q": "What is OCD-DPC1B-0012-C100-H3P?"
+        },
+        {
+          "a": "No. Obtain the exact-model manufacturer datasheet and wiring instructions before installation.",
+          "q": "Does this page provide installation ratings?"
+        },
+        {
+          "a": "They have not been confirmed. Request a model-specific mechanical drawing and compare it with the equipment.",
+          "q": "Are shaft and flange dimensions available here?"
+        },
+        {
+          "a": "Not necessarily. No direct substitute has been verified; electrical and mechanical compatibility need review.",
+          "q": "Is a similar model a direct replacement?"
+        },
+        {
+          "a": "Provide the original nameplate, quantity, required specifications and delivery destination. Price, condition, availability, lead time and warranty are quotation-specific.",
+          "q": "What purchasing details should I send?"
+        },
+        {
+          "a": "Visit [Fouwell’s website](https://www.fouwell.com/) and submit the full model OCD-DPC1B-0012-C100-H3P with your requirements.",
+          "q": "How do I request a quotation from Fouwell?"
+        }
+      ],
+      "slug": "posital-ocd-dpc1b-0012-c100-h3p",
+      "spec": "POSITAL OCD-DPC1B-0012-C100-H3P absolute rotary encoder; confirm electrical and mechanical specifications with the manufacturer before selection.",
+      "brand": "POSITAL",
+      "model": "OCD-DPC1B-0012-C100-H3P",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9892.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9892.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9891.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9890.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9889.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9888.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/9887.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/11440.mp4",
+          "title": "POSITAL OCD-DPC1B-0012-C100-H3P"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "OCD-DPC1B-0012-C100-H3P идентифицируется как абсолютный энкодер POSITAL.",
+            "q": "Какое изделие обозначено этим номером?"
+          },
+          {
+            "a": "Нет. Требуются паспорт и схема подключения производителя для точной модели.",
+            "q": "Можно ли подключать энкодер по информации этой страницы?"
+          },
+          {
+            "a": "Нет. Не определяйте их по отдельным символам обозначения; запросите документальное подтверждение.",
+            "q": "Подтверждены ли интерфейс и разрешение?"
+          },
+          {
+            "a": "Прямая замена не подтверждена. Необходимо сравнить электрические параметры, механическое исполнение и требования оборудования.",
+            "q": "Подойдёт ли похожая модель вместо установленной?"
+          },
+          {
+            "a": "Подготовьте фото шильдика, количество, технические требования и адрес доставки. Коммерческие условия уточняются отдельно.",
+            "q": "Какие сведения нужны для закупки?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и укажите полное обозначение OCD-DPC1B-0012-C100-H3P вместе с требованиями к закупке.",
+            "q": "Как направить запрос в Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Абсолютный энкодер POSITAL OCD-DPC1B-0012-C100-H3P; электрические и механические характеристики необходимо подтвердить у производителя.",
+      "overview": "The POSITAL OCD-DPC1B-0012-C100-H3P is an absolute rotary encoder identified for exact-model purchasing enquiries. Use this page to prepare a document-based selection review, not as an installation specification. Confirm the electrical interface, supply, resolution and mechanical fit against your equipment before ordering or approving a replacement.",
+      "sell_price": 561.07,
+      "overview_ru": "POSITAL OCD-DPC1B-0012-C100-H3P — абсолютный энкодер для запроса по точному обозначению модели. Перед закупкой сопоставьте шильдик установленного устройства с документацией производителя. Эта страница помогает подготовить запрос, но не заменяет паспорт изделия. Интерфейс, питание, разрешение, исполнение вала и крепления необходимо подтвердить до выбора, подключения или согласования замены.",
+      "price_source": "erp:quote",
+      "meta_description": "Enquire about POSITAL OCD-DPC1B-0012-C100-H3P. Review the exact model, required documentation and electrical and mechanical checks before ordering.",
+      "meta_description_ru": "Запрос POSITAL OCD-DPC1B-0012-C100-H3P: точная модель и документы для подбора. До заказа подтвердите электрические параметры и монтажные размеры.",
+      "sell_price_currency": "USD",
+      "release": "WP20261223001"
+    },
+    {
       "cat": "spares",
       "faq": [
         {
@@ -20900,6 +21005,7 @@
           }
         ]
       },
+      "release": "WP20261222005",
       "spec_ru": "WECON LX3V-16EX: модуль расширения на 16 дискретных входов; контактные сигналы, NPN или PNP. Совместимость с ПЛК и подключение необходимо проверить.",
       "overview": "The WECON LX3V-16EX is a 16-point digital input expansion module for a compatible PLC system. It supports input expansion using contact, NPN or PNP signals. Before ordering, check the complete host model, expansion layout and wiring requirements; this module is not a standalone PLC processor.",
       "sell_price": 140.98,
@@ -20917,8 +21023,7 @@
       ],
       "meta_description": "Review the WECON LX3V-16EX 16-point digital input expansion module. Check host compatibility, wiring and input addressing before requesting a quote.",
       "meta_description_ru": "Модуль расширения WECON LX3V-16EX: 16 дискретных входов. Сверьте модель ПЛК, схему подключения и адресацию перед заказом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261222005"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
