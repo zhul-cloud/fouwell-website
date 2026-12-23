@@ -10255,6 +10255,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It supports configuration comparison and quotation preparation for the complete model shown.",
+        "q": "What is this page for?"
+      },
+      {
+        "a": "No. Preserve all range, mounting, length and option codes.",
+        "q": "Is a similar MDT462F designation enough?"
+      },
+      {
+        "a": "No. Obtain actual packed dimensions and gross weight.",
+        "q": "Can the stem and capillary lengths be used for freight calculations?"
+      },
+      {
+        "a": "No. Check material compatibility and operating conditions with the responsible engineer.",
+        "q": "Can I assume the offered unit is suitable for my medium?"
+      },
+      {
+        "a": "No. Availability and commercial terms require a current quotation.",
+        "q": "Is stock or a delivery date guaranteed here?"
+      },
+      {
+        "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide the complete model, nameplate, quantity, destination and application requirements.",
+        "q": "How do I start an inquiry?"
+      }
+    ],
+    "spec": "Melt pressure transmitter, 0–350 bar, two-wire 4–20 mA, 1/2-20 UNF, 152 mm rigid stem and 457 mm flexible capillary.",
+    "brand": "Others",
+    "model": "MDT462F-1/2-3.5C-15/46-SIL2",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9331.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "MDT462F-1/2-3.5C-15/46-SIL2 identifies a melt pressure transmitter configuration for evaluating hot-media pressure measurement requirements. This page helps maintenance buyers and instrument engineers compare the complete ordering code with an existing installation. Confirm the nameplate, mechanical fit, electrical interface and applicable safety documentation before approving a purchase or replacement.",
+    "sell_price": 679.52,
+    "overview_ru": "MDT462F-1/2-3.5C-15/46-SIL2 — обозначение конфигурации преобразователя давления расплава с жёстким стержнем и гибким капилляром. Страница предназначена для специалистов КИПиА и закупщиков, которым необходимо сверить исполнение перед заказом. Для оценки применения на конкретном оборудовании нужны фото шильдика, монтажные размеры, схема подключения и рабочие условия. Совпадение сокращённого названия не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Review MDT462F-1/2-3.5C-15/46-SIL2 selection details: 350 bar range, two-wire output and mounting checks. Send your nameplate and application requirements.",
+    "meta_description_ru": "Подбор MDT462F-1/2-3.5C-15/46-SIL2: диапазон 0–350 бар, токовый выход и проверка монтажа. Подготовьте фото шильдика и требования процесса.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",

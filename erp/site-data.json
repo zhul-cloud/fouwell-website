@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-23T07:36:30.409770862Z",
-  "release": "WP20261223001",
+  "generatedAt": "2026-12-23T07:37:37.685763668Z",
+  "release": "WP20261223002",
   "products": [
     {
       "cat": "controllers",
@@ -15017,6 +15017,7 @@
           }
         ]
       },
+      "release": "WP20261223001",
       "spec_ru": "Абсолютный энкодер POSITAL OCD-DPC1B-0012-C100-H3P; электрические и механические характеристики необходимо подтвердить у производителя.",
       "overview": "The POSITAL OCD-DPC1B-0012-C100-H3P is an absolute rotary encoder identified for exact-model purchasing enquiries. Use this page to prepare a document-based selection review, not as an installation specification. Confirm the electrical interface, supply, resolution and mechanical fit against your equipment before ordering or approving a replacement.",
       "sell_price": 561.07,
@@ -15024,8 +15025,7 @@
       "price_source": "erp:quote",
       "meta_description": "Enquire about POSITAL OCD-DPC1B-0012-C100-H3P. Review the exact model, required documentation and electrical and mechanical checks before ordering.",
       "meta_description_ru": "Запрос POSITAL OCD-DPC1B-0012-C100-H3P: точная модель и документы для подбора. До заказа подтвердите электрические параметры и монтажные размеры.",
-      "sell_price_currency": "USD",
-      "release": "WP20261223001"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
@@ -21024,6 +21024,111 @@
       "meta_description": "Review the WECON LX3V-16EX 16-point digital input expansion module. Check host compatibility, wiring and input addressing before requesting a quote.",
       "meta_description_ru": "Модуль расширения WECON LX3V-16EX: 16 дискретных входов. Сверьте модель ПЛК, схему подключения и адресацию перед заказом.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "It supports configuration comparison and quotation preparation for the complete model shown.",
+          "q": "What is this page for?"
+        },
+        {
+          "a": "No. Preserve all range, mounting, length and option codes.",
+          "q": "Is a similar MDT462F designation enough?"
+        },
+        {
+          "a": "No. Obtain actual packed dimensions and gross weight.",
+          "q": "Can the stem and capillary lengths be used for freight calculations?"
+        },
+        {
+          "a": "No. Check material compatibility and operating conditions with the responsible engineer.",
+          "q": "Can I assume the offered unit is suitable for my medium?"
+        },
+        {
+          "a": "No. Availability and commercial terms require a current quotation.",
+          "q": "Is stock or a delivery date guaranteed here?"
+        },
+        {
+          "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide the complete model, nameplate, quantity, destination and application requirements.",
+          "q": "How do I start an inquiry?"
+        }
+      ],
+      "slug": "others-mdt462f-1-2-3-5c-15-46-sil2",
+      "spec": "Melt pressure transmitter, 0–350 bar, two-wire 4–20 mA, 1/2-20 UNF, 152 mm rigid stem and 457 mm flexible capillary.",
+      "brand": "Others",
+      "model": "MDT462F-1/2-3.5C-15/46-SIL2",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9331.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9331.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9330.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9329.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9328.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9327.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/9326.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/10200.mp4",
+          "title": "Others MDT462F-1/2-3.5C-15/46-SIL2"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "В руководстве по заказу он соответствует диапазону 0–350 бар.",
+            "q": "Что означает код 3.5C?"
+          },
+          {
+            "a": "Это коды длины жёсткого стержня и гибкого капилляра, а не габариты упаковки.",
+            "q": "Что обозначает 15/46?"
+          },
+          {
+            "a": "Конфигурация M указана без датчика температуры; наличие температурных опций у серии не означает их наличие у этого исполнения.",
+            "q": "Предусмотрено ли измерение температуры?"
+          },
+          {
+            "a": "Только после проверки полного кода, монтажа, электрического интерфейса и требований безопасности.",
+            "q": "Можно ли заменить прибор моделью с похожим названием?"
+          },
+          {
+            "a": "Нет. Запросите фактические размеры упаковки и массу брутто.",
+            "q": "Можно ли рассчитать доставку по указанным длинам?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полную модель, фото шильдика, количество, место доставки и условия применения.",
+            "q": "Как направить запрос поставщику?"
+          }
+        ]
+      },
+      "spec_ru": "Преобразователь давления расплава: 0–350 бар, двухпроводный выход 4–20 мА, резьба 1/2-20 UNF, жёсткий стержень 152 мм и гибкий капилляр 457 мм.",
+      "overview": "MDT462F-1/2-3.5C-15/46-SIL2 identifies a melt pressure transmitter configuration for evaluating hot-media pressure measurement requirements. This page helps maintenance buyers and instrument engineers compare the complete ordering code with an existing installation. Confirm the nameplate, mechanical fit, electrical interface and applicable safety documentation before approving a purchase or replacement.",
+      "sell_price": 679.52,
+      "overview_ru": "MDT462F-1/2-3.5C-15/46-SIL2 — обозначение конфигурации преобразователя давления расплава с жёстким стержнем и гибким капилляром. Страница предназначена для специалистов КИПиА и закупщиков, которым необходимо сверить исполнение перед заказом. Для оценки применения на конкретном оборудовании нужны фото шильдика, монтажные размеры, схема подключения и рабочие условия. Совпадение сокращённого названия не подтверждает взаимозаменяемость.",
+      "price_source": "erp:quote",
+      "meta_description": "Review MDT462F-1/2-3.5C-15/46-SIL2 selection details: 350 bar range, two-wire output and mounting checks. Send your nameplate and application requirements.",
+      "meta_description_ru": "Подбор MDT462F-1/2-3.5C-15/46-SIL2: диапазон 0–350 бар, токовый выход и проверка монтажа. Подготовьте фото шильдика и требования процесса.",
+      "sell_price_currency": "USD",
+      "release": "WP20261223002"
     },
     {
       "cat": "spares",
