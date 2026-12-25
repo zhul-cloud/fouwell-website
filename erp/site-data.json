@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-25T03:16:02.096001621Z",
-  "release": "WP20261225011",
+  "generatedAt": "2026-12-25T03:17:18.468268982Z",
+  "release": "WP20261225012",
   "products": [
     {
       "cat": "controllers",
@@ -10159,6 +10159,7 @@
           }
         ]
       },
+      "release": "WP20261225011",
       "spec_ru": "Компактный сетевой ПЛК CP2E: питание 24 В DC, 36 входов, 24 релейных выхода и два порта Ethernet.",
       "overview": "The OMRON CP2E-N60DR-D is a network-type compact PLC CPU for evaluating integrated control configurations. Buyers should match the complete model to the required supply, I/O and communication arrangement. For a replacement enquiry, provide the existing CPU nameplate and system details before deciding whether this unit fits the installation.",
       "sell_price": 1600,
@@ -10170,8 +10171,7 @@
       "meta_description_ru": "Параметры OMRON CP2E-N60DR-D: питание 24 В DC, 36 входов, 24 релейных выхода. Проверьте конфигурацию и отправьте запрос на поставку.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 1 600 CNY за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true,
-      "release": "WP20261225011"
+      "order_terms_by_quote": true
     },
     {
       "cat": "spares",
@@ -14277,15 +14277,15 @@
           }
         ]
       },
-      "release": "WP20261205003",
       "spec_ru": "SMC-3: устройство плавного пуска открытого исполнения для трёхфазного двигателя, 30 А, питание управления 24 В AC/DC, встроенный байпас и защита двигателя от перегрузки.",
       "overview": "The Allen-Bradley 150-C30NBR is an SMC-3 soft starter for three-phase motor starting. This open-type controller uses 24 V AC/DC control power and includes internal bypass and motor overload protection. Buyers should verify the motor connection, supply voltage and starting duty before selecting it for a new installation or replacement.",
-      "sell_price": 250,
+      "sell_price": 304.58,
       "overview_ru": "Allen-Bradley 150-C30NBR — устройство плавного пуска серии SMC-3 для трёхфазных электродвигателей. Открытое исполнение, питание управления 24 В AC/DC, встроенный байпас и защита от перегрузки определяют основные проверки при подборе. Для закупки или замены необходимо сопоставить данные двигателя, схему подключения, напряжение сети и режим пусков с документацией производителя.",
-      "price_source": "erp:reference",
+      "price_source": "erp:quote",
       "meta_description": "Compare 150-C30NBR specifications, 30A rating and 24V AC/DC control. Check motor connection, supply voltage and starting duty before requesting a quote.",
       "meta_description_ru": "Параметры Allen-Bradley 150-C30NBR SMC-3: 30 А, управление 24 В AC/DC. Проверьте схему подключения двигателя и режим пуска перед запросом цены.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261225012"
     },
     {
       "cat": "controllers",

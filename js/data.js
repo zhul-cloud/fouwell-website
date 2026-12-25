@@ -7402,9 +7402,9 @@ const PRODUCTS = [
     "series": "",
     "status": "instock",
     "overview": "The Allen-Bradley 150-C30NBR is an SMC-3 soft starter for three-phase motor starting. This open-type controller uses 24 V AC/DC control power and includes internal bypass and motor overload protection. Buyers should verify the motor connection, supply voltage and starting duty before selecting it for a new installation or replacement.",
-    "sell_price": 250,
+    "sell_price": 304.58,
     "overview_ru": "Allen-Bradley 150-C30NBR — устройство плавного пуска серии SMC-3 для трёхфазных электродвигателей. Открытое исполнение, питание управления 24 В AC/DC, встроенный байпас и защита от перегрузки определяют основные проверки при подборе. Для закупки или замены необходимо сопоставить данные двигателя, схему подключения, напряжение сети и режим пусков с документацией производителя.",
-    "price_source": "erp:reference",
+    "price_source": "erp:quote",
     "meta_description": "Compare 150-C30NBR specifications, 30A rating and 24V AC/DC control. Check motor connection, supply voltage and starting duty before requesting a quote.",
     "meta_description_ru": "Параметры Allen-Bradley 150-C30NBR SMC-3: 30 А, управление 24 В AC/DC. Проверьте схему подключения двигателя и режим пуска перед запросом цены.",
     "sell_price_currency": "USD"
