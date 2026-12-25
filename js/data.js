@@ -7651,6 +7651,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "No. It is the Smart Line Module on the power-supply side of a SINAMICS S120 system.",
+        "q": "Is this a complete motor drive?"
+      },
+      {
+        "a": "DC-link current at 600 V DC. At 540 V DC, the datasheet lists 30 A.",
+        "q": "What does the 27 A rating describe?"
+      },
+      {
+        "a": "No. It follows the mean rectified line voltage; the detailed datasheet states approximately 1.35 times line voltage.",
+        "q": "Is its DC-link voltage fixed?"
+      },
+      {
+        "a": "No. Match the complete order number and verify the hardware version, interfaces and system configuration.",
+        "q": "Can I select a replacement using only 16 kW?"
+      },
+      {
+        "a": "No. The offered unit’s condition, accessories, quantity, delivery and warranty must be confirmed in a quotation.",
+        "q": "Are availability and condition guaranteed by this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide 6SL3130-6TE21-6AA4, quantity, nameplate information and delivery destination.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "SINAMICS S120 Booksize Smart Line Module, 16 kW rated infeed and regeneration, 380–480 V three-phase input, 27 A at 600 V DC, internal air cooling.",
+    "brand": "Siemens",
+    "model": "6SL3130-6TE21-6AA4",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3130-6te21-6aa4/9277.jpg",
+    "series": "SINAMICS S120",
+    "status": "instock",
+    "overview": "The Siemens 6SL3130-6TE21-6AA4 is a SINAMICS S120 Smart Line Module for the power-supply side of a drive system. It is intended for configuration-based selection, not standalone motor operation. Start with the complete order number, then check the electrical operating conditions and existing system before requesting a quotation.",
+    "sell_price": 1371.27,
+    "overview_ru": "Siemens 6SL3130-6TE21-6AA4 — модуль питания Smart Line Module серии SINAMICS S120 в исполнении Booksize. Он предназначен для включения в приводную систему, а не для самостоятельного управления двигателем. При подборе необходимо сверить полный артикул, версию оборудования, параметры сети и состав системы. Для закупки подготовьте данные шильдика и требуемое количество.",
+    "price_source": "erp:reference",
+    "meta_description": "Review Siemens 6SL3130-6TE21-6AA4 specifications, DC-link current conditions and replacement checks. Request a configuration-specific quotation from Fouwell.",
+    "meta_description_ru": "Siemens 6SL3130-6TE21-6AA4: характеристики Smart Line Module, условия тока звена DC и проверка замены. Запросите предложение с учетом конфигурации системы.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "sensors",
     "faq": [
       {
