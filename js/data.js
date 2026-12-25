@@ -7693,6 +7693,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "It is a Mitsubishi Electric FREQROL-A800 general-purpose inverter with a three-phase 400 V class configuration.",
+        "q": "What is FR-A840-5.5K-1?"
+      },
+      {
+        "a": "No. Check motor current, duty and the manufacturer's motor-capacity conditions, as well as the installation requirements.",
+        "q": "Can I select it from motor kW alone?"
+      },
+      {
+        "a": "No. Compare the required protocol, wiring, settings and any installed options with the applicable documentation.",
+        "q": "Does RS-485 identification confirm my complete control configuration?"
+      },
+      {
+        "a": "No direct replacement relationship has been verified for your equipment. Submit the existing drive and system information for comparison.",
+        "q": "Is it a confirmed drop-in replacement?"
+      },
+      {
+        "a": "Confirm the full configuration, offered condition, included accessories, quantity, availability, delivery and warranty terms.",
+        "q": "What should be confirmed before ordering?"
+      },
+      {
+        "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide FR-A840-5.5K-1, quantity, motor details and delivery destination.",
+        "q": "How do I enquire with Fouwell?"
+      }
+    ],
+    "spec": "FREQROL-A800 general-purpose inverter, three-phase 400 V class, 5.5 kW at ND duty; manufacturer motor conditions apply.",
+    "brand": "Mitsubishi Electric",
+    "model": "FR-A840-5.5K-1",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-5-5k-1/9880.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FR-A840-5.5K-1 is a FREQROL-A800 general-purpose inverter for evaluating motor variable-speed drive requirements. Its three-phase 400 V class configuration and 5.5 kW ND motor-capacity designation help identify the product. Match the motor, load duty, supply and control requirements before confirming suitability for a new installation or replacement.",
+    "sell_price": 320.61,
+    "overview_ru": "Mitsubishi Electric FR-A840-5.5K-1 — преобразователь частоты общего назначения серии FREQROL-A800, трёхфазного класса 400 В. Значение 5,5 кВт относится к допустимой мощности двигателя в режиме ND при условиях изготовителя. Для подбора привода или оценки замены необходимо сопоставить ток двигателя, характер нагрузки, питание и требования системы управления, а не только обозначение мощности.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Mitsubishi Electric FR-A840-5.5K-1: 400 V class, 5.5 kW and 12 A at ND duty. Check motor current, supply and interface requirements before requesting a quote.",
+    "meta_description_ru": "Mitsubishi Electric FR-A840-5.5K-1: класс 400 В, мощность двигателя 5,5 кВт в режиме ND. Проверьте ток двигателя, нагрузку и интерфейсы перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "sensors",
     "faq": [
       {
