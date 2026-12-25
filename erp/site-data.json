@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-25T03:19:12.606542074Z",
-  "release": "WP20261225015",
+  "generatedAt": "2026-12-25T03:19:45.845119727Z",
+  "release": "WP20261225016",
   "products": [
     {
       "cat": "controllers",
@@ -13560,6 +13560,111 @@
       "sell_price_currency": "USD"
     },
     {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "No. RXM4GB1BD is a miniature plug-in electromagnetic relay.",
+          "q": "Is this an overload protection relay?"
+        },
+        {
+          "a": "Check the complete model and its documented 24 V DC coil; do not assume AC and DC variants are interchangeable.",
+          "q": "How do I distinguish the coil option?"
+        },
+        {
+          "a": "This reference is documented without LED.",
+          "q": "Does it include an LED?"
+        },
+        {
+          "a": "No direct replacement is established. Compare the exact reference, socket, wiring and electrical duty.",
+          "q": "Is it a direct replacement for my existing relay?"
+        },
+        {
+          "a": "These are quotation-specific and must be confirmed along with the supply scope and warranty terms.",
+          "q": "Are stock, condition and delivery confirmed?"
+        },
+        {
+          "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include RXM4GB1BD, quantity, destination and technical requirements.",
+          "q": "How do I send Fouwell an inquiry?"
+        }
+      ],
+      "slug": "schneider-electric-rxm4gb1bd",
+      "spec": "RXM4GB1BD miniature plug-in relay, 24 V DC coil, 4 C/O, rated current 3 A, without LED, lockable test button; verify load-specific operational ratings.",
+      "brand": "Schneider Electric",
+      "model": "RXM4GB1BD",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9355.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9355.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9354.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9353.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9352.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9351.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9350.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9970.mp4",
+          "title": "Schneider Electric RXM4GB1BD"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это миниатюрное вставное электромагнитное реле Schneider Electric серии RXM.",
+            "q": "Что представляет собой RXM4GB1BD?"
+          },
+          {
+            "a": "Для данного артикула указана катушка 24 В DC; считать исполнение AC эквивалентным нельзя.",
+            "q": "Подходит ли питание 24 В AC?"
+          },
+          {
+            "a": "Нет, модель указана как исполнение без LED.",
+            "q": "Есть ли светодиодная индикация?"
+          },
+          {
+            "a": "Нет. Необходимо проверить рабочие токи для соответствующих напряжений и контактов NO/NC, а также характер нагрузки.",
+            "q": "Можно ли выбирать нагрузку только по значению 3 А?"
+          },
+          {
+            "a": "Комплектность не подтверждена. Укажите требуемую колодку и аксессуары в запросе.",
+            "q": "Входит ли колодка в поставку?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и передайте полный артикул, количество, адрес назначения и требования к применению.",
+            "q": "Как запросить предложение Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "RXM4GB1BD: миниатюрное вставное реле, катушка 24 В DC, 4 C/O, номинальный ток 3 А, без LED, с фиксируемой тестовой кнопкой; рабочие токи проверяются по условиям нагрузки.",
+      "overview": "Schneider Electric RXM4GB1BD is an RXM miniature plug-in electromagnetic relay with a 24 V DC coil and four changeover contacts. It is a candidate for control or signal-switching tasks only after checking the load ratings, socket and wiring. This configuration has no LED and includes a lockable test button.",
+      "sell_price": 5.31,
+      "overview_ru": "Schneider Electric RXM4GB1BD — миниатюрное вставное электромагнитное реле серии RXM с катушкой 24 В DC и четырьмя переключающими контактами. Исполнение не имеет LED и оснащено фиксируемой тестовой кнопкой. Перед применением в цепях управления или коммутации сигналов необходимо проверить нагрузку, колодку и схему подключения; совпадение части маркировки не подтверждает взаимозаменяемость.",
+      "price_source": "erp:quote",
+      "meta_description": "Check RXM4GB1BD coil voltage, contact configuration and selection notes. Request a quotation with your socket reference, quantity and load requirements.",
+      "meta_description_ru": "Подбор реле RXM4GB1BD: катушка 24 В DC, четыре переключающих контакта, без LED. Для запроса укажите количество, тип колодки и параметры нагрузки.",
+      "sell_price_currency": "USD",
+      "release": "WP20261225016"
+    },
+    {
       "cat": "servo",
       "faq": [
         {
@@ -15203,6 +15308,7 @@
           }
         ]
       },
+      "release": "WP20261225015",
       "spec_ru": "Преобразователь частоты Altivar 71; мощность двигателя 18,5 кВт / 25 hp при трёхфазном питании 380–480 В.",
       "overview": "Schneider Electric ATV71HD18N4 is an Altivar 71 variable speed drive for industrial motor control. This page helps buyers identify the exact reference and prepare a selection or replacement enquiry. Suitability depends on the motor, supply, load duty and installed configuration; matching the power rating alone is not enough.",
       "sell_price": 609.16,
@@ -15210,8 +15316,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review Schneider Electric ATV71HD18N4 specifications and selection checks. Send motor data and the complete drive reference to Fouwell for an enquiry.",
       "meta_description_ru": "Подбор Schneider Electric ATV71HD18N4: характеристики, проверка двигателя и комплектации. Отправьте Fouwell полную маркировку и данные применения.",
-      "sell_price_currency": "USD",
-      "release": "WP20261225015"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "sensors",

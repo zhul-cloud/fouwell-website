@@ -7115,6 +7115,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "spares",
+    "faq": [
+      {
+        "a": "No. RXM4GB1BD is a miniature plug-in electromagnetic relay.",
+        "q": "Is this an overload protection relay?"
+      },
+      {
+        "a": "Check the complete model and its documented 24 V DC coil; do not assume AC and DC variants are interchangeable.",
+        "q": "How do I distinguish the coil option?"
+      },
+      {
+        "a": "This reference is documented without LED.",
+        "q": "Does it include an LED?"
+      },
+      {
+        "a": "No direct replacement is established. Compare the exact reference, socket, wiring and electrical duty.",
+        "q": "Is it a direct replacement for my existing relay?"
+      },
+      {
+        "a": "These are quotation-specific and must be confirmed along with the supply scope and warranty terms.",
+        "q": "Are stock, condition and delivery confirmed?"
+      },
+      {
+        "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include RXM4GB1BD, quantity, destination and technical requirements.",
+        "q": "How do I send Fouwell an inquiry?"
+      }
+    ],
+    "spec": "RXM4GB1BD miniature plug-in relay, 24 V DC coil, 4 C/O, rated current 3 A, without LED, lockable test button; verify load-specific operational ratings.",
+    "brand": "Schneider Electric",
+    "model": "RXM4GB1BD",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9355.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Schneider Electric RXM4GB1BD is an RXM miniature plug-in electromagnetic relay with a 24 V DC coil and four changeover contacts. It is a candidate for control or signal-switching tasks only after checking the load ratings, socket and wiring. This configuration has no LED and includes a lockable test button.",
+    "sell_price": 5.31,
+    "overview_ru": "Schneider Electric RXM4GB1BD — миниатюрное вставное электромагнитное реле серии RXM с катушкой 24 В DC и четырьмя переключающими контактами. Исполнение не имеет LED и оснащено фиксируемой тестовой кнопкой. Перед применением в цепях управления или коммутации сигналов необходимо проверить нагрузку, колодку и схему подключения; совпадение части маркировки не подтверждает взаимозаменяемость.",
+    "price_source": "erp:quote",
+    "meta_description": "Check RXM4GB1BD coil voltage, contact configuration and selection notes. Request a quotation with your socket reference, quantity and load requirements.",
+    "meta_description_ru": "Подбор реле RXM4GB1BD: катушка 24 В DC, четыре переключающих контакта, без LED. Для запроса укажите количество, тип колодки и параметры нагрузки.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "servo",
     "faq": [
       {
