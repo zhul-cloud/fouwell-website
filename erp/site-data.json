@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-25T03:14:40.280917541Z",
-  "release": "WP20261225009",
+  "generatedAt": "2026-12-25T03:15:28.840631989Z",
+  "release": "WP20261225010",
   "products": [
     {
       "cat": "controllers",
@@ -21134,6 +21134,103 @@
       "cat": "spares",
       "faq": [
         {
+          "a": "The requested product is a Siemens 3UA6640-3B thermal overload relay.",
+          "q": "What product is identified here?"
+        },
+        {
+          "a": "The supplied range is 125-200 A. It is a checkpoint, not proof that the relay suits every circuit within that range.",
+          "q": "What does the listed range mean for procurement?"
+        },
+        {
+          "a": "Compare the offered nameplate and assembly details with the purchase requirement before approval.",
+          "q": "Can I approve an offer from the model text alone?"
+        },
+        {
+          "a": "Review the mounting, terminals, trip class, reset arrangement and protection coordination, including the required transformer and accessories.",
+          "q": "What needs checking for a replacement?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete model, quantity, nameplates and installation photographs.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "siemens-3ua6640-3b",
+      "spec": "Siemens 3UA6640-3B thermal overload relay, supplied setting range 125-200 A; verify the offered nameplate, trip class and installation configuration.",
+      "brand": "Siemens",
+      "model": "3UA6640-3B",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9313.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9313.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9312.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9311.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9310.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9309.jpg",
+          "tag": "Photo"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9308.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/10202.mp4",
+          "title": "Siemens 3UA6640-3B"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Siemens 3UA6640-3B; суффикс является частью полного обозначения.",
+            "q": "Какая модель рассматривается?"
+          },
+          {
+            "a": "125–200 А. Перед применением сверьте маркировку предлагаемого изделия.",
+            "q": "Какой диапазон указан в исходных данных?"
+          },
+          {
+            "a": "Для согласования заказа требуется документ на точное исполнение или читаемая маркировка изделия.",
+            "q": "Подтверждён ли класс срабатывания?"
+          },
+          {
+            "a": "Нет. Необходимо проверить монтаж, клеммы, характеристики защиты и комплектацию.",
+            "q": "Можно ли выбрать замену только по току?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте полную модель, количество, шильдики и фотографии установки.",
+            "q": "Как отправить запрос на поставку?"
+          }
+        ]
+      },
+      "spec_ru": "Siemens 3UA6640-3B, тепловое реле перегрузки; заявленный диапазон уставки 125–200 А. Шильдик, класс срабатывания и монтаж необходимо проверить перед применением.",
+      "overview": "Siemens 3UA6640-3B is a thermal overload relay identified in the supplied specification with a 125-200 A setting range. For maintenance sourcing, use the complete model as the starting point, then verify the offered nameplate, installation arrangement and required protection characteristics before deciding whether it suits the existing circuit.",
+      "sell_price": 157.1,
+      "overview_ru": "Siemens 3UA6640-3B — тепловое реле перегрузки с указанным в исходных данных диапазоном уставки 125–200 А. При закупке для замены сначала сверьте полное обозначение и шильдик предлагаемого изделия. Затем проверьте монтаж, подключение и требуемые характеристики защиты: совпадение диапазона тока само по себе не подтверждает совместимость с установленным оборудованием.",
+      "price_source": "erp:quote",
+      "meta_description": "Review Siemens 3UA6640-3B thermal overload relay information and prepare a replacement inquiry with nameplate, current range and installation details.",
+      "meta_description_ru": "Подбор Siemens 3UA6640-3B: сверка полного обозначения, диапазона 125–200 А, шильдика и монтажа перед закупкой. Подготовьте данные установленного оборудования.",
+      "sell_price_currency": "USD",
+      "release": "WP20261225010"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
           "a": "A Schneider Electric TeSys K contactor identified by its full manufacturer reference.",
           "q": "What is LC1K09008P7?"
         },
@@ -21225,6 +21322,7 @@
           }
         ]
       },
+      "release": "WP20261225009",
       "spec_ru": "Контактор TeSys K категории AC-1: 4 полюса, 2 НО + 2 НЗ; катушка 230 В AC, 50/60 Гц; управление активной нагрузкой.",
       "overview": "Schneider Electric LC1K09008P7 is a TeSys K contactor for resistive-load control. Buyers should verify the complete reference, contact logic and AC coil requirements against their circuit before ordering. It is a candidate for application review, not an automatically approved substitute for another contactor in the same family.",
       "sell_price": 56.91,
@@ -21232,8 +21330,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review LC1K09008P7 contact logic, AC coil requirements and replacement checks. Send the complete reference and application details to request a quotation.",
       "meta_description_ru": "Подбор контактора LC1K09008P7: схема контактов, питание катушки и проверка замены. Укажите полный артикул, количество и условия работы для запроса предложения.",
-      "sell_price_currency": "USD",
-      "release": "WP20261225009"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",

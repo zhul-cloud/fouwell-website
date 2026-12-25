@@ -10299,6 +10299,44 @@ const PRODUCTS = [
     "cat": "spares",
     "faq": [
       {
+        "a": "The requested product is a Siemens 3UA6640-3B thermal overload relay.",
+        "q": "What product is identified here?"
+      },
+      {
+        "a": "The supplied range is 125-200 A. It is a checkpoint, not proof that the relay suits every circuit within that range.",
+        "q": "What does the listed range mean for procurement?"
+      },
+      {
+        "a": "Compare the offered nameplate and assembly details with the purchase requirement before approval.",
+        "q": "Can I approve an offer from the model text alone?"
+      },
+      {
+        "a": "Review the mounting, terminals, trip class, reset arrangement and protection coordination, including the required transformer and accessories.",
+        "q": "What needs checking for a replacement?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete model, quantity, nameplates and installation photographs.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Siemens 3UA6640-3B thermal overload relay, supplied setting range 125-200 A; verify the offered nameplate, trip class and installation configuration.",
+    "brand": "Siemens",
+    "model": "3UA6640-3B",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/9313.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Siemens 3UA6640-3B is a thermal overload relay identified in the supplied specification with a 125-200 A setting range. For maintenance sourcing, use the complete model as the starting point, then verify the offered nameplate, installation arrangement and required protection characteristics before deciding whether it suits the existing circuit.",
+    "sell_price": 157.1,
+    "overview_ru": "Siemens 3UA6640-3B — тепловое реле перегрузки с указанным в исходных данных диапазоном уставки 125–200 А. При закупке для замены сначала сверьте полное обозначение и шильдик предлагаемого изделия. Затем проверьте монтаж, подключение и требуемые характеристики защиты: совпадение диапазона тока само по себе не подтверждает совместимость с установленным оборудованием.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Siemens 3UA6640-3B thermal overload relay information and prepare a replacement inquiry with nameplate, current range and installation details.",
+    "meta_description_ru": "Подбор Siemens 3UA6640-3B: сверка полного обозначения, диапазона 125–200 А, шильдика и монтажа перед закупкой. Подготовьте данные установленного оборудования.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
+    "faq": [
+      {
         "a": "A Schneider Electric TeSys K contactor identified by its full manufacturer reference.",
         "q": "What is LC1K09008P7?"
       },

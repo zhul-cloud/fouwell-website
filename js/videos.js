@@ -200,4 +200,5 @@ const PRODUCT_VIDEOS = {
   "MDT462F-1/2-3.5C-15/46-SIL2": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/10200.mp4","title":"Others MDT462F-1/2-3.5C-15/46-SIL2"}],
   "LC1F780": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/10206.mp4","title":"Telemecanique LC1F780"}],
   "LC1K09008P7": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-lc1k09008p7/10204.mp4","title":"Schneider Electric LC1K09008P7"}],
+  "3UA6640-3B": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/10202.mp4","title":"Siemens 3UA6640-3B"}],
 };
