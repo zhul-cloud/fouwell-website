@@ -10299,6 +10299,48 @@ const PRODUCTS = [
     "cat": "spares",
     "faq": [
       {
+        "a": "A Schneider Electric TeSys K contactor identified by its full manufacturer reference.",
+        "q": "What is LC1K09008P7?"
+      },
+      {
+        "a": "A replacement must preserve the required normally open and normally closed circuit functions, not merely the pole count.",
+        "q": "Why does contact configuration matter?"
+      },
+      {
+        "a": "Only after its supply requirements and all other relevant specifications have been independently checked.",
+        "q": "Can a different coil suffix be accepted?"
+      },
+      {
+        "a": "No. The documented application used here is resistive-load control; motor selection needs separate validation.",
+        "q": "Does the description confirm a motor application?"
+      },
+      {
+        "a": "Identity, electrical duty, wiring, installation, condition and the quotation-specific commercial terms.",
+        "q": "What should I verify before ordering?"
+      },
+      {
+        "a": "Open [Fouwell's website](https://www.fouwell.com/) and send the full model, quantity, destination and original nameplate information.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "TeSys K AC-1 contactor, 4P (2 NO + 2 NC), with a 230 V AC 50/60 Hz coil for resistive-load control.",
+    "brand": "Schneider Electric",
+    "model": "LC1K09008P7",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-lc1k09008p7/9307.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "Schneider Electric LC1K09008P7 is a TeSys K contactor for resistive-load control. Buyers should verify the complete reference, contact logic and AC coil requirements against their circuit before ordering. It is a candidate for application review, not an automatically approved substitute for another contactor in the same family.",
+    "sell_price": 56.91,
+    "overview_ru": "Контактор Schneider Electric LC1K09008P7 относится к серии TeSys K и предназначен для управления активной нагрузкой. При закупке важно сверить полный артикул, функции контактов и питание катушки с электрической схемой. Принадлежность к одной серии сама по себе не подтверждает взаимозаменяемость: решение о замене принимают после проверки условий конкретной установки.",
+    "price_source": "erp:quote",
+    "meta_description": "Review LC1K09008P7 contact logic, AC coil requirements and replacement checks. Send the complete reference and application details to request a quotation.",
+    "meta_description_ru": "Подбор контактора LC1K09008P7: схема контактов, питание катушки и проверка замены. Укажите полный артикул, количество и условия работы для запроса предложения.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
+    "faq": [
+      {
         "a": "No. The reference reviewed here is the body without a coil.",
         "q": "Is LC1F780 a complete coil-equipped contactor?"
       },
