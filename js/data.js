@@ -5771,7 +5771,7 @@ const PRODUCTS = [
     "spec": "CP2E network-type compact PLC CPU, 24 VDC supply, 36 inputs, 24 relay outputs and two Ethernet ports.",
     "brand": "OMRON",
     "model": "CP2E-N60DR-D",
-    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12352.jpg",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/11248.jpg",
     "origin": "China",
     "series": "CP2E",
     "status": "instock",

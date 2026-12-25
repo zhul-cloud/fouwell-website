@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-25T03:15:28.840631989Z",
-  "release": "WP20261225010",
+  "generatedAt": "2026-12-25T03:16:02.096001621Z",
+  "release": "WP20261225011",
   "products": [
     {
       "cat": "controllers",
@@ -10091,33 +10091,9 @@
       "spec": "CP2E network-type compact PLC CPU, 24 VDC supply, 36 inputs, 24 relay outputs and two Ethernet ports.",
       "brand": "OMRON",
       "model": "CP2E-N60DR-D",
-      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12352.jpg",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/11248.jpg",
       "origin": "China",
       "photos": [
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12352.jpg",
-          "tag": "Marketing"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12351.jpg",
-          "tag": "Marketing"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12350.jpg",
-          "tag": "Marketing"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12349.jpg",
-          "tag": "Marketing"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12348.jpg",
-          "tag": "Marketing"
-        },
-        {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/12347.jpg",
-          "tag": "Marketing"
-        },
         {
           "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/omron-cp2e-cp2e-n60dr-d/11248.jpg",
           "tag": "Photo"
@@ -10183,7 +10159,6 @@
           }
         ]
       },
-      "release": "WP20261217002",
       "spec_ru": "Компактный сетевой ПЛК CP2E: питание 24 В DC, 36 входов, 24 релейных выхода и два порта Ethernet.",
       "overview": "The OMRON CP2E-N60DR-D is a network-type compact PLC CPU for evaluating integrated control configurations. Buyers should match the complete model to the required supply, I/O and communication arrangement. For a replacement enquiry, provide the existing CPU nameplate and system details before deciding whether this unit fits the installation.",
       "sell_price": 1600,
@@ -10195,7 +10170,8 @@
       "meta_description_ru": "Параметры OMRON CP2E-N60DR-D: питание 24 В DC, 36 входов, 24 релейных выхода. Проверьте конфигурацию и отправьте запрос на поставку.",
       "order_terms_note_ru": "Новый оригинальный товар в наличии, 1 600 CNY за единицу. Количество, доставка, сроки и гарантия уточняются в предложении.",
       "sell_price_currency": "CNY",
-      "order_terms_by_quote": true
+      "order_terms_by_quote": true,
+      "release": "WP20261225011"
     },
     {
       "cat": "spares",
@@ -21217,6 +21193,7 @@
           }
         ]
       },
+      "release": "WP20261225010",
       "spec_ru": "Siemens 3UA6640-3B, тепловое реле перегрузки; заявленный диапазон уставки 125–200 А. Шильдик, класс срабатывания и монтаж необходимо проверить перед применением.",
       "overview": "Siemens 3UA6640-3B is a thermal overload relay identified in the supplied specification with a 125-200 A setting range. For maintenance sourcing, use the complete model as the starting point, then verify the offered nameplate, installation arrangement and required protection characteristics before deciding whether it suits the existing circuit.",
       "sell_price": 157.1,
@@ -21224,8 +21201,7 @@
       "price_source": "erp:quote",
       "meta_description": "Review Siemens 3UA6640-3B thermal overload relay information and prepare a replacement inquiry with nameplate, current range and installation details.",
       "meta_description_ru": "Подбор Siemens 3UA6640-3B: сверка полного обозначения, диапазона 125–200 А, шильдика и монтажа перед закупкой. Подготовьте данные установленного оборудования.",
-      "sell_price_currency": "USD",
-      "release": "WP20261225010"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
