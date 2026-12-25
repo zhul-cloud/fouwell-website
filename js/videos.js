@@ -198,4 +198,5 @@ const PRODUCT_VIDEOS = {
   "LX3V-16EX": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-16ex/11845.mp4","title":"WECON LX3V-16EX"}],
   "OCD-DPC1B-0012-C100-H3P": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/posital-ocd-dpc1b-0012-c100-h3p/11440.mp4","title":"POSITAL OCD-DPC1B-0012-C100-H3P"}],
   "MDT462F-1/2-3.5C-15/46-SIL2": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/others-mdt462f-1-2-3-5c-15-46-sil2/10200.mp4","title":"Others MDT462F-1/2-3.5C-15/46-SIL2"}],
+  "LC1F780": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/10206.mp4","title":"Telemecanique LC1F780"}],
 };

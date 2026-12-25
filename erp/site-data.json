@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-25T03:11:12.101344241Z",
-  "release": "WP20261225007",
+  "generatedAt": "2026-12-25T03:13:50.866297214Z",
+  "release": "WP20261225008",
   "products": [
     {
       "cat": "controllers",
@@ -21120,6 +21120,7 @@
           }
         ]
       },
+      "release": "WP20261225007",
       "spec_ru": "Преобразователь давления расплава: 0–350 бар, двухпроводный выход 4–20 мА, резьба 1/2-20 UNF, жёсткий стержень 152 мм и гибкий капилляр 457 мм.",
       "overview": "MDT462F-1/2-3.5C-15/46-SIL2 identifies a melt pressure transmitter configuration for evaluating hot-media pressure measurement requirements. This page helps maintenance buyers and instrument engineers compare the complete ordering code with an existing installation. Confirm the nameplate, mechanical fit, electrical interface and applicable safety documentation before approving a purchase or replacement.",
       "sell_price": 679.52,
@@ -21127,8 +21128,118 @@
       "price_source": "erp:quote",
       "meta_description": "Review MDT462F-1/2-3.5C-15/46-SIL2 selection details: 350 bar range, two-wire output and mounting checks. Send your nameplate and application requirements.",
       "meta_description_ru": "Подбор MDT462F-1/2-3.5C-15/46-SIL2: диапазон 0–350 бар, токовый выход и проверка монтажа. Подготовьте фото шильдика и требования процесса.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "No. The reference reviewed here is the body without a coil.",
+          "q": "Is LC1F780 a complete coil-equipped contactor?"
+        },
+        {
+          "a": "It describes three normally open main contacts, not an auxiliary-contact package.",
+          "q": "What does 3NO describe?"
+        },
+        {
+          "a": "The 780 A rating applies at up to 440 V AC; the reviewed historical datasheet also specifies ambient temperature below 55 °C. Do not transfer it to another duty without checking that duty's rating.",
+          "q": "How should I interpret its AC-3 rating?"
+        },
+        {
+          "a": "Provide the old unit's full label, coil identification, control supply, mounting and connection details, and accessory list.",
+          "q": "What is needed for a replacement assessment?"
+        },
+        {
+          "a": "No. Availability, condition, delivery, price and warranty must be confirmed for the actual offer.",
+          "q": "Can you confirm delivery or warranty from this page?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit LC1F780, quantity, destination and the required body/coil scope.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "telemecanique-lc1f780",
+      "spec": "Telemecanique LC1F780, TeSys F contactor body without coil, 3P with 3NO main contacts; verify the coil and installation before ordering.",
+      "brand": "Telemecanique",
+      "model": "LC1F780",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9918.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9918.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9917.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9916.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9915.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9914.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9913.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "discont",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/10206.mp4",
+          "title": "Telemecanique LC1F780"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Нет. Рассматриваемая позиция — корпус контактора без катушки.",
+            "q": "Входит ли катушка в LC1F780?"
+          },
+          {
+            "a": "Это три нормально разомкнутых силовых контакта; обозначение не определяет комплект вспомогательных контактов.",
+            "q": "Что означает 3 НО?"
+          },
+          {
+            "a": "Для категории AC-3 при напряжении до 440 В переменного тока. В проверенном историческом техническом листе также указана температура окружающего воздуха ниже 55 °C.",
+            "q": "При каких условиях указан ток 780 А?"
+          },
+          {
+            "a": "Полное обозначение старого аппарата, шильдик катушки, параметры питания управления, монтажные размеры, подключения и список принадлежностей.",
+            "q": "Какие данные нужны для проверки замены?"
+          },
+          {
+            "a": "Нет. Эти условия, состояние изделия и гарантию необходимо согласовать для конкретного предложения.",
+            "q": "Подтверждены ли наличие и сроки поставки?"
+          },
+          {
+            "a": "Откройте [Fouwell](https://www.fouwell.com/) и укажите LC1F780, количество, страну доставки и требуемую комплектность корпуса и катушки.",
+            "q": "Как отправить запрос цены?"
+          }
+        ]
+      },
+      "spec_ru": "Telemecanique LC1F780, TeSys F: корпус контактора без катушки, 3 полюса и 3 нормально разомкнутых силовых контакта; катушка подбирается отдельно.",
+      "overview": "Telemecanique LC1F780 is a TeSys F contactor body without a coil, with three normally open main poles. It is a reference for buyers checking existing motor-control or resistive-load equipment. Confirm the coil, control supply, installation and duty before ordering; the body alone does not define a complete operating assembly.",
+      "sell_price": 1250.38,
+      "overview_ru": "Для заказа запасной части важно различать корпус и контактор в сборе. Telemecanique LC1F780 серии TeSys F — корпус без катушки, с тремя нормально разомкнутыми силовыми контактами. Он применяется в задачах управления двигателями и резистивными нагрузками после проверки режима работы. Перед закупкой сопоставьте цепь управления, монтаж, подключения и комплектность со старым аппаратом.",
+      "price_source": "erp:quote",
+      "compatibility": [
+        {
+          "from": "LC1F780",
+          "note": "S01 比利时官网列出 LC1F1700、LC1G800KUEN、LC1G800EHEN 为推荐替代候选；仅代表官方候选关系，不代表机械、电气、附件或控制回路可直接互换，须由工程人员核对。"
+        }
+      ],
+      "meta_description": "Compare LC1F780 coil requirements, 3P 3NO configuration and selection documents. Send your existing nameplate and control supply details for an inquiry.",
+      "meta_description_ru": "LC1F780 TeSys F: 3 полюса, 3 НО контакта, поставка без катушки. Проверьте цепь управления и монтаж до заказа; отправьте фото шильдика для подбора.",
       "sell_price_currency": "USD",
-      "release": "WP20261225007"
+      "release": "WP20261225008"
     },
     {
       "cat": "spares",

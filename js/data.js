@@ -10297,6 +10297,54 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "No. The reference reviewed here is the body without a coil.",
+        "q": "Is LC1F780 a complete coil-equipped contactor?"
+      },
+      {
+        "a": "It describes three normally open main contacts, not an auxiliary-contact package.",
+        "q": "What does 3NO describe?"
+      },
+      {
+        "a": "The 780 A rating applies at up to 440 V AC; the reviewed historical datasheet also specifies ambient temperature below 55 °C. Do not transfer it to another duty without checking that duty's rating.",
+        "q": "How should I interpret its AC-3 rating?"
+      },
+      {
+        "a": "Provide the old unit's full label, coil identification, control supply, mounting and connection details, and accessory list.",
+        "q": "What is needed for a replacement assessment?"
+      },
+      {
+        "a": "No. Availability, condition, delivery, price and warranty must be confirmed for the actual offer.",
+        "q": "Can you confirm delivery or warranty from this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and submit LC1F780, quantity, destination and the required body/coil scope.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Telemecanique LC1F780, TeSys F contactor body without coil, 3P with 3NO main contacts; verify the coil and installation before ordering.",
+    "brand": "Telemecanique",
+    "model": "LC1F780",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/9918.jpg",
+    "series": "",
+    "status": "discont",
+    "overview": "Telemecanique LC1F780 is a TeSys F contactor body without a coil, with three normally open main poles. It is a reference for buyers checking existing motor-control or resistive-load equipment. Confirm the coil, control supply, installation and duty before ordering; the body alone does not define a complete operating assembly.",
+    "sell_price": 1250.38,
+    "overview_ru": "Для заказа запасной части важно различать корпус и контактор в сборе. Telemecanique LC1F780 серии TeSys F — корпус без катушки, с тремя нормально разомкнутыми силовыми контактами. Он применяется в задачах управления двигателями и резистивными нагрузками после проверки режима работы. Перед закупкой сопоставьте цепь управления, монтаж, подключения и комплектность со старым аппаратом.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "LC1F780",
+        "note": "S01 比利时官网列出 LC1F1700、LC1G800KUEN、LC1G800EHEN 为推荐替代候选；仅代表官方候选关系，不代表机械、电气、附件或控制回路可直接互换，须由工程人员核对。"
+      }
+    ],
+    "meta_description": "Compare LC1F780 coil requirements, 3P 3NO configuration and selection documents. Send your existing nameplate and control supply details for an inquiry.",
+    "meta_description_ru": "LC1F780 TeSys F: 3 полюса, 3 НО контакта, поставка без катушки. Проверьте цепь управления и монтаж до заказа; отправьте фото шильдика для подбора.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
