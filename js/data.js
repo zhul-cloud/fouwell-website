@@ -7735,6 +7735,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "Compare the complete drive reference and the motor nameplate, rather than a shortened product description.",
+        "q": "What should I compare first?"
+      },
+      {
+        "a": "Input and output values describe different quantities, and output ratings must retain their stated voltage and switching-frequency conditions.",
+        "q": "Why do current values need operating conditions?"
+      },
+      {
+        "a": "No direct interchangeability is established. Have the installation and configuration reviewed.",
+        "q": "Can a similar model be used without further checks?"
+      },
+      {
+        "a": "Request actual unit identification, clear photographs, included-accessory details and applicable test information.",
+        "q": "What evidence should accompany an offer?"
+      },
+      {
+        "a": "No. Availability, condition, delivery and warranty terms must be confirmed in the quotation.",
+        "q": "Does a product page prove availability?"
+      },
+      {
+        "a": "Use the enquiry entry on [Fouwell's website](https://www.fouwell.com/) and provide the full reference, quantity and application details.",
+        "q": "How do I start an enquiry?"
+      }
+    ],
+    "spec": "Altivar 71 variable speed drive, 18.5 kW / 25 hp at three-phase 380–480 V.",
+    "brand": "Schneider Electric",
+    "model": "ATV71HD18N4",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-altivar-71-atv71hd18n4/9271.jpg",
+    "series": "Altivar 71",
+    "status": "instock",
+    "overview": "Schneider Electric ATV71HD18N4 is an Altivar 71 variable speed drive for industrial motor control. This page helps buyers identify the exact reference and prepare a selection or replacement enquiry. Suitability depends on the motor, supply, load duty and installed configuration; matching the power rating alone is not enough.",
+    "sell_price": 609.16,
+    "overview_ru": "Schneider Electric ATV71HD18N4 — преобразователь частоты серии Altivar 71 для управления промышленными электродвигателями. При закупке важны полная маркировка, данные двигателя и конфигурация оборудования. Страница помогает подготовить технический запрос, но не подтверждает взаимозаменяемость по одной мощности. Для замены необходимо отдельно проверить питание, нагрузку, подключение, установленные опции и настройки существующей системы управления.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Schneider Electric ATV71HD18N4 specifications and selection checks. Send motor data and the complete drive reference to Fouwell for an enquiry.",
+    "meta_description_ru": "Подбор Schneider Electric ATV71HD18N4: характеристики, проверка двигателя и комплектации. Отправьте Fouwell полную маркировку и данные применения.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "sensors",
     "faq": [
       {
