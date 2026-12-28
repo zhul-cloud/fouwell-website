@@ -10634,6 +10634,54 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "It is a Mitsubishi Electric A800-E inverter with Ethernet communication.",
+        "q": "What is FR-A840-03250-E2-60?"
+      },
+      {
+        "a": "Use the documented ND rating of 110 kW / 216 A, then verify it against the actual motor and load.",
+        "q": "Which rating applies to a normal-duty requirement?"
+      },
+      {
+        "a": "No. The 160 kW / 325 A pairing is the SLD rating.",
+        "q": "Can I use the 160 kW figure for ND selection?"
+      },
+      {
+        "a": "Provide the complete original model, motor nameplate, options, control requirements and installation details.",
+        "q": "What information is needed for compatibility review?"
+      },
+      {
+        "a": "No. Confirm the supply scope, condition, price, availability, delivery and warranty in the quotation.",
+        "q": "Are accessories and commercial terms included automatically?"
+      },
+      {
+        "a": "Visit [https://www.fouwell.com/](https://www.fouwell.com/) and send FR-A840-03250-E2-60, quantity, destination and the relevant technical information.",
+        "q": "How do I inquire through Fouwell?"
+      }
+    ],
+    "spec": "Mitsubishi Electric FR-A800-E general-purpose inverter, 3-phase AC 380–500 V input, ND rating 110 kW/216 A, SLD rating 160 kW/325 A, IP00",
+    "brand": "Mitsubishi Electric",
+    "model": "FR-A840-03250-E2-60",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-03250-e2-60/12446.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FR-A840-03250-E2-60 is an A800-E Ethernet inverter for industrial motor-control evaluation. It uses a three-phase AC 380–500 V rated supply, with ND 110 kW / 216 A and SLD 160 kW / 325 A ratings. Match the duty, motor current and installation requirements before selecting this model.",
+    "sell_price": 2404.58,
+    "overview_ru": "Mitsubishi Electric FR-A840-03250-E2-60 — преобразователь частоты серии A800-E с интерфейсом Ethernet для задач управления электродвигателем. Номинальное питание: трёхфазное, 380–500 В переменного тока. В режиме ND указаны 110 кВт и 216 А, в режиме SLD — 160 кВт и 325 А. При подборе необходимо учитывать ток двигателя, цикл нагрузки и условия установки, а не только мощность.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "FR-A840-03250-2-60",
+        "note": "官方资料列为前代，订货号 266758；这不是无条件即插即用替换证明，仍须核对通信、选件、参数及接线。"
+      }
+    ],
+    "meta_description": "Compare ND 110kW/216A and SLD 160kW/325A ratings for the Mitsubishi Electric FR-A840-03250-E2-60. Check duty, supply and installation before requesting a quote.",
+    "meta_description_ru": "Подбор FR-A840-03250-E2-60: питание 380–500 В, 3 фазы; ND 110 кВт/216 А. Сверьте нагрузку, двигатель и условия монтажа перед запросом цены.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
