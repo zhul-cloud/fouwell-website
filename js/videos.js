@@ -201,7 +201,7 @@ const PRODUCT_VIDEOS = {
   "LC1F780": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/telemecanique-lc1f780/10206.mp4","title":"Telemecanique LC1F780"}],
   "LC1K09008P7": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-lc1k09008p7/10204.mp4","title":"Schneider Electric LC1K09008P7"}],
   "3UA6640-3B": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-3ua6640-3b/10202.mp4","title":"Siemens 3UA6640-3B"}],
-  "6SL3130-6TE21-6AA4": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3130-6te21-6aa4/11424.mp4","title":"Siemens 6SL3130-6TE21-6AA4"}],
+  "6SL3130-6TE21-6AA4": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3130-6te21-6aa4/13959.mp4","title":"Siemens 6SL3130-6TE21-6AA4"}],
   "FR-A840-5.5K-1": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-5-5k-1/11430.mp4","title":"Mitsubishi Electric FR-A840-5.5K-1"}],
   "ATV71HD18N4": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-altivar-71-atv71hd18n4/11426.mp4","title":"Schneider Electric ATV71HD18N4"}],
   "RXM4GB1BD": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9970.mp4","title":"Schneider Electric RXM4GB1BD"}],

@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-25T03:19:45.845119727Z",
-  "release": "WP20261225016",
+  "generatedAt": "2026-12-28T02:21:04.253747193Z",
+  "release": "WP20261228001",
   "products": [
     {
       "cat": "controllers",
@@ -13654,6 +13654,7 @@
           }
         ]
       },
+      "release": "WP20261225016",
       "spec_ru": "RXM4GB1BD: миниатюрное вставное реле, катушка 24 В DC, 4 C/O, номинальный ток 3 А, без LED, с фиксируемой тестовой кнопкой; рабочие токи проверяются по условиям нагрузки.",
       "overview": "Schneider Electric RXM4GB1BD is an RXM miniature plug-in electromagnetic relay with a 24 V DC coil and four changeover contacts. It is a candidate for control or signal-switching tasks only after checking the load ratings, socket and wiring. This configuration has no LED and includes a lockable test button.",
       "sell_price": 5.31,
@@ -13661,8 +13662,7 @@
       "price_source": "erp:quote",
       "meta_description": "Check RXM4GB1BD coil voltage, contact configuration and selection notes. Request a quotation with your socket reference, quantity and load requirements.",
       "meta_description_ru": "Подбор реле RXM4GB1BD: катушка 24 В DC, четыре переключающих контакта, без LED. Для запроса укажите количество, тип колодки и параметры нагрузки.",
-      "sell_price_currency": "USD",
-      "release": "WP20261225016"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "servo",
@@ -15066,7 +15066,7 @@
       "status": "instock",
       "videos": [
         {
-          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3130-6te21-6aa4/11424.mp4",
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/siemens-sinamics-s120-6sl3130-6te21-6aa4/13959.mp4",
           "title": "Siemens 6SL3130-6TE21-6AA4"
         }
       ],
@@ -15098,7 +15098,6 @@
           }
         ]
       },
-      "release": "WP20261225013",
       "spec_ru": "Модуль питания SINAMICS S120 Booksize: номинальная мощность питания и рекуперации 16 кВт, трехфазный вход 380–480 В, ток 27 А при 600 В DC, внутреннее воздушное охлаждение.",
       "overview": "The Siemens 6SL3130-6TE21-6AA4 is a SINAMICS S120 Smart Line Module for the power-supply side of a drive system. It is intended for configuration-based selection, not standalone motor operation. Start with the complete order number, then check the electrical operating conditions and existing system before requesting a quotation.",
       "sell_price": 1371.27,
@@ -15106,7 +15105,8 @@
       "price_source": "erp:reference",
       "meta_description": "Review Siemens 6SL3130-6TE21-6AA4 specifications, DC-link current conditions and replacement checks. Request a configuration-specific quotation from Fouwell.",
       "meta_description_ru": "Siemens 6SL3130-6TE21-6AA4: характеристики Smart Line Module, условия тока звена DC и проверка замены. Запросите предложение с учетом конфигурации системы.",
-      "sell_price_currency": "USD"
+      "sell_price_currency": "USD",
+      "release": "WP20261228001"
     },
     {
       "cat": "drives",
