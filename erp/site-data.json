@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-28T02:22:26.665818207Z",
-  "release": "WP20261228003",
+  "generatedAt": "2026-12-28T02:23:17.398530133Z",
+  "release": "WP20261228004",
   "products": [
     {
       "cat": "controllers",
@@ -22039,6 +22039,7 @@
           }
         ]
       },
+      "release": "WP20261228003",
       "spec_ru": "Mitsubishi Electric FR-A800-E преобразователь частоты общего назначения, вход 3-фазный AC 380–500 В, номинал ND 110 кВт/216 А, SLD 160 кВт/325 А, IP00",
       "overview": "The Mitsubishi Electric FR-A840-03250-E2-60 is an A800-E Ethernet inverter for industrial motor-control evaluation. It uses a three-phase AC 380–500 V rated supply, with ND 110 kW / 216 A and SLD 160 kW / 325 A ratings. Match the duty, motor current and installation requirements before selecting this model.",
       "sell_price": 2404.58,
@@ -22052,8 +22053,112 @@
       ],
       "meta_description": "Compare ND 110kW/216A and SLD 160kW/325A ratings for the Mitsubishi Electric FR-A840-03250-E2-60. Check duty, supply and installation before requesting a quote.",
       "meta_description_ru": "Подбор FR-A840-03250-E2-60: питание 380–500 В, 3 фазы; ND 110 кВт/216 А. Сверьте нагрузку, двигатель и условия монтажа перед запросом цены.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "drives",
+      "faq": [
+        {
+          "a": "It is a Mitsubishi Electric FR-E800 Ethernet inverter, identified by European order code 587770.",
+          "q": "What is FR-E840-0380EPA-60?"
+        },
+        {
+          "a": "ND is 18.5 kW/38 A and LD is 22 kW/45 A. They apply to different duty ratings and must remain separate during selection.",
+          "q": "Why are two power ratings shown?"
+        },
+        {
+          "a": "No. It is the normal-duty rated output current. The 45 A figure is the light-duty rated output current.",
+          "q": "Is 38 A the input current?"
+        },
+        {
+          "a": "A replacement cannot be confirmed from power or series alone. Supply the existing label, motor data, load duty, network configuration and wiring for comparison.",
+          "q": "Will it replace my existing inverter?"
+        },
+        {
+          "a": "No. Those are commercial conditions to confirm for the offered unit in a quotation.",
+          "q": "Does the published specification confirm stock or warranty?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and submit FR-E840-0380EPA-60, quantity, destination, motor details and the required duty and network protocol.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "mitsubishi-electric-fr-e800-fr-e840-0380epa-60",
+      "spec": "Mitsubishi Electric FR-E800 general-purpose inverter, 3-phase 380–480 V AC input, ND rating 18.5 kW / 38 A, LD rating 22 kW / 45 A, dual Ethernet ports, IP20",
+      "brand": "Mitsubishi Electric",
+      "model": "FR-E840-0380EPA-60",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12422.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12422.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12421.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12420.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12419.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12418.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12417.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "FR-E800",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12506.mp4",
+          "title": "Mitsubishi Electric FR-E840-0380EPA-60"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Используйте полное обозначение FR-E840-0380EPA-60 и европейский код заказа 587770.",
+            "q": "Как точно идентифицировать изделие?"
+          },
+          {
+            "a": "Номинальное питание — трёхфазное, 380–480 В переменного тока. Допустимые пределы напряжения являются отдельным параметром.",
+            "q": "Какое питание требуется?"
+          },
+          {
+            "a": "Для ND указаны 18,5 кВт и 38 А, для LD — 22 кВт и 45 А. Выбирать режим следует по нагрузке и данным двигателя.",
+            "q": "Почему указаны 18,5 и 22 кВт?"
+          },
+          {
+            "a": "Без сравнения полного обозначения, подключения, параметров, двигателя и сети это подтвердить нельзя. Предоставьте маркировку и документацию машины.",
+            "q": "Подойдёт ли преобразователь вместо установленного привода?"
+          },
+          {
+            "a": "Нет. Эти условия необходимо согласовать для предлагаемого экземпляра в коммерческом предложении.",
+            "q": "Подтверждены ли наличие и гарантия?"
+          },
+          {
+            "a": "Откройте [сайт Fouwell](https://www.fouwell.com/) и передайте модель, количество, страну назначения, данные двигателя, требуемый режим нагрузки и протокол сети.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "Mitsubishi Electric FR-E800 универсальный преобразователь частоты, вход 3-фазный 380–480 В перем. тока, номинал ND 18,5 кВт / 38 А, номинал LD 22 кВт / 45 А, два порта Ethernet, IP20",
+      "overview": "The Mitsubishi Electric FR-E840-0380EPA-60 is an FR-E800 Ethernet inverter for motor-drive applications requiring a three-phase 380–480 V AC supply. Its ratings are 18.5 kW/38 A in normal duty and 22 kW/45 A in light duty. Select it by motor current, load duty and network requirements—not power alone.",
+      "sell_price": 721.37,
+      "overview_ru": "Mitsubishi Electric FR-E840-0380EPA-60 — преобразователь частоты серии FR-E800 с интерфейсом Ethernet для управления электродвигателем при трёхфазном питании 380–480 В переменного тока. В режиме ND указаны 18,5 кВт и 38 А, в режиме LD — 22 кВт и 45 А. При подборе необходимо учитывать ток двигателя, характер нагрузки и требования сети, а не только мощность.",
+      "price_source": "erp:quote",
+      "meta_description": "Compare 18.5 kW ND and 22 kW LD ratings for Mitsubishi Electric FR-E840-0380EPA-60. Check 380-480 V supply, motor current and Ethernet requirements.",
+      "meta_description_ru": "FR-E840-0380EPA-60: питание 380–480 В, 3 фазы; ND 18,5 кВт/38 А, LD 22 кВт/45 А. Параметры Ethernet, IP20 и данные для подбора.",
       "sell_price_currency": "USD",
-      "release": "WP20261228003"
+      "release": "WP20261228004"
     },
     {
       "cat": "spares",

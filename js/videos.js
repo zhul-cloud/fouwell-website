@@ -207,4 +207,5 @@ const PRODUCT_VIDEOS = {
   "RXM4GB1BD": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/schneider-electric-rxm4gb1bd/9970.mp4","title":"Schneider Electric RXM4GB1BD"}],
   "KTC-50": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/14003.mp4","title":"Kacon KTC-50"}],
   "FR-A840-03250-E2-60": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-03250-e2-60/12498.mp4","title":"Mitsubishi Electric FR-A840-03250-E2-60"}],
+  "FR-E840-0380EPA-60": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12506.mp4","title":"Mitsubishi Electric FR-E840-0380EPA-60"}],
 };
