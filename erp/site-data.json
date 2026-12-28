@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-28T02:21:04.253747193Z",
-  "release": "WP20261228001",
+  "generatedAt": "2026-12-28T02:21:46.634386325Z",
+  "release": "WP20261228002",
   "products": [
     {
       "cat": "controllers",
@@ -15098,6 +15098,7 @@
           }
         ]
       },
+      "release": "WP20261228001",
       "spec_ru": "Модуль питания SINAMICS S120 Booksize: номинальная мощность питания и рекуперации 16 кВт, трехфазный вход 380–480 В, ток 27 А при 600 В DC, внутреннее воздушное охлаждение.",
       "overview": "The Siemens 6SL3130-6TE21-6AA4 is a SINAMICS S120 Smart Line Module for the power-supply side of a drive system. It is intended for configuration-based selection, not standalone motor operation. Start with the complete order number, then check the electrical operating conditions and existing system before requesting a quotation.",
       "sell_price": 1371.27,
@@ -15105,8 +15106,7 @@
       "price_source": "erp:reference",
       "meta_description": "Review Siemens 6SL3130-6TE21-6AA4 specifications, DC-link current conditions and replacement checks. Request a configuration-specific quotation from Fouwell.",
       "meta_description_ru": "Siemens 6SL3130-6TE21-6AA4: характеристики Smart Line Module, условия тока звена DC и проверка замены. Запросите предложение с учетом конфигурации системы.",
-      "sell_price_currency": "USD",
-      "release": "WP20261228001"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "drives",
@@ -21838,6 +21838,111 @@
       "meta_description": "Compare LC1F780 coil requirements, 3P 3NO configuration and selection documents. Send your existing nameplate and control supply details for an inquiry.",
       "meta_description_ru": "LC1F780 TeSys F: 3 полюса, 3 НО контакта, поставка без катушки. Проверьте цепь управления и монтаж до заказа; отправьте фото шильдика для подбора.",
       "sell_price_currency": "USD"
+    },
+    {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is a mechanical temperature-switching device. Heater and fan control arrangements appear in manufacturer documentation; each application still requires a circuit suitability check.",
+          "q": "What is the Kacon KTC-50 used for?"
+        },
+        {
+          "a": "The KTC-50 range is 0–50°C.",
+          "q": "What temperature range is specified?"
+        },
+        {
+          "a": "It is the listed electrical rating, not a guarantee for every load type or operating condition.",
+          "q": "What does the 16A 250VAC marking tell me?"
+        },
+        {
+          "a": "Only after comparing temperature requirements, switching action, electrical loading, wiring and mounting. No universal replacement claim is made.",
+          "q": "Can I replace a different model with it?"
+        },
+        {
+          "a": "Confirm quantity, product condition, availability, price, lead time and warranty terms in the quotation.",
+          "q": "What purchase details need confirmation?"
+        },
+        {
+          "a": "Open the [Fouwell website](https://www.fouwell.com/) and submit KTC-50 with your quantity, destination and technical requirements.",
+          "q": "How do I request a Fouwell quotation?"
+        }
+      ],
+      "slug": "kacon-ktc-50",
+      "spec": "Kacon KTC-50 mechanical thermostat, 0–50°C, rated 16A at 250VAC; verify load, wiring and mounting before selection.",
+      "brand": "Kacon",
+      "model": "KTC-50",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12788.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12788.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12787.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12786.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12785.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12784.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12783.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/14003.mp4",
+          "title": "Kacon KTC-50"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Это механический термостат Kacon; функция PID-регулирования для него не заявлена в проверенных данных.",
+            "q": "Что представляет собой KTC-50?"
+          },
+          {
+            "a": "Для KTC-50 указан диапазон 0–50 °C.",
+            "q": "Какой диапазон указан для этой модели?"
+          },
+          {
+            "a": "Нет оснований делать такой вывод. Необходимо проверить тип нагрузки, пусковые условия и применимые ограничения.",
+            "q": "Можно ли подключать любую нагрузку до 16 A?"
+          },
+          {
+            "a": "Это требует сравнения контактов, подключения, температурных требований и монтажа; прямая замена не подтверждена.",
+            "q": "Подойдёт ли он вместо другого термостата?"
+          },
+          {
+            "a": "Фотографии маркировки, клемм и крепления, сведения о нагрузке, требуемое количество и место доставки.",
+            "q": "Что приложить к запросу на замену?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и отправьте запрос с моделью KTC-50 и условиями закупки.",
+            "q": "Как запросить предложение у Fouwell?"
+          }
+        ]
+      },
+      "spec_ru": "Механический термостат Kacon KTC-50: 0–50 °C, номинал 16 A при 250 VAC; перед подбором проверьте нагрузку, схему подключения и монтаж.",
+      "overview": "The Kacon KTC-50 is a mechanical thermostat with a 0–50°C temperature range and a listed rating of 16A at 250VAC. It is a candidate for temperature-switching requirements that match these specifications. Before ordering for a new installation or replacement, confirm the connected load, switching action, terminal arrangement and mounting interface.",
+      "sell_price": 12.34,
+      "overview_ru": "Kacon KTC-50 — механический термостат с диапазоном регулирования 0–50 °C и указанным номиналом 16 A при 250 VAC. При подборе для нового оборудования или замены важно сопоставить не только обозначение модели, но и характер нагрузки, требуемую логику переключения, расположение клемм и монтажные размеры. Окончательную пригодность необходимо подтвердить до заказа.",
+      "price_source": "erp:quote",
+      "meta_description": "Review Kacon KTC-50 mechanical thermostat specifications: 0-50°C and 16A 250VAC. Check wiring, load and mounting before requesting a quote.",
+      "meta_description_ru": "Термостат Kacon KTC-50: диапазон 0–50 °C, номинал 16 A при 250 VAC. Проверьте нагрузку, подключение и монтаж перед заказом.",
+      "sell_price_currency": "USD",
+      "release": "WP20261228002"
     },
     {
       "cat": "spares",

@@ -10592,6 +10592,48 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is a mechanical temperature-switching device. Heater and fan control arrangements appear in manufacturer documentation; each application still requires a circuit suitability check.",
+        "q": "What is the Kacon KTC-50 used for?"
+      },
+      {
+        "a": "The KTC-50 range is 0–50°C.",
+        "q": "What temperature range is specified?"
+      },
+      {
+        "a": "It is the listed electrical rating, not a guarantee for every load type or operating condition.",
+        "q": "What does the 16A 250VAC marking tell me?"
+      },
+      {
+        "a": "Only after comparing temperature requirements, switching action, electrical loading, wiring and mounting. No universal replacement claim is made.",
+        "q": "Can I replace a different model with it?"
+      },
+      {
+        "a": "Confirm quantity, product condition, availability, price, lead time and warranty terms in the quotation.",
+        "q": "What purchase details need confirmation?"
+      },
+      {
+        "a": "Open the [Fouwell website](https://www.fouwell.com/) and submit KTC-50 with your quantity, destination and technical requirements.",
+        "q": "How do I request a Fouwell quotation?"
+      }
+    ],
+    "spec": "Kacon KTC-50 mechanical thermostat, 0–50°C, rated 16A at 250VAC; verify load, wiring and mounting before selection.",
+    "brand": "Kacon",
+    "model": "KTC-50",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/kacon-ktc-50/12788.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Kacon KTC-50 is a mechanical thermostat with a 0–50°C temperature range and a listed rating of 16A at 250VAC. It is a candidate for temperature-switching requirements that match these specifications. Before ordering for a new installation or replacement, confirm the connected load, switching action, terminal arrangement and mounting interface.",
+    "sell_price": 12.34,
+    "overview_ru": "Kacon KTC-50 — механический термостат с диапазоном регулирования 0–50 °C и указанным номиналом 16 A при 250 VAC. При подборе для нового оборудования или замены важно сопоставить не только обозначение модели, но и характер нагрузки, требуемую логику переключения, расположение клемм и монтажные размеры. Окончательную пригодность необходимо подтвердить до заказа.",
+    "price_source": "erp:quote",
+    "meta_description": "Review Kacon KTC-50 mechanical thermostat specifications: 0-50°C and 16A 250VAC. Check wiring, load and mounting before requesting a quote.",
+    "meta_description_ru": "Термостат Kacon KTC-50: диапазон 0–50 °C, номинал 16 A при 250 VAC. Проверьте нагрузку, подключение и монтаж перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
