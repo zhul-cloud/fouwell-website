@@ -6601,6 +6601,48 @@ const PRODUCTS = [
     "status": "quote"
   },
   {
+    "cat": "sensors",
+    "faq": [
+      {
+        "a": "It is an Autonics TK series PID temperature controller with two relay control outputs, two alarms and RS485.",
+        "q": "What is TK4S-B4RR?"
+      },
+      {
+        "a": "No. It is the DIN panel format, not the carton size or a complete external-envelope measurement.",
+        "q": "Is 48 x 48 mm the shipping size?"
+      },
+      {
+        "a": "The rating is 100-240 VAC, 50/60 Hz. Check the unit label before connecting power.",
+        "q": "What supply is specified?"
+      },
+      {
+        "a": "RR specifies relay outputs, not SSR-drive outputs. Review the required actuator interface before selection.",
+        "q": "Can I use it as an SSR-drive controller?"
+      },
+      {
+        "a": "Supply the complete old model, nameplate, terminal diagram, input signal, load details and communication requirements. No universal TK4S interchangeability is claimed.",
+        "q": "What is needed for replacement checking?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide TK4S-B4RR, quantity and the required technical and commercial conditions.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "Autonics TK series 4-digit PID temperature controller, 48 × 48 mm panel size, 100–240 VAC 50/60 Hz supply, two relay control outputs, two alarm outputs and 50 ms sampling period",
+    "brand": "Autonics",
+    "model": "TK4S-B4RR",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9949.jpg",
+    "series": "TK",
+    "status": "instock",
+    "overview": "The Autonics TK4S-B4RR is a panel-mounted PID temperature controller with a 48 x 48 mm DIN format, 100-240 VAC supply, two relay control outputs, two alarms and RS485. It supports temperature regulation and heating/cooling control, subject to checking the input signal, load interface, wiring and operating settings for your application.",
+    "sell_price": 164.26,
+    "overview_ru": "Autonics TK4S-B4RR — панельный ПИД-регулятор температуры формата 48 x 48 мм с питанием 100–240 В AC, двумя релейными выходами управления, двумя сигнализациями и интерфейсом RS485. Модель поддерживает управление нагревом и охлаждением. Перед заказом необходимо сопоставить входной сигнал, нагрузку, схему подключения и настройки с требованиями конкретной системы, особенно при замене ранее установленного прибора.",
+    "price_source": "erp:manual",
+    "meta_description": "Check Autonics TK4S-B4RR specifications: 48 x 48 mm format, 100-240 VAC supply, two relay control outputs and RS485. Send your selection requirements to Fouwell.",
+    "meta_description_ru": "Autonics TK4S-B4RR: формат 48 x 48 мм, питание 100–240 В AC, два релейных выхода управления и RS485. Уточните входной сигнал и схему подключения перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "drives",
     "faq": [
       {

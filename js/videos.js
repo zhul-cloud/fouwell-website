@@ -209,4 +209,5 @@ const PRODUCT_VIDEOS = {
   "FR-A840-03250-E2-60": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-03250-e2-60/12498.mp4","title":"Mitsubishi Electric FR-A840-03250-E2-60"}],
   "FR-E840-0380EPA-60": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-e800-fr-e840-0380epa-60/12506.mp4","title":"Mitsubishi Electric FR-E840-0380EPA-60"}],
   "FR-A840-00930-E2-60": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-00930-e2-60/12504.mp4","title":"Mitsubishi Electric FR-A840-00930-E2-60"}],
+  "TK4S-B4RR": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/10212.mp4","title":"Autonics TK4S-B4RR"}],
 };

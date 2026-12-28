@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-28T02:42:12.866170907Z",
-  "release": "WP20261228005",
+  "generatedAt": "2026-12-28T02:51:11.247281408Z",
+  "release": "WP20261228006",
   "products": [
     {
       "cat": "controllers",
@@ -12291,6 +12291,115 @@
       "spec_ru": "Преобразователь частоты PowerFlex 700, 14 А, 10 л. с."
     },
     {
+      "cat": "sensors",
+      "faq": [
+        {
+          "a": "It is an Autonics TK series PID temperature controller with two relay control outputs, two alarms and RS485.",
+          "q": "What is TK4S-B4RR?"
+        },
+        {
+          "a": "No. It is the DIN panel format, not the carton size or a complete external-envelope measurement.",
+          "q": "Is 48 x 48 mm the shipping size?"
+        },
+        {
+          "a": "The rating is 100-240 VAC, 50/60 Hz. Check the unit label before connecting power.",
+          "q": "What supply is specified?"
+        },
+        {
+          "a": "RR specifies relay outputs, not SSR-drive outputs. Review the required actuator interface before selection.",
+          "q": "Can I use it as an SSR-drive controller?"
+        },
+        {
+          "a": "Supply the complete old model, nameplate, terminal diagram, input signal, load details and communication requirements. No universal TK4S interchangeability is claimed.",
+          "q": "What is needed for replacement checking?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide TK4S-B4RR, quantity and the required technical and commercial conditions.",
+          "q": "How do I request a quotation?"
+        }
+      ],
+      "slug": "autonics-tk-tk4s-b4rr",
+      "spec": "Autonics TK series 4-digit PID temperature controller, 48 × 48 mm panel size, 100–240 VAC 50/60 Hz supply, two relay control outputs, two alarm outputs and 50 ms sampling period",
+      "brand": "Autonics",
+      "model": "TK4S-B4RR",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9949.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9949.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9948.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9947.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9946.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9945.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9944.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/9300.jpg",
+          "tag": "Photo"
+        }
+      ],
+      "series": "TK",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/10212.mp4",
+          "title": "Autonics TK4S-B4RR"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "Autonics TK4S-B4RR серии TK. При заказе необходимо сохранять полный суффикс.",
+            "q": "Какая модель описана на странице?"
+          },
+          {
+            "a": "Номинально 100–240 В AC, 50/60 Гц. Перед подключением сверьте маркировку конкретного прибора.",
+            "q": "Какое питание требуется?"
+          },
+          {
+            "a": "OUT1 и OUT2 — релейные выходы управления. Дополнительно предусмотрены две сигнализации и RS485.",
+            "q": "Какие выходы предусмотрены?"
+          },
+          {
+            "a": "Нет, такое соответствие не подтверждено. Нужно сравнить питание, вход, клеммы, выходы, связь и настройки.",
+            "q": "Можно ли заменить любой регулятор TK4S?"
+          },
+          {
+            "a": "Нет. Рейтинг указан только для передней панели; монтаж должен соответствовать руководству.",
+            "q": "Относится ли IP65 ко всему корпусу?"
+          },
+          {
+            "a": "Перейдите на [сайт Fouwell](https://www.fouwell.com/) и укажите TK4S-B4RR, количество, технические требования и необходимые коммерческие условия.",
+            "q": "Как отправить запрос цены?"
+          }
+        ]
+      },
+      "spec_ru": "4-разрядный ПИД-регулятор температуры серии Autonics TK, размер панели 48 × 48 мм, питание 100–240 В переменного тока, 50/60 Гц, два релейных выхода управления, два выхода сигнализации и период выборки 50 мс",
+      "overview": "The Autonics TK4S-B4RR is a panel-mounted PID temperature controller with a 48 x 48 mm DIN format, 100-240 VAC supply, two relay control outputs, two alarms and RS485. It supports temperature regulation and heating/cooling control, subject to checking the input signal, load interface, wiring and operating settings for your application.",
+      "sell_price": 164.26,
+      "overview_ru": "Autonics TK4S-B4RR — панельный ПИД-регулятор температуры формата 48 x 48 мм с питанием 100–240 В AC, двумя релейными выходами управления, двумя сигнализациями и интерфейсом RS485. Модель поддерживает управление нагревом и охлаждением. Перед заказом необходимо сопоставить входной сигнал, нагрузку, схему подключения и настройки с требованиями конкретной системы, особенно при замене ранее установленного прибора.",
+      "price_source": "erp:manual",
+      "meta_description": "Check Autonics TK4S-B4RR specifications: 48 x 48 mm format, 100-240 VAC supply, two relay control outputs and RS485. Send your selection requirements to Fouwell.",
+      "meta_description_ru": "Autonics TK4S-B4RR: формат 48 x 48 мм, питание 100–240 В AC, два релейных выхода управления и RS485. Уточните входной сигнал и схему подключения перед заказом.",
+      "sell_price_currency": "USD",
+      "release": "WP20261228006"
+    },
+    {
       "cat": "drives",
       "faq": [
         {
@@ -22255,6 +22364,7 @@
           }
         ]
       },
+      "release": "WP20261228005",
       "spec_ru": "Преобразователь частоты Mitsubishi Electric FR-A800-E, трёхфазное входное напряжение 380–500 В, номинал ND 37 кВт/71 А, SLD 45 кВт/93 А, IP00",
       "overview": "The Mitsubishi Electric FR-A840-00930-E2-60 is an A800-E inverter for motor-drive selection on three-phase AC 380–500 V supplies. Its ND rating is 37 kW/71 A; SLD is 45 kW/93 A. Evaluate the required duty, motor data, IP00 installation conditions and control interfaces before specifying it for a new or replacement installation.",
       "sell_price": 881.68,
@@ -22268,8 +22378,7 @@
       ],
       "meta_description": "Compare duty ratings and request FR-A840-00930-E2-60 selection support. Three-phase 380-500V, ND 37kW/71A, SLD 45kW/93A, IP00.",
       "meta_description_ru": "Подбор FR-A840-00930-E2-60: питание 380–500 В, 3 фазы; ND 37 кВт/71 А, SLD 45 кВт/93 А, IP00. Сверьте нагрузку, двигатель и условия установки перед запросом.",
-      "sell_price_currency": "USD",
-      "release": "WP20261228005"
+      "sell_price_currency": "USD"
     },
     {
       "cat": "spares",
