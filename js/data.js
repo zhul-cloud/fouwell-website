@@ -10724,6 +10724,54 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "drives",
+    "faq": [
+      {
+        "a": "It is a Mitsubishi Electric FR-A800-E AC inverter, manufacturer material number 297578.",
+        "q": "What is FR-A840-00930-E2-60?"
+      },
+      {
+        "a": "No. ND is 37 kW/71 A; SLD is 45 kW/93 A. The duty-specific values must remain paired.",
+        "q": "Can I use the SLD current for an ND selection?"
+      },
+      {
+        "a": "Compare the site's three-phase supply against the rated AC 380–500 V range, then review the motor and installation requirements.",
+        "q": "What supply should I check?"
+      },
+      {
+        "a": "No. Review the required enclosure protection, cooling and environment with the installation engineer.",
+        "q": "Does IP00 remove the need to review the enclosure?"
+      },
+      {
+        "a": "Send the original drive label, motor nameplate, load information, options, wiring and parameter records. Direct interchangeability is not assumed.",
+        "q": "What should I send for a replacement review?"
+      },
+      {
+        "a": "Visit [Fouwell's website](https://www.fouwell.com/) and provide FR-A840-00930-E2-60, quantity, technical requirements and delivery destination.",
+        "q": "How do I request a Fouwell quotation?"
+      }
+    ],
+    "spec": "Mitsubishi Electric FR-A800-E inverter, 3-phase 380–500 V input, ND rating 37 kW/71 A, SLD rating 45 kW/93 A, IP00",
+    "brand": "Mitsubishi Electric",
+    "model": "FR-A840-00930-E2-60",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/mitsubishi-electric-fr-a840-00930-e2-60/12428.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Mitsubishi Electric FR-A840-00930-E2-60 is an A800-E inverter for motor-drive selection on three-phase AC 380–500 V supplies. Its ND rating is 37 kW/71 A; SLD is 45 kW/93 A. Evaluate the required duty, motor data, IP00 installation conditions and control interfaces before specifying it for a new or replacement installation.",
+    "sell_price": 881.68,
+    "overview_ru": "Mitsubishi Electric FR-A840-00930-E2-60 — частотный преобразователь серии A800-E с трёхфазным питанием 380–500 В переменного тока. Для режима ND указаны 37 кВт и 71 А, для SLD — 45 кВт и 93 А. При подборе для привода двигателя или замены оборудования необходимо проверить нагрузку, данные двигателя, интерфейсы управления и условия установки исполнения IP00.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "FR-A840-00930-2-60",
+        "note": "官方资料将物料号 266753 的该型号列为 Predecessor。仅证明前代关系，不证明端子、通信、参数或选件可直接互换；须由工程人员按原机配置核对。"
+      }
+    ],
+    "meta_description": "Compare duty ratings and request FR-A840-00930-E2-60 selection support. Three-phase 380-500V, ND 37kW/71A, SLD 45kW/93A, IP00.",
+    "meta_description_ru": "Подбор FR-A840-00930-E2-60: питание 380–500 В, 3 фазы; ND 37 кВт/71 А, SLD 45 кВт/93 А, IP00. Сверьте нагрузку, двигатель и условия установки перед запросом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
