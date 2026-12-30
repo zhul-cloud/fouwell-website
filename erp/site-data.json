@@ -6,8 +6,8 @@
       "Generic"
     ]
   },
-  "generatedAt": "2026-12-30T02:02:15.903784585Z",
-  "release": "WP20261230001",
+  "generatedAt": "2026-12-30T02:03:17.543910608Z",
+  "release": "WP20261230002",
   "products": [
     {
       "cat": "controllers",
@@ -22475,6 +22475,7 @@
           }
         ]
       },
+      "release": "WP20261230001",
       "spec_ru": "Интегрированный сервомотор с тормозом; перед подбором необходимо проверить полное обозначение, нагрузку, интерфейс контроллера и монтаж.",
       "overview": "The Leadshine ISV2-RS6040V48G is an integrated servo motor with a brake. This page supports specification review and replacement sourcing, not an unconditional compatibility claim. Before selecting a unit, compare your controller interface, supply, load profile, brake requirements and mounting drawing with the documentation for the offered configuration.",
       "sell_price": 718.1,
@@ -22482,8 +22483,112 @@
       "price_source": "erp:manual",
       "meta_description": "Review Leadshine ISV2-RS6040V48G specifications and selection notes. Send your controller, load profile and mounting requirements to request a quote.",
       "meta_description_ru": "Подбор Leadshine ISV2-RS6040V48G: характеристики, проверка нагрузки и монтажа. Отправьте данные контроллера, режим работы и количество для запроса цены.",
+      "sell_price_currency": "USD"
+    },
+    {
+      "cat": "spares",
+      "faq": [
+        {
+          "a": "It is an SMC VQC2000 five-port, base-mounted plug-in solenoid valve.",
+          "q": "What is VQC2101N-51?"
+        },
+        {
+          "a": "The listed coil is 24 VDC and the common arrangement is negative common.",
+          "q": "What distinguishes its electrical configuration?"
+        },
+        {
+          "a": "Compare the manifold interface, wiring, valve function and operating conditions with the existing installation.",
+          "q": "What should be checked before installation?"
+        },
+        {
+          "a": "No. The series contains different configurations; a full-code comparison is required.",
+          "q": "Is it interchangeable with every VQC2000 valve?"
+        },
+        {
+          "a": "No. Confirm the supplied components, condition, availability, delivery and warranty in the quotation.",
+          "q": "Are accessories and commercial terms fixed?"
+        },
+        {
+          "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete model, quantity, label photos and manifold information.",
+          "q": "How do I send an inquiry?"
+        }
+      ],
+      "slug": "smc-vqc2101n-51",
+      "spec": "VQC2000 base-mounted plug-in 5-port valve, 2-position single solenoid, rubber seal, 24 VDC, negative common.",
+      "brand": "SMC",
+      "model": "VQC2101N-51",
+      "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/14001.jpg",
+      "photos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/14001.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/14000.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/13999.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/13998.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/13997.jpg",
+          "tag": "Marketing"
+        },
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/13996.jpg",
+          "tag": "Marketing"
+        }
+      ],
+      "series": "",
+      "status": "instock",
+      "videos": [
+        {
+          "src": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/14794.mp4",
+          "title": "SMC VQC2101N-51"
+        }
+      ],
+      "deep_ru": {
+        "faq": [
+          {
+            "a": "VQC2101N-51 относится к серии SMC VQC2000.",
+            "q": "К какой серии относится модель?"
+          },
+          {
+            "a": "Для этого исполнения указано двухпозиционное управление одной катушкой.",
+            "q": "Сколько катушек предусмотрено?"
+          },
+          {
+            "a": "Указано 24 VDC; дополнительно необходимо проверить отрицательный общий провод и схему подключения.",
+            "q": "Какое питание требуется?"
+          },
+          {
+            "a": "Только после сравнения полного кода, функции, уплотнения, монтажного и электрического интерфейсов.",
+            "q": "Можно ли заменить другой клапан серии VQC2000?"
+          },
+          {
+            "a": "Комплектность требуется согласовать отдельно; обозначение клапана не подтверждает поставку полного блока.",
+            "q": "Входит ли монтажная плита в поставку?"
+          },
+          {
+            "a": "Перейдите на сайт [Fouwell](https://www.fouwell.com/) и отправьте полный код, количество, фотографии маркировки и данные монтажной плиты.",
+            "q": "Как запросить предложение?"
+          }
+        ]
+      },
+      "spec_ru": "VQC2000: пятилинейный двухпозиционный распределитель с одной катушкой, эластичным уплотнением, питанием 24 VDC и отрицательным общим проводом.",
+      "overview": "The SMC VQC2101N-51 is a VQC2000 base-mounted plug-in solenoid valve for pneumatic directional control. It uses two-position single-solenoid actuation and a rubber seal. For selection, check the complete code, 24 VDC supply, negative common wiring and matching manifold interface before confirming suitability for your equipment.",
+      "sell_price": 26.45,
+      "overview_ru": "Для заказа SMC VQC2101N-51 важно проверить не только напряжение, но и электрическую схему существующего блока. Это пятилинейный двухпозиционный пневмораспределитель серии VQC2000 с одной катушкой и монтажом на плиту. Исполнение предусматривает питание 24 VDC, эластичное уплотнение и отрицательный общий провод. Совместимость с конкретным оборудованием подтверждают по полному коду и монтажному интерфейсу.",
+      "price_source": "erp:quote",
+      "meta_description": "Identify SMC VQC2101N-51 and check its 24 VDC negative common configuration, manifold interface and procurement requirements before ordering.",
+      "meta_description_ru": "Подбор SMC VQC2101N-51: проверьте полный код, питание 24 VDC, отрицательный общий провод и совместимость с монтажной плитой перед заказом.",
       "sell_price_currency": "USD",
-      "release": "WP20261230001"
+      "release": "WP20261230002"
     },
     {
       "cat": "spares",

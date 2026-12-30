@@ -10857,6 +10857,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It is an SMC VQC2000 five-port, base-mounted plug-in solenoid valve.",
+        "q": "What is VQC2101N-51?"
+      },
+      {
+        "a": "The listed coil is 24 VDC and the common arrangement is negative common.",
+        "q": "What distinguishes its electrical configuration?"
+      },
+      {
+        "a": "Compare the manifold interface, wiring, valve function and operating conditions with the existing installation.",
+        "q": "What should be checked before installation?"
+      },
+      {
+        "a": "No. The series contains different configurations; a full-code comparison is required.",
+        "q": "Is it interchangeable with every VQC2000 valve?"
+      },
+      {
+        "a": "No. Confirm the supplied components, condition, availability, delivery and warranty in the quotation.",
+        "q": "Are accessories and commercial terms fixed?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and provide the complete model, quantity, label photos and manifold information.",
+        "q": "How do I send an inquiry?"
+      }
+    ],
+    "spec": "VQC2000 base-mounted plug-in 5-port valve, 2-position single solenoid, rubber seal, 24 VDC, negative common.",
+    "brand": "SMC",
+    "model": "VQC2101N-51",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/14001.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The SMC VQC2101N-51 is a VQC2000 base-mounted plug-in solenoid valve for pneumatic directional control. It uses two-position single-solenoid actuation and a rubber seal. For selection, check the complete code, 24 VDC supply, negative common wiring and matching manifold interface before confirming suitability for your equipment.",
+    "sell_price": 26.45,
+    "overview_ru": "Для заказа SMC VQC2101N-51 важно проверить не только напряжение, но и электрическую схему существующего блока. Это пятилинейный двухпозиционный пневмораспределитель серии VQC2000 с одной катушкой и монтажом на плиту. Исполнение предусматривает питание 24 VDC, эластичное уплотнение и отрицательный общий провод. Совместимость с конкретным оборудованием подтверждают по полному коду и монтажному интерфейсу.",
+    "price_source": "erp:quote",
+    "meta_description": "Identify SMC VQC2101N-51 and check its 24 VDC negative common configuration, manifold interface and procurement requirements before ordering.",
+    "meta_description_ru": "Подбор SMC VQC2101N-51: проверьте полный код, питание 24 VDC, отрицательный общий провод и совместимость с монтажной плитой перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
