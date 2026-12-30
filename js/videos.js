@@ -212,4 +212,5 @@ const PRODUCT_VIDEOS = {
   "TK4S-B4RR": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/autonics-tk-tk4s-b4rr/10212.mp4","title":"Autonics TK4S-B4RR"}],
   "ISV2-RS6040V48G": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/leadshine-isv2-rs6040v48g/14804.mp4","title":"Leadshine ISV2-RS6040V48G"}],
   "VQC2101N-51": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/smc-vqc2101n-51/14794.mp4","title":"SMC VQC2101N-51"}],
+  "LX3V-3624MT-A": [{"src":"https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-3624mt-a/14798.mp4","title":"WECON LX3V-3624MT-A"}],
 };

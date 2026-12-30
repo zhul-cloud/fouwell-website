@@ -10898,6 +10898,58 @@ const PRODUCTS = [
     "sell_price_currency": "USD"
   },
   {
+    "cat": "controllers",
+    "faq": [
+      {
+        "a": "WECON LX3V-3624MT-A, part of the LX3V PLC series.",
+        "q": "What is the exact product model?"
+      },
+      {
+        "a": "Transistor outputs. Check the load circuit rather than using relay-output assumptions.",
+        "q": "What output type does it use?"
+      },
+      {
+        "a": "No. Supply, terminals, hardware and program requirements also need review.",
+        "q": "Does a matching I/O count prove replacement compatibility?"
+      },
+      {
+        "a": "It helps identify the complete suffix, hardware information and electrical ratings of the existing unit.",
+        "q": "Why should I provide a nameplate photo?"
+      },
+      {
+        "a": "No. Request confirmation of availability, condition, lead time and warranty terms for your order.",
+        "q": "Are stock and delivery terms fixed on this page?"
+      },
+      {
+        "a": "Visit [Fouwell](https://www.fouwell.com/) and send LX3V-3624MT-A, quantity, destination and your technical requirements.",
+        "q": "How do I request a quotation?"
+      }
+    ],
+    "spec": "WECON LX3V-3624MT-A PLC with 36 digital inputs, 24 transistor outputs and AC supply; verify electrical ratings and wiring against the supplied unit.",
+    "brand": "WECON",
+    "model": "LX3V-3624MT-A",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/wecon-lx3v-lx3v-3624mt-a/13039.jpg",
+    "series": "LX3V",
+    "status": "instock",
+    "overview": "The WECON LX3V-3624MT-A is an AC-powered programmable logic controller with 36 digital inputs and 24 transistor outputs. It is a candidate for control projects or same-model spare-parts evaluation when the electrical, wiring and programming requirements match. Confirm the complete suffix and supplied-unit documentation before making a purchase decision.",
+    "sell_price": 118.63,
+    "overview_ru": "WECON LX3V-3624MT-A — программируемый контроллер серии LX3V с питанием от сети переменного тока, 36 дискретными входами и 24 транзисторными выходами. При подборе для шкафа управления или замены существующего устройства необходимо проверить полную маркировку, схему подключения и требования программы. Совпадение серии само по себе не подтверждает совместимость с вашим оборудованием.",
+    "price_source": "erp:quote",
+    "compatibility": [
+      {
+        "from": "LX3V-3624MT-D",
+        "note": "官网单独列为不同型号；不可视为-A交流供电版本的直接替代。"
+      },
+      {
+        "from": "LX3V-3624MT4H-A",
+        "note": "官网列为4路脉冲输出配置，与目标型号2路不同；未取得直接替换证明。"
+      }
+    ],
+    "meta_description": "Evaluate WECON LX3V-3624MT-A: 36 digital inputs, 24 transistor outputs and AC power. Check wiring, load requirements and the complete model before requesting a quote.",
+    "meta_description_ru": "ПЛК WECON LX3V-3624MT-A: 36 дискретных входов, 24 транзисторных выхода, питание AC. Проверьте схему подключения и нагрузку перед заказом.",
+    "sell_price_currency": "USD"
+  },
+  {
     "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
