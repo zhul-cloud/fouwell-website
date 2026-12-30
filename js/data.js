@@ -10815,6 +10815,48 @@ const PRODUCTS = [
   },
   {
     "cat": "spares",
+    "faq": [
+      {
+        "a": "It identifies the requested product and the information needed for selection or replacement sourcing.",
+        "q": "What does this page help me check?"
+      },
+      {
+        "a": "No. Review the load cycle, controller interface, supply and mechanical arrangement as well.",
+        "q": "Can I choose it by power alone?"
+      },
+      {
+        "a": "No. Check the applicable torque-speed curve and operating conditions.",
+        "q": "Does maximum speed imply full rated torque?"
+      },
+      {
+        "a": "No. Compare shaft, mounting, connectors, control requirements and brake configuration.",
+        "q": "Is a matching frame size proof of compatibility?"
+      },
+      {
+        "a": "Final packed weight and dimensions must be confirmed for the actual shipment.",
+        "q": "Are shipping weight and packaging confirmed?"
+      },
+      {
+        "a": "Use the inquiry entry at [Fouwell](https://www.fouwell.com/) and include the complete model, quantity and technical requirements.",
+        "q": "How do I contact Fouwell for a quotation?"
+      }
+    ],
+    "spec": "Brake-equipped integrated servo motor; verify the full model, load profile, controller interface and mounting requirements before selection.",
+    "brand": "Leadshine",
+    "model": "ISV2-RS6040V48G",
+    "photo": "https://zhul-erp-prod-public.oss-cn-hangzhou.aliyuncs.com/website/1/leadshine-isv2-rs6040v48g/13227.jpg",
+    "series": "",
+    "status": "instock",
+    "overview": "The Leadshine ISV2-RS6040V48G is an integrated servo motor with a brake. This page supports specification review and replacement sourcing, not an unconditional compatibility claim. Before selecting a unit, compare your controller interface, supply, load profile, brake requirements and mounting drawing with the documentation for the offered configuration.",
+    "sell_price": 718.1,
+    "overview_ru": "Leadshine ISV2-RS6040V48G — интегрированный сервомотор с тормозом для оценки параметров привода и подбора запасного узла. Совпадение мощности или части обозначения не подтверждает взаимозаменяемость. Перед заказом сопоставьте питание, интерфейс контроллера, рабочий цикл, требования к тормозу и монтажный чертёж с документацией предлагаемого исполнения. Для проверки замены подготовьте фотографии шильдика и разъёмов установленного устройства.",
+    "price_source": "erp:manual",
+    "meta_description": "Review Leadshine ISV2-RS6040V48G specifications and selection notes. Send your controller, load profile and mounting requirements to request a quote.",
+    "meta_description_ru": "Подбор Leadshine ISV2-RS6040V48G: характеристики, проверка нагрузки и монтажа. Отправьте данные контроллера, режим работы и количество для запроса цены.",
+    "sell_price_currency": "USD"
+  },
+  {
+    "cat": "spares",
     "spec": "E1540H centrifugal blower, 24 VDC, 740 mA, 150 × 152 × 40 mm",
     "brand": "Nidec",
     "model": "E1540H24B7AZ-00",
